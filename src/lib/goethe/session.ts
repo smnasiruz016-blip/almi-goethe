@@ -11,6 +11,7 @@ import { prisma } from "@/lib/prisma";
 import { MODULE_DEFS, mockPlan } from "@/lib/goethe/registry";
 import { fractionToModuleScore } from "@/lib/goethe/goethe-scale";
 import type { ModuleScore } from "@/lib/goethe/types";
+import { MT_TOPIC } from "@/lib/rr420/format";
 
 const DIFFICULTIES: GoetheDifficulty[] = ["FOUNDATION", "CORE", "STRETCH"];
 const PRACTICE_SET_STEPS = 3;
@@ -35,10 +36,13 @@ async function pickItem(
   excludeIds: string[] = [],
 ): Promise<Picked | null> {
   const notIn = excludeIds.length ? { id: { notIn: excludeIds } } : {};
+  // RR-420: a whole Modelltest (15–30 items) is never drawn into a short practice set or the 4-step mock; it is opened on its own
+  // from /practice/modelltests.
+  const notMt = { topicTag: { not: MT_TOPIC } };
   const tries = [
-    { level, module, active: true, difficulty, ...notIn },
-    { level, module, active: true, ...notIn },
-    { level, module, active: true },
+    { level, module, active: true, difficulty, ...notIn, ...notMt },
+    { level, module, active: true, ...notIn, ...notMt },
+    { level, module, active: true, ...notMt },
   ];
   for (const where of tries) {
     const pool = await prisma.goetheItem.findMany({ where, select: { id: true, taskType: true } });
@@ -154,6 +158,25 @@ export async function startSession(input: {
     await prisma.goetheSession.delete({ where: { id: session.id } });
     return null;
   }
+  return session.id;
+}
+
+/** RR-420: open ONE whole Modelltest (one active Lesen or Hören row tagged "modelltest") as a one-step practice session at its level. */
+export async function startModelltest(input: { userId: string; itemId: string }): Promise<string | null> {
+  const item = await prisma.goetheItem.findFirst({
+    where: { id: input.itemId, active: true, topicTag: MT_TOPIC, module: { in: ["LESEN", "HOEREN"] } },
+    select: { id: true, level: true, module: true, taskType: true },
+  });
+  if (!item) return null;
+  const session = await prisma.goetheSession.create({
+    data: { userId: input.userId, mode: "PRACTICE_SET", level: item.level, module: item.module, targetCount: 1, currentDifficulty: "CORE" },
+  });
+  await prisma.goetheAttempt.create({
+    data: {
+      userId: input.userId, itemId: item.id, level: item.level, module: item.module, taskType: item.taskType,
+      status: "IN_PROGRESS", sessionId: session.id, sessionStep: 0,
+    },
+  });
   return session.id;
 }
 

@@ -19,6 +19,8 @@ import {
   evaluateSprechen,
 } from "@/lib/goethe/tasks/sprechen";
 import { MODULE_ORDER } from "@/lib/goethe/types";
+import { isModelltest } from "@/lib/rr420/format";
+import { scoreModelltest } from "@/lib/rr420/modelltest";
 
 export type ScoringMode = "DETERMINISTIC" | "AI";
 
@@ -50,7 +52,7 @@ export const MODULE_DEFS: Record<GoetheModule, ModuleDef> = {
     label: "Hören (Listening)",
     scoringMode: "DETERMINISTIC",
     live: true,
-    blurb: "Listen to German audio and answer questions. Audio is generated for each task.",
+    blurb: "Listen to German audio and answer questions. The audio is recorded in advance with German voices.",
   },
   SCHREIBEN: {
     module: "SCHREIBEN",
@@ -102,15 +104,20 @@ export type ModuleHandler = {
   }) => Promise<TaskRunResult>;
 };
 
+// RR-420: a whole Modelltest (payload.format "goethe-modelltest-v1") is scored item by item from its server-side keys.
 const lesenHandler: ModuleHandler = {
   mode: "DETERMINISTIC",
   run: async ({ payload, response }) =>
-    scoreLesen(lesenPayloadSchema.parse(payload), objectiveResponseSchema.parse(response)),
+    isModelltest(payload)
+      ? scoreModelltest(payload, response)
+      : scoreLesen(lesenPayloadSchema.parse(payload), objectiveResponseSchema.parse(response)),
 };
 const hoerenHandler: ModuleHandler = {
   mode: "DETERMINISTIC",
   run: async ({ payload, response }) =>
-    scoreHoeren(hoerenPayloadSchema.parse(payload), objectiveResponseSchema.parse(response)),
+    isModelltest(payload)
+      ? scoreModelltest(payload, response)
+      : scoreHoeren(hoerenPayloadSchema.parse(payload), objectiveResponseSchema.parse(response)),
 };
 const schreibenHandler: ModuleHandler = {
   mode: "AI",

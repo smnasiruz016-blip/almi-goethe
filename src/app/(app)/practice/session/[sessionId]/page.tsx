@@ -11,12 +11,17 @@ import { GoetheResult } from "@/components/goethe/GoetheResult";
 import { GoetheSessionResult } from "@/components/goethe/GoetheSessionResult";
 import { MockProgress } from "@/components/goethe/MockProgress";
 import type { GoetheModule } from "@prisma/client";
+import { isModelltest } from "@/lib/rr420/format";
+import { sanitizeModelltest, type ClientModelltest } from "@/lib/rr420/modelltest";
+import { ModelltestComposer } from "@/components/goethe/ModelltestComposer";
 
 // Strip any server-only answer key before sending the payload to the client.
 // Objective items (Lesen, Hören) keep their questions but lose the `answer` field;
 // the Hören audio script never goes to the client (audio is fetched server-side).
 // Schreiben/Sprechen payloads carry no objective answer key.
 function sanitizePayload(module: GoetheModule, payload: unknown): unknown {
+  // RR-420: a whole Modelltest loses every key, every WARUM and every Hoeren script (the audio route serves the clip).
+  if (isModelltest(payload)) return sanitizeModelltest(payload);
   const p = payload as Record<string, unknown>;
   if (module === "HOEREN") {
     const questions = (p.questions as { id: string; stem: string; options: unknown[] }[] | undefined) ?? [];
@@ -94,12 +99,16 @@ export default async function SessionPage({
         </p>
         <h1 className="mt-1 text-2xl font-semibold text-almi-ink">{current.item.title}</h1>
       </header>
+      {isModelltest(current.item.payload) ? (
+        <ModelltestComposer attemptId={current.id} payload={sanitizePayload(current.module, current.item.payload) as ClientModelltest} />
+      ) : (
       <GoetheComposer
         attemptId={current.id}
         module={current.module}
         prompt={current.item.prompt}
         payload={sanitizePayload(current.module, current.item.payload)}
       />
+      )}
     </div>
   );
 }
