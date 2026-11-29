@@ -67,6 +67,20 @@ export default async function PracticePage() {
         ))}
       </div>
 
+      {/* RR-420: the 60 full Modelltests (Lesen + Hören, A1–C2) and the Schreiben/Sprechen packs with model answers */}
+      <Link
+        href="/practice/modelltests"
+        className="block rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-6 shadow-sm transition hover:border-almi-accent"
+        data-testid="link-modelltests"
+      >
+        <h2 className="text-lg font-semibold text-almi-ink">Modelltests A1–C2</h2>
+        <p className="mt-2 max-w-xl text-sm text-almi-text">
+          Five full Lesen and Hören tests per level, every Teil in order, then the right answers and why. Plus Schreiben and Sprechen
+          tasks with model answers.
+        </p>
+        <span className="mt-2 inline-block text-sm font-semibold text-almi-coral-text">Open the Modelltests →</span>
+      </Link>
+
       <Link
         href="/practice/mock"
         className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"

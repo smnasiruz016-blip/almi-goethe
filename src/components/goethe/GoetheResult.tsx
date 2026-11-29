@@ -11,8 +11,48 @@ import { ESTIMATE_DISCLAIMER } from "@/lib/goethe/goethe-scale";
 import { GoetheScore } from "@/components/goethe/GoetheScore";
 import { buildObjectiveReview } from "@/lib/goethe/review";
 import { ModelAnswers } from "@/components/goethe/ModelAnswers";
+import { isModelltest } from "@/lib/rr420/format";
+import { reviewModelltest } from "@/lib/rr420/modelltest";
+
+// RR-420: after submit, a Modelltest shows every Teil: the learner's answer, the right answer and the WARUM.
+function ModelltestReview({ item, attempt }: { item: GoetheItem; attempt: GoetheAttempt }) {
+  if (!isModelltest(item.payload)) return null;
+  const r = reviewModelltest(item.payload, attempt.response);
+  return (
+    <section className="rounded-2xl border border-almi-bg-peach bg-almi-bg p-5" data-testid="modelltest-review">
+      <h2 className="text-sm font-bold uppercase tracking-wider text-almi-text-muted">
+        Answer review · {r.correct}/{r.total} correct
+      </h2>
+      <div className="mt-3 space-y-5">
+        {r.teile.map((t) => (
+          <div key={t.n}>
+            <h3 className="text-sm font-semibold text-almi-ink" lang="de">{t.head} · {t.rows.filter((x) => x.ok).length}/{t.rows.length}</h3>
+            <ul className="mt-2 space-y-2">
+              {t.rows.map((x) => (
+                <li key={x.id} className="rounded-xl border border-almi-bg-peach bg-almi-paper px-4 py-3">
+                  <div className="flex items-start gap-2">
+                    <span aria-hidden className={x.ok ? "text-almi-teal" : "text-almi-coral-deep"}>{x.ok ? "✓" : "✗"}</span>
+                    <p className="text-sm font-medium text-almi-ink" lang="de">{x.stem}</p>
+                  </div>
+                  <p className="mt-1 pl-6 text-sm text-almi-text">
+                    Your answer: <span className={x.ok ? "text-almi-teal-text" : "text-almi-coral-text"} lang="de">{x.your}</span>
+                  </p>
+                  <p className="pl-6 text-sm text-almi-text">
+                    Right answer: <span className="font-medium text-almi-ink" lang="de">{x.correct}</span>
+                  </p>
+                  <p className="mt-1 pl-6 text-sm text-almi-text-muted" lang="de"><span className="font-semibold">Warum:</span> {x.why}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 function ObjectiveReview({ item, attempt }: { item: GoetheItem; attempt: GoetheAttempt }) {
+  if (isModelltest(item.payload)) return <ModelltestReview item={item} attempt={attempt} />;
   const review = buildObjectiveReview(attempt.module, item.payload, attempt.response);
   if (!review || review.total === 0) return null;
   return (

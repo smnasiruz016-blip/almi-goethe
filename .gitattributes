@@ -1,0 +1,4 @@
+# RR-420: the shipped content inputs are copied byte for byte from the factory; their md5 is pinned in
+# scripts/rr420/rr420.test.mts. -text keeps git from ever rewriting their line endings.
+src/content/rr420/** -text
+public/audio/goethe/** -text binary

@@ -1,0 +1,12 @@
+  PASS  a test with one item missing in one Teil (B1 Modelltest 1 Lesen Teil 3): planted → RED; restored (sha256 same) → GREEN · B1 T1 lesen: shape 6/6/6/7/4 differs from the official 6/6/7/7/4
+  PASS  an MC item with two keys (B2 Modelltest 2 Hören Teil 2, item 1: key 'a,b'): planted → RED; restored (sha256 same) → GREEN · B2 T2 hoeren Teil 2 t2-1: MC key "a,b" is not exactly one of the options a,b,c
+  PASS  a matching answer not in the Teil's letters (C1 Modelltest 3 Lesen Teil 3, item 1: 'k'): planted → RED; restored (sha256 same) → GREEN · C1 T3 lesen Teil 3 t3-1: matching key "k" is not in the Teil's letters a,b,c,d,e,f,g,h,i,j
+  PASS  a key leaked into the client payload (sanitizeModelltest keeps `answer`): planted → RED; restored (sha256 same) → GREEN · A1 T1 lesen: a key ("answer") is in the client payload
+  PASS  an input md5 changed (one byte added to the Source of Truth copy): planted → RED; restored (sha256 same) → GREEN · AlmiGoethe_Step1_SourceOfTruth_2026-11-28.md: md5 16427e33ab46ee20ea5d0f6babf46ece, pinned 34c6121a25067c495343a22ec67af7bc
+  PASS  a clip rendered from a different script (A1-t1-hoeren-teil1-text1 replaced by the clip of A1-t1-hoeren-teil1-text2): planted → RED; restored (sha256 same) → GREEN · A1-t1-hoeren-teil1-text1: the clip file is not the one that was listen-checked (different bytes)
+  PASS  listen check on a clip of a different script: the transcript of A1-t1-hoeren-teil1-text2 against the script of A1-t1-hoeren-teil1-text1 → recall 0.071 (RED); its own clip → recall 0.929 (GREEN)
+  PASS  a paid TTS call on the learner path (the audio route calls OpenAI /v1/audio/speech): planted → RED; restored (sha256 same) → GREEN · src/app/api/goethe/audio/[attemptId]/route.ts: calls the paid OpenAI speech (TTS) endpoint
+  PASS  "offizielles Ergebnis" on a page (the Modelltests page): planted → RED; restored (sha256 same) → GREEN · src/app/(app)/practice/modelltests/page.tsx: "offizielles Ergebnis" (no negation before it)
+  PASS  "official Goethe score" on a page (the result component): planted → RED; restored (sha256 same) → GREEN · src/components/goethe/GoetheResult.tsx: "official Goethe score" (no negation before it)
+after all restores: gate exit 0
+sabotage: 10 PASS, 0 FAIL

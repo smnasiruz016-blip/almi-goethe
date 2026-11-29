@@ -12,3 +12,6 @@ dist/
 .env*.local
 .baseline/
 .factory-cache/
+
+# RR-420: audio work folder (jobs, rendered list, transcript parts)
+scripts/rr420/_work/

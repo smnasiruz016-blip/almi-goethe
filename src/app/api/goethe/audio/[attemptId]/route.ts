@@ -1,32 +1,18 @@
-// On-demand TTS for the Listening skill. Generates the audio server-side from
-// the item's `audioScript` so the transcript (which carries the answers) never
-// reaches the client. Ownership-scoped to the requesting user's attempt.
+// Hören audio for one attempt. RR-420 (GZ-06): every clip is PRE-RENDERED with the free Edge de-DE voices and listen-checked
+// offline; this route makes NO paid call and generates nothing. It finds the clip for the attempt's own item (for a Modelltest:
+// ?teil=N&text=I), and redirects to the static file only when that clip passed its listen check. The script itself (which carries
+// the answers) never reaches the client. Ownership-scoped to the requesting user's attempt.
 //
-// Some Listening tasks are conversations/discussions with two or more speakers, so
-// we alternate voices using payload.speakers; single-speaker items use one voice.
-//
-// RR-397: free part kept — Hören was free practice before RR-397 and stays exactly as it was. This route does no AI scoring
-// (it only reads the item aloud), so it does not pass through the free-48-hours AI door.
+// RR-397: free part kept — Hören is free practice; this route does no AI scoring.
 
 import { NextResponse } from "next/server";
-import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { synthesizeSpeech, synthesizeDialogue } from "@/lib/ai/openai";
+import { clipFor, servedUrl } from "@/lib/rr420/clip-for-item";
 
 export const runtime = "nodejs";
 
-// Every Listening payload carries an audioScript and one or more speakers; with
-// two or more speakers we render it as an alternating-voice dialogue.
-const audioPayloadSchema = z.object({
-  audioScript: z.string().min(1),
-  speakers: z.array(z.object({ role: z.string(), voice: z.string() })).optional(),
-});
-
-export async function GET(
-  _req: Request,
-  ctx: { params: Promise<{ attemptId: string }> },
-): Promise<Response> {
+export async function GET(req: Request, ctx: { params: Promise<{ attemptId: string }> }): Promise<Response> {
   const user = await getCurrentUser();
   if (!user) {
     return NextResponse.json({ ok: false, error: "Not authenticated" }, { status: 401 });
@@ -41,25 +27,12 @@ export async function GET(
     return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
   }
 
-  const parsed = audioPayloadSchema.safeParse(attempt.item.payload);
-  if (!parsed.success) {
-    return NextResponse.json({ ok: false, error: "Bad item" }, { status: 500 });
+  const q = new URL(req.url).searchParams;
+  const teil = q.has("teil") ? Number(q.get("teil")) : undefined;
+  const text = q.has("text") ? Number(q.get("text")) : undefined;
+  const url = servedUrl(clipFor(attempt.item, teil, text));
+  if (!url) {
+    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 404 });
   }
-
-  try {
-    const speakers = parsed.data.speakers ?? [];
-    const audio =
-      speakers.length >= 2
-        ? await synthesizeDialogue(parsed.data.audioScript, speakers, user.id)
-        : await synthesizeSpeech(parsed.data.audioScript, user.id, speakers[0]?.voice);
-    return new Response(audio, {
-      headers: {
-        "Content-Type": "audio/mpeg",
-        "Cache-Control": "private, no-store",
-      },
-    });
-  } catch (err) {
-    console.error("[goethe.audio] tts failed:", err);
-    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 500 });
-  }
+  return NextResponse.redirect(new URL(url, req.url), { status: 302, headers: { "Cache-Control": "private, no-store" } });
 }

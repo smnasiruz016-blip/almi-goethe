@@ -1,0 +1,6 @@
+{
+ "model": "faster-whisper medium (condition_on_previous_text=False)",
+ "clips": {
+  "70789dbb65efa21dc84f727a": "Wie ist deine neue Hinde-Nummer, Sarah? 0171 345 689 0171 345 689 Danke."
+ }
+}
