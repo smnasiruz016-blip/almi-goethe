@@ -1,0 +1,2574 @@
+{
+ "ears": [
+  "faster-whisper small",
+  "faster-whisper medium (condition_on_previous_text=False)"
+ ],
+ "minRecall": 0.85,
+ "maxGap": 6,
+ "passed": 366,
+ "failed": 0,
+ "clips": {
+  "00570be13194b1d9faf24d42": {
+   "key": "A1-t4-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 0.9,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "01dba8dda519dce00df0298b": {
+   "key": "B2-t1-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "01f4ce9afd50a8492e8e0f17": {
+   "key": "A1-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.895,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0278c3c93cde8b87f48b87f8": {
+   "key": "B2-t3-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.94,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "02839e24ba3eb1a38e362ab9": {
+   "key": "A1-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "032a1bf9145c3327bae5a23f": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Interview über Sprache und Denken",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "03ee85f571468b75dc31b4c2": {
+   "key": "A2-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "04aae36f54be6c388035329d": {
+   "key": "A1-t1-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "04cc16fa8c51e0397913a104": {
+   "key": "A1-t5-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "055549bf84e76ea970230242": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Interview über Glücksforschung",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "05af26e2043a0e3d20586b7e": {
+   "key": "C2-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "05fc749ff45e1606a93a79f6": {
+   "key": "C2-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "06311b36d5d1dcb732cfed6e": {
+   "key": "A1-t2-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "07c01535cc8c3cb2c89ed64b": {
+   "key": "B2-t2-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.887,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "08834ba6775a5f1355a9010f": {
+   "key": "B2-t2-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.956,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "09956bdb772d040b35b2e70f": {
+   "key": "live:C1:HOEREN_DETAIL:Eine Diskussion über Kulturförderung",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0a3901a64208f68f4ff445c3": {
+   "key": "C2-t2-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0a51de65a37a868901b58f3d": {
+   "key": "C2-t3-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0a55d0a816e850b3ef52e570": {
+   "key": "B1-t1-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0a8baad0bed3624379ad2f55": {
+   "key": "live:B1:HOEREN_DETAIL:Eine Beschwerde im Restaurant",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0aff65717f652a657fb457f3": {
+   "key": "A1-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0b18cefe11a354bd4146cf20": {
+   "key": "A1-t2-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0bbe906c74108d9522c6c074": {
+   "key": "A2-t5-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0bda24fdaa54ddd5a5c25302": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Interview über digitale Privatsphäre",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0eeb830f6f2c621fd7ffcd27": {
+   "key": "B1-t2-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f39c9d3a4d243ea27e13bc6": {
+   "key": "B1-t5-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0f4fb2de2c9aecc598f2d13f": {
+   "key": "B2-t4-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "101fd409d0471a8146d9e617": {
+   "key": "B1-t3-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "10fa7055005832ff7be944f4": {
+   "key": "live:A1:HOEREN_DETAIL:Der Wetterbericht im Radio",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "120503daab1a17c409c8a009": {
+   "key": "C1-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "125eb0b8140a68269f008589": {
+   "key": "C2-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "129c13bed051d00eb1e3508a": {
+   "key": "live:A2:HOEREN_DETAIL:Eine Durchsage im Zug",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "145b154c67c2962d42bf8de9": {
+   "key": "A2-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "14b8392539b0e62079c47fe1": {
+   "key": "A2-t4-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "16c7015c65413538eb8e0f78": {
+   "key": "B2-t2-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "176c88e24ad0087876fa40e8": {
+   "key": "B2-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1886130c116a924ad4f442ff": {
+   "key": "live:A1:HOEREN_DETAIL:Durchsage am Bahnhof",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "193a0951ef89c8f8ea77e865": {
+   "key": "C2-t5-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1c2b2bd018f8a7fdf16990ff": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über die Illusion der Kontrolle",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1c6042059e520ff75d129208": {
+   "key": "A1-t2-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1d29326aa4040cdc19def4fc": {
+   "key": "C1-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1d322712452d8af1379bc033": {
+   "key": "A2-t5-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.9,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1d9b5e9d82375057580a9b3c": {
+   "key": "A1-t4-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1e2dc689b99a98e635ad614c": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Beitrag über die Kunst des Zuhörens",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1e6a9af9685f1de83fc704ed": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Beratungsgespräch in der Bank",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1e7183ed401ffb96ad15465b": {
+   "key": "A2-t4-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1e9e4ec3d7cb87f8030d4452": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Experteninterview über Schlaf",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1f54ab3a6c1d9836b3978b69": {
+   "key": "live:B2:HOEREN_DETAIL:Eine Diskussion über die autofreie Innenstadt",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "200c86d4f7604c727c5cbe4c": {
+   "key": "live:C1:HOEREN_DETAIL:Eine Diskussion über das Grundeinkommen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "20d7a92ff1f8c7ef8b0f196a": {
+   "key": "B1-t4-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.906,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "20da781482ff2ae49965a491": {
+   "key": "B1-t3-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.897,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "21cd3d6f91928c1003d04935": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Bericht über ein Stadtfest",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "225f901c71bac07dfae1fc8d": {
+   "key": "A1-t4-hoeren-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "237c5b75575051b751310c01": {
+   "key": "B1-t2-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "23d48441c833a9b567937759": {
+   "key": "B2-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "248f9992f069102eac75197d": {
+   "key": "C1-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "25beb051328d3ab007b2c7bf": {
+   "key": "C1-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "25c6c535162c9bf6d6139365": {
+   "key": "C2-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2698f8f588a0c2d2c232feb4": {
+   "key": "live:B2:HOEREN_TRUE_FALSE:Eine Mitteilung über ein neues Arbeitszeitmodell",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "26dde3ca6b8cd9f41372407f": {
+   "key": "B1-t5-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "285134a6fdea23a90b8bae9d": {
+   "key": "C2-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "28aa6041d25b90a7348bb8e1": {
+   "key": "live:A2:HOEREN_DETAIL:Ein Termin beim Zahnarzt",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2a286f839f3a5d55ffb4eef1": {
+   "key": "A1-t3-hoeren-teil2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2a2bac9faffc5dd713049ac5": {
+   "key": "B1-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2b05b784d9b5a7187ca200ec": {
+   "key": "B2-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2c0a16dd25159ab8d9b6c986": {
+   "key": "B1-t1-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2c29d09f3ea3e529119dddb9": {
+   "key": "live:A1:HOEREN_DETAIL:Beim Einkaufen",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2d306735690b2d357f592d1e": {
+   "key": "B2-t5-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2d570be619ef9b395b1776fa": {
+   "key": "A2-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2d9aab8bed1b0e82ca1e00d9": {
+   "key": "A2-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2e53747d9be5d33de7273b86": {
+   "key": "B1-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.922,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2f1ce629d72397ccb548fd7e": {
+   "key": "C1-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "312beed59eef183a150fe08f": {
+   "key": "A1-t4-hoeren-teil2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "339efd3c0f9153324a039604": {
+   "key": "A1-t1-hoeren-teil2-text3",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "343bfcb4b257d27bc833f992": {
+   "key": "B2-t5-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.915,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "34a915f6d1061242e5ef68d3": {
+   "key": "live:A2:HOEREN_DETAIL:Nachricht: ein verlorener Schlüssel",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "34bad54ca4cf0ba8b05ba5bf": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über die Freiheit der Wahl",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "34fc3b872f3c6b03fb9a0f81": {
+   "key": "A2-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "357657558ec6a676f08f926f": {
+   "key": "live:A2:HOEREN_TRUE_FALSE:Ansage im Museum",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "362a695fedba87f351d4891b": {
+   "key": "A1-t5-hoeren-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "362f8f66e72cef4ca7ae6ce6": {
+   "key": "A1-t5-hoeren-teil2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3632e7a560aef0201c9be1df": {
+   "key": "C1-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "36db5b0cced1b2f87d748908": {
+   "key": "C1-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "384d46fe21d062e0963be18f": {
+   "key": "live:C1:HOEREN_TRUE_FALSE:Ein Feature über Freiwilligenarbeit",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "392c6424fd25d3e17de212b5": {
+   "key": "live:A2:HOEREN_DETAIL:Eine Einladung am Telefon",
+   "ok": true,
+   "recall": 0.938,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "396c44aea88e8d8dfca0a041": {
+   "key": "A2-t2-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3a073e4b04656bd1916ac626": {
+   "key": "A1-t1-hoeren-teil2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3a15645f9240cf447ae20a33": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Vortrag über Optimismus",
+   "ok": true,
+   "recall": 0.94,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3a3f41e0038946db9c588eea": {
+   "key": "C2-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3a7cc2ae711275a35f85e128": {
+   "key": "A2-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3b176579403e0a4baad44c85": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Beitrag über die Kunst des Weglassens",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3b9507ac9934bef6d373b7b4": {
+   "key": "C2-t2-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3c00f1269da3138d8efec600": {
+   "key": "live:A2:HOEREN_DETAIL:Ein Gespräch über das Wochenende",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3cc96b12df1bc5b4163f2aff": {
+   "key": "B1-t3-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3d000b4cedd94e9addfd7e9f": {
+   "key": "C2-t2-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3e1350d5c2e61cc00ec5797c": {
+   "key": "C1-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3e69274cb1a1e62833594f7b": {
+   "key": "C2-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3ecb4350128d303ee9a34cce": {
+   "key": "C2-t1-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3f247d5e42395224654ac765": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Vortrag über das Gedächtnis",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3f929f8698364e04d7f01683": {
+   "key": "C1-t2-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "403790385b3d6fb304ec7905": {
+   "key": "B1-t3-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "404f15cec2e482f90205a6e5": {
+   "key": "A1-t4-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "417fb95f4ed3db8e7f813e67": {
+   "key": "A2-t4-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.85,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "418a92c3f13629d93bb1ce44": {
+   "key": "B1-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "429dbffa995669c100be82e5": {
+   "key": "live:A2:HOEREN_TRUE_FALSE:Wetter und Verkehr im Radio",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "42b16f5d08203cbf23840872": {
+   "key": "live:A2:HOEREN_DETAIL:Eine Umfrage auf der Straße",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "42f943881a55cf869c02ab15": {
+   "key": "A2-t5-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "439d1cfbbd15d034e66a87ed": {
+   "key": "A1-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "44586f6d75efa475c1790b54": {
+   "key": "A1-t5-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "44b3f08650678c757c5764b1": {
+   "key": "B1-t5-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "44cd332e3f3e84adc6438f82": {
+   "key": "A1-t2-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.882,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "46067e4c58fa99de1cd74b96": {
+   "key": "C2-t5-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4678262831c1891422e064a3": {
+   "key": "live:B2:HOEREN_DETAIL:Eine Vorlesung über Sprachen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4810a1c7dc83f4f67d36737e": {
+   "key": "A1-t3-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "48481ba62a0d8e240635182a": {
+   "key": "A2-t5-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "49f6a7bd43114d00e087da30": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Interview über Kunst und Charakter",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4a490dd19a6ef6f65853a9e9": {
+   "key": "A1-t4-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4a5054363d62fe0a7017e50e": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Gespräch über Work-Life-Balance",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4e8824ee5597dfe72418ca97": {
+   "key": "A2-t3-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4edb6bd3edd7d935ad13db29": {
+   "key": "A1-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4fe0b2ef11baf68a7b2c4926": {
+   "key": "A1-t5-hoeren-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4fe753580817dcf29b2a9f98": {
+   "key": "B1-t2-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "50ad79ee5178add4cc755a68": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Vortrag über gesunde Städte",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "51936bb9fa6bc82b9b652342": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Vortrag über Konsum",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5294466c1a91101d1e22f388": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Gespräch im Möbelhaus",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "53a3d868af3a8736902529b7": {
+   "key": "A1-t1-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "542d5f8a5475fc0d351622fc": {
+   "key": "A2-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "544e7c67d599fa7a57c90b47": {
+   "key": "C1-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "56e734b1a31196e7f546c023": {
+   "key": "live:A1:HOEREN_DETAIL:Einen Termin machen",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "575669b72a4e54a98bfcf1db": {
+   "key": "B2-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "576bd9e705ace8703a4ec3b3": {
+   "key": "B1-t4-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "57fac7796e048edef614d2a9": {
+   "key": "A2-t3-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5892c6d50079f0152066440e": {
+   "key": "A2-t5-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "589cf18c683d8dc353529bdd": {
+   "key": "C1-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "59010a9d08d956f464e8cf6e": {
+   "key": "A1-t4-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5939ca25524d520aa1b56283": {
+   "key": "B1-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5c1ad43939f4b7b39c05b137": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Vortrag über gesunde Ernährung",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5da4844e80c2ef7070b5d11b": {
+   "key": "A1-t3-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.867,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5e60db272e5783a0de34b6f1": {
+   "key": "C2-t3-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5ed9eb435172dd51b08c064b": {
+   "key": "A2-t3-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5ef1d32b409ff911bb23cb7b": {
+   "key": "A1-t4-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "601fb411eda2e4df4757242b": {
+   "key": "live:A1:HOEREN_DETAIL:Telefonnachricht: eine Verabredung",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "61b92980629efda4d86044f6": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über das Vergessen",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6446c8281b0948a696b3d920": {
+   "key": "A2-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6461cd1662574130008ffc1f": {
+   "key": "B1-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "648a0f6a989b00369c945412": {
+   "key": "A2-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "65d42ba7998b09d105391128": {
+   "key": "A2-t1-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.931,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "66cf4391b0a90fa340c9c84d": {
+   "key": "A1-t3-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "66dba635ccb61675e751f3c2": {
+   "key": "A1-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "67fb060a041e2f2cb88b28d1": {
+   "key": "C1-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "68ba4ff458dca55c0dced862": {
+   "key": "B1-t1-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "68db187db2fdd3377e1c2da5": {
+   "key": "live:A2:HOEREN_DETAIL:Werbung im Radio",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "691ed08a5a39f1daeb1715cc": {
+   "key": "C1-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "69213b8003ca5354dd8ab0f0": {
+   "key": "B1-t2-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "69a470280895fdbd118fc35d": {
+   "key": "C2-t2-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6b287fbf33f2d36fe816e613": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Interview über ein Hobby",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6bb0a2b5d9966386e8482a19": {
+   "key": "A2-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6c6e8084107dcc2cb23b9ccb": {
+   "key": "C2-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6cf0a7ffdfd9cb2dee3090c3": {
+   "key": "live:A2:HOEREN_DETAIL:Im Reisebüro",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6d95ae337e6b5eb499ddf9ff": {
+   "key": "C2-t4-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6da6065c995a29a67c9b520b": {
+   "key": "C2-t3-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6dae8da971c52b11575d03dc": {
+   "key": "A1-t1-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6ddac6cd52ded02ea57e875e": {
+   "key": "A2-t1-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6de16db6001b47099690bca4": {
+   "key": "live:A2:HOEREN_DETAIL:Ein Problem im Hotel",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6e4b1473b51167ccbdbeb279": {
+   "key": "B2-t3-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6eab5781c0f006608da36dc0": {
+   "key": "A2-t4-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6fc5137d7f11937f96b4a3b8": {
+   "key": "A1-t5-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "705c45f23ef5b5576f9fc31a": {
+   "key": "A1-t3-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "70789dbb65efa21dc84f727a": {
+   "key": "A1-t2-hoeren-teil1-text6",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 2,
+   "ear": "medium"
+  },
+  "70ca1752d9494614ffaea1f6": {
+   "key": "B1-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "70e96fbcec947d49c889c838": {
+   "key": "B2-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "724e72f3184d464b634584c9": {
+   "key": "B1-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7317f477b9f736ffd41a2f40": {
+   "key": "live:A2:HOEREN_DETAIL:Anmeldung im Fitnessstudio",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7362ca58b604f3056e33971a": {
+   "key": "A2-t2-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "758d28a79fedc3b8e626946c": {
+   "key": "live:A1:HOEREN_DETAIL:Ein Gespräch über Hobbys",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "76e4dccf522acf01e5fbc743": {
+   "key": "C1-t3-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "77119b6c9fc09b436dd021af": {
+   "key": "B2-t4-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.94,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "7822d4292507d5a7d7da54f1": {
+   "key": "C2-t5-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "78b97dc83752d013d1d76858": {
+   "key": "B2-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "78e4dda5e4956318019117ee": {
+   "key": "A2-t5-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "790f24972ce9480952d02fa0": {
+   "key": "A2-t4-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7965fa5c9927e796d3ec5801": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Interview über digitales Lernen",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7b81cb03d1538aa0dcb9d88b": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Vortrag über Entscheidungen",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7b8a0d2d1bddcea5586732c0": {
+   "key": "B1-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "7bd4642b33b0652a918a3b37": {
+   "key": "A1-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7c286d50054bee68163ca2c7": {
+   "key": "B1-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7cc87a065100ac6f55c4394a": {
+   "key": "B2-t5-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7d1b072e566990b5720a8a45": {
+   "key": "B1-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7d709ee0c8bd222831fefe49": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Beitrag über Optimismus",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7e91d3a1fd60e33609e5ef26": {
+   "key": "B1-t1-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7eb2684b0d0d469541cdd961": {
+   "key": "C1-t5-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "807bf519170f78ab07c026b5": {
+   "key": "A2-t1-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "829e6bd67bfeaf66f05e88c9": {
+   "key": "live:B1:HOEREN_DETAIL:Tipps von einem Experten",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "83631d3dd9bb0dee4f850184": {
+   "key": "B2-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8378e640aeec30bfa8004e72": {
+   "key": "A1-t5-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 0.92,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "84626ef62993aab9d8380060": {
+   "key": "A2-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "853aba35466420afbdab51d6": {
+   "key": "B2-t1-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "85ce55dafbf07e8330586dc8": {
+   "key": "live:A1:HOEREN_DETAIL:Der Bus hat Verspätung",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "893f99559ea2e1d9dc8397bb": {
+   "key": "A2-t1-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8944b735b21af9c5f3f42578": {
+   "key": "A2-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "899fc2e4fef380d546738f0c": {
+   "key": "A2-t3-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8bc9f79b34a02367a1378b5c": {
+   "key": "live:B1:HOEREN_DETAIL:Eine Mitteilung am Arbeitsplatz",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8c2dbb9b4eb077ce76d67847": {
+   "key": "live:B1:HOEREN_DETAIL:Zwei Meinungen über das Auto",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8d7dcc29a743aeea3d319258": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Interview: Berufswechsel mit 40",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8fa60e94518b24ed8ca83d2a": {
+   "key": "live:B2:HOEREN_TRUE_FALSE:Eine Durchsage zur Renovierung der Bibliothek",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9170a3a34720abc127aa81d7": {
+   "key": "C1-t1-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.997,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9208c5a1bf74748beabfcb26": {
+   "key": "live:A1:HOEREN_DETAIL:Im Restaurant bestellen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9305d39a84cbeede60f44a73": {
+   "key": "C1-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9312ec256f10e0d103063f3a": {
+   "key": "B2-t3-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "94bdf66b637ff3e8745a2189": {
+   "key": "A2-t1-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "951f580e4c71347b6840a7b2": {
+   "key": "C2-t1-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.919,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "957729a9594dec97bec9bb09": {
+   "key": "A2-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "95ec05a0bff8b0ff20dee10a": {
+   "key": "C2-t1-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "97de4f90cf2ab8b1fe5c453e": {
+   "key": "B1-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "98959bd9bcef5bb6fdf2a797": {
+   "key": "C2-t4-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "999b14d769282f73c0c0ea99": {
+   "key": "live:A1:HOEREN_DETAIL:Wo ist die Post?",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "99fdec10d9b74eb1d17d39af": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Interview über Mehrsprachigkeit",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9a0be9983459a8f6bd81f8d9": {
+   "key": "A2-t5-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9a227cd5065f23f09260ba08": {
+   "key": "A1-t1-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9a33ff28d43ecbc9abb7b360": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über Individuum und Gemeinschaft",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9a7ae8aaa54255fcd06b438d": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Interview über Stadtnatur",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9b212e4a062de6d47fb4a26e": {
+   "key": "A2-t2-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9c6883b403e4091b825867fb": {
+   "key": "B2-t5-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9c70046ac220b65af6c2ddaf": {
+   "key": "live:B1:HOEREN_DETAIL:Eine Nachricht über eine Terminänderung",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9c9d667e9a47ce1aef5cdddb": {
+   "key": "B1-t5-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9ca4aa44488c7e77b92fa24d": {
+   "key": "A1-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9d76bd237674a3c95dc02972": {
+   "key": "A2-t4-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9dd1d9f6bf31aac739e7a453": {
+   "key": "C2-t4-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9e0e87ae3b2b0d112f8b76aa": {
+   "key": "B1-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9e50dab2163c6305f43450c7": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Gespräch über die Wohnungssuche",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a14d5e8f472075b42f809910": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Vortrag über Gewohnheiten",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a2ae36d0f9cd90a1b60dcb21": {
+   "key": "C2-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a3e3507466c7c065b0437f1a": {
+   "key": "A1-t3-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a40bd36be488875725b11cde": {
+   "key": "C1-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a46e6643ac84861cb6059803": {
+   "key": "A1-t2-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a5787405b83f3b56a47df443": {
+   "key": "B2-t4-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a6f69ebcd7a0e6e7f935ef0d": {
+   "key": "A2-t1-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a7902bcd038bd150214e95cb": {
+   "key": "A1-t2-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 0.895,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a852f6bb22175a35b621c3be": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Gespräch über einen Umzug ins Ausland",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a90f15a52e85729c4fa6cf8c": {
+   "key": "A1-t1-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a9fcb42df580d2e83b63493a": {
+   "key": "B2-t1-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "aa2d3a02fda912b996a547ab": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Beitrag über Reisen und Umwelt",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "aa35ae6ddd9a25527806d358": {
+   "key": "A1-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "aa5e17b87cdb5235f32ae785": {
+   "key": "A1-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ab3a76b6c4839e68475efd31": {
+   "key": "A1-t4-hoeren-teil2-text2",
+   "ok": true,
+   "recall": 0.909,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ab4738b7f389abca48ab8faa": {
+   "key": "A2-t2-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ac881d1e156e7ccfd4bbd7e1": {
+   "key": "A2-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ac964bb354359c39c32307da": {
+   "key": "B2-t5-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "acb622e8c77cb517144cacb3": {
+   "key": "live:C2:HOEREN_DETAIL:Eine Diskussion über das Messen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "acf54376b38eb603d717d82c": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über Ironie",
+   "ok": true,
+   "recall": 0.937,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "adee337008ae61619333f6d9": {
+   "key": "A2-t1-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ae14a1c2583870eccdcd92c2": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Gespräch über soziale Medien",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ae2ac6f99e8ea06ec2ed9a40": {
+   "key": "B2-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ae861706d589f728f32e9630": {
+   "key": "B1-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ae8d1d6b3301394c93ad064b": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Interview über Stadtentwicklung",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "aeaa51d5283fd0665cd8d19a": {
+   "key": "B2-t4-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.949,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "af735098c30fb2a0a6debd98": {
+   "key": "A2-t1-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "af929882d68465145cce9d90": {
+   "key": "C2-t4-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.94,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "b06d2ed0e0369924cce88760": {
+   "key": "C1-t4-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b0c41611b381442e3ef9285e": {
+   "key": "A1-t3-hoeren-teil2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b131cd5d25aa97ab457ff4ec": {
+   "key": "A1-t3-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b1c950c902e7c55cb86d16b3": {
+   "key": "C2-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b20a02151d8acf75675cadb3": {
+   "key": "live:C2:HOEREN_DETAIL:Eine Diskussion über Fortschritt",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b22a168edad7a0afda3ecbe9": {
+   "key": "B2-t1-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b2bf19f7b258ae617dcfd159": {
+   "key": "live:A2:HOEREN_DETAIL:Im Elektrogeschäft",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b32b586896a55df8cdb93bf2": {
+   "key": "B2-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b3944a060534dfaa6595d380": {
+   "key": "B2-t1-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b60bc6f4972fcbfa9f96d228": {
+   "key": "A1-t4-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b63d2de522dc76bec46c64d2": {
+   "key": "A2-t3-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b66a9618cf7ed122d26a1e50": {
+   "key": "A1-t5-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b6c2f9c24ce0bbd0e66dacd3": {
+   "key": "live:B1:HOEREN_TRUE_FALSE:Wettervorhersage für das Wochenende",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b7ee849e40f87300b92bd3a2": {
+   "key": "B2-t4-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b88216bbabd81d48014220fe": {
+   "key": "A1-t5-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b8a592f4b8cd0c1ea1da111f": {
+   "key": "B1-t1-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.9,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ba2de15784d38379e54976d7": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Vortrag über den Nutzen des Nutzlosen",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "bbab83cc8ec193d7b62d421d": {
+   "key": "B2-t3-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "bc4a4b767b3c5a343023f2cf": {
+   "key": "C2-t1-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.991,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bd03e6b8cca103bcfc5268cf": {
+   "key": "A1-t5-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "be8662c224abfc5d4506d4d8": {
+   "key": "live:A1:HOEREN_DETAIL:Ansage in der Arztpraxis",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bf6caf5825aa3c741718ee57": {
+   "key": "A1-t2-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bfabf19cf0511ff9da591a12": {
+   "key": "A1-t5-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bfde364fbbae2563149f6613": {
+   "key": "A1-t3-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c13a81542daa40a30d43108f": {
+   "key": "B1-t3-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c16726fb9577c8b737875d03": {
+   "key": "A1-t1-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c395938288c3616a69aef301": {
+   "key": "live:A1:HOEREN_DETAIL:Eine Wegbeschreibung",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c4f777355f071d2aaa8682f4": {
+   "key": "A2-t3-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c69af4590603136e37d2d34b": {
+   "key": "A2-t5-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c7a2394a7771bfcccb2c934a": {
+   "key": "B1-t4-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c7d445cdd6ad7f9adf898efe": {
+   "key": "live:C2:HOEREN_TRUE_FALSE:Ein Feature über das Mitgefühl",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c91631fb28c97d2da21c94ff": {
+   "key": "B2-t5-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c9587f0c846624596a707efb": {
+   "key": "live:A1:HOEREN_TRUE_FALSE:Ansage im Schwimmbad",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c9fbad2fea624aa232ac6ce1": {
+   "key": "A2-t2-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ca21fb64f2aa2bedf4996f7c": {
+   "key": "B1-t2-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ca29fb13cd272b90bb2e309e": {
+   "key": "B2-t3-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "caa3ce645650f492903208c9": {
+   "key": "A2-t2-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cb04fa449bc40623929b4239": {
+   "key": "live:B1:HOEREN_DETAIL:Ein Interview über das Reisen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cc0aee2e2af541b9af4fb1e4": {
+   "key": "C2-t5-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "cc72b74371a0528b9b4fae2a": {
+   "key": "live:B1:HOEREN_TRUE_FALSE:Durchsage am Bahnhof: Streik",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cc8ea6a7a41e07413a535353": {
+   "key": "A1-t4-hoeren-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cd62c80e8aa36248b71bbb07": {
+   "key": "B1-t2-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cf942029234a0d664878f356": {
+   "key": "A2-t5-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d1a55a200739129bfc766ad5": {
+   "key": "C2-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d1e2604e89a04390809f171a": {
+   "key": "A1-t1-hoeren-teil3-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d2805e6d7c5d4401073ca7c8": {
+   "key": "B1-t4-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d39fb8a99e589aaa821d1ecc": {
+   "key": "A2-t2-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d3b67b7a375b535f90e89207": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Radiobeitrag über das Ehrenamt",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d3b78add81c2a0a5e2c1718f": {
+   "key": "C1-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d422c9b63517eb57e2dbacd4": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Interview über Authentizität",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d52727a7628f8f19b6d8f74a": {
+   "key": "C2-t4-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d610d4ae7324901db5905b9c": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Beitrag über Kreativität und Langeweile",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d67fdb76830133a26c5a90d7": {
+   "key": "A1-t2-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d764e656e18a67c272256b4b": {
+   "key": "B2-t4-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "dac0f28730cf874eb6717b6d": {
+   "key": "A1-t1-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "db042f6859f88ed7a7e5e89c": {
+   "key": "C2-t1-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "db18681883254747a5a146e5": {
+   "key": "A2-t4-hoeren-teil3-text4",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "dc2858c587caef9a69354a5c": {
+   "key": "A2-t3-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "dc573d40b4f8f8306c0b65e4": {
+   "key": "B2-t2-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "dcfe6347e8fd25c54fb824ce": {
+   "key": "A1-t5-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dcfed8c51180978acb9bd84a": {
+   "key": "live:B1:HOEREN_DETAIL:Eine Stadtführung",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dde3662547809c1e77a7faa4": {
+   "key": "C2-t5-hoeren-teil2-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ddfc6f10b7146d91380a411e": {
+   "key": "live:A1:HOEREN_DETAIL:Ansage am Flughafen",
+   "ok": true,
+   "recall": 0.882,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "de521ba971eef324bd4974e6": {
+   "key": "A1-t2-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "df1eeacb00f2bfd3e00f7ecd": {
+   "key": "A2-t2-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e13bcf9027803c238c9a2d73": {
+   "key": "live:C2:HOEREN_DETAIL:Eine Diskussion über die Grenzen der Toleranz",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e19c23eaeec284a6f0738e01": {
+   "key": "live:C2:HOEREN_DETAIL:Ein Interview über den Sinn der Arbeit",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e2462cab3bd8a3a62f7e369d": {
+   "key": "A1-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e2c3b73b7ffbef59e979aa34": {
+   "key": "A1-t1-hoeren-teil2-text2",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e2fdcd380160d4dc1887b3e5": {
+   "key": "B2-t4-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e3dc4bb27ca82c68ce48ab6a": {
+   "key": "A1-t3-hoeren-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e40c92e9c354e958b88b1023": {
+   "key": "A1-t1-hoeren-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e4ddf6621bc0e721fa12e4f1": {
+   "key": "B1-t3-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.911,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e51247807bfbfc8485b83f11": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Beitrag über die Macht der Sprache",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e5153cbc6f0d66b84db28c40": {
+   "key": "live:A1:HOEREN_DETAIL:Nachricht auf dem Anrufbeantworter",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e6e72dc57dd71902f50f6daa": {
+   "key": "A2-t1-hoeren-teil3-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e77aaa067c3c4800f2c18dd9": {
+   "key": "A1-t5-hoeren-teil2-text2",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e7b76039afb5910c12193de4": {
+   "key": "B2-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e93f9ba85d997c26fc429a08": {
+   "key": "A2-t3-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "eb4d99ab1f19f1822ee99140": {
+   "key": "live:A1:HOEREN_TRUE_FALSE:Durchsage im Kaufhaus",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ecde1f228b6ef1e3db3835fb": {
+   "key": "A1-t2-hoeren-teil2-text2",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ed07103f475b96225b3641b9": {
+   "key": "live:C1:HOEREN_DETAIL:Eine Diskussion über Tourismus",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ed8d69e714ddc4ef06fae4fd": {
+   "key": "B1-t5-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ee13ab7bc891cc975e559e6e": {
+   "key": "live:A2:HOEREN_DETAIL:Eine Reise planen",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "eea77a19166f2972efdf7196": {
+   "key": "A2-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ef45dd58d7bf82fd3eea8b1a": {
+   "key": "B2-t3-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ef550de4bd9cb967be48048d": {
+   "key": "A1-t4-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f04f5cbed8d17bd41c9c97b3": {
+   "key": "B2-t2-hoeren-teil1-text1",
+   "ok": true,
+   "recall": 0.925,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "f12033281b6cf010e2ce9b48": {
+   "key": "live:C1:HOEREN_DETAIL:Ein Beitrag über Fehlerkultur",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f1de02a54a99eb3b4173e909": {
+   "key": "live:B1:HOEREN_DETAIL:Eine Nachricht über einen Kurs",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f260a58fdf11051f71e76eff": {
+   "key": "A1-t2-hoeren-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f38ec241e00c38ac7349b68a": {
+   "key": "A1-t3-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f4941cdc6b42a79a38ebda45": {
+   "key": "A2-t3-hoeren-teil1-text5",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f545eb3b84d85b377ea89f86": {
+   "key": "A1-t2-hoeren-teil2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f7cf49f6b197fc3e47175f88": {
+   "key": "live:A2:HOEREN_DETAIL:Ein Anruf wegen einer Wohnung",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f7e36ce9932fb7ddd3fe21ba": {
+   "key": "A1-t1-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f8fb8bf4e08177c87f195c27": {
+   "key": "A2-t4-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f94ee483927f306e8d58c543": {
+   "key": "live:B2:HOEREN_DETAIL:Ein Gespräch über ehrenamtliche Arbeit",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f9d6af92232981177daec5d5": {
+   "key": "A2-t2-hoeren-teil1-text2",
+   "ok": true,
+   "recall": 0.903,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "f9fea4e3f043fcea94b737c6": {
+   "key": "B2-t2-hoeren-teil4-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "fadcbb7884979bfe4f2375c9": {
+   "key": "A1-t3-hoeren-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fba115fd0f190cbf05b7d401": {
+   "key": "live:A2:HOEREN_DETAIL:Eine Nachricht von der Schule",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fbab929b89c4f79c59501939": {
+   "key": "A2-t4-hoeren-teil3-text3",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "fc36ddbe699c4c62bb78db8e": {
+   "key": "C2-t3-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.937,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "fcfdd6eb8f6573f0dbbd0d4a": {
+   "key": "A1-t3-hoeren-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fe239a708b13923c9b161971": {
+   "key": "B1-t4-hoeren-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fe5411b02c936d7a6ff4f7a5": {
+   "key": "C2-t1-hoeren-teil1-text3",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "fe756a3bc6e664350f7a4b43": {
+   "key": "live:A1:HOEREN_DETAIL:Durchsage im Supermarkt",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  }
+ }
+}

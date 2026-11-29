@@ -34,7 +34,9 @@ export function listenWords(s: string): string[] {
     .replace(/[’‘`´]/g, "'")
     .replace(/€/g, " euro ")
     .replace(/%/g, " prozent ")
-    .replace(/(\d)[-–/](?=\d)/g, "$1") // "0171-345-689": one phone number, said digit by digit
+    // "0171-345-689" or "0171 345 689": one phone number (it starts with 0), said digit by digit
+    .replace(/\b0\d+(?:[ \-–/]\d+)+/g, (m) => m.replace(/[ \-–/]/g, ""))
+    .replace(/(\d)[-–/](?=\d)/g, "$1")
     .replace(/(\d)[:.,](\d)/g, "$1 $2")
     .replace(/([a-zäöü])(\d)/g, "$1 $2") // "A7", "B12": a letter, then the number
     .replace(/(\d)([a-zäöü])/g, "$1 $2")
