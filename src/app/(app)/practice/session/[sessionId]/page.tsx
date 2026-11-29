@@ -14,6 +14,7 @@ import type { GoetheModule } from "@prisma/client";
 import { isModelltest } from "@/lib/rr420/format";
 import { sanitizeModelltest, type ClientModelltest } from "@/lib/rr420/modelltest";
 import { ModelltestComposer } from "@/components/goethe/ModelltestComposer";
+import { RR420_TRADEMARK } from "@/lib/rr420/labels";
 
 // Strip any server-only answer key before sending the payload to the client.
 // Objective items (Lesen, Hören) keep their questions but lose the `answer` field;
@@ -50,7 +51,12 @@ export default async function SessionPage({
   if (!session) notFound();
 
   if (session.status === "COMPLETED") {
-    return <GoetheSessionResult session={session} attempts={session.attempts} />;
+    return (
+      <>
+        <GoetheSessionResult session={session} attempts={session.attempts} />
+        {session.attempts.some((a) => isModelltest(a.item.payload)) && <p className="mx-auto mt-6 max-w-2xl text-xs text-almi-text-muted">{RR420_TRADEMARK}</p>}
+      </>
+    );
   }
 
   const current = session.attempts.find((a) => a.sessionStep === session.currentStep);
@@ -84,6 +90,7 @@ export default async function SessionPage({
             {isLast ? "See results →" : "Next step →"}
           </button>
         </form>
+        {isModelltest(current.item.payload) && <p className="text-xs text-almi-text-muted">{RR420_TRADEMARK}</p>}
       </div>
     );
   }
@@ -109,6 +116,7 @@ export default async function SessionPage({
         payload={sanitizePayload(current.module, current.item.payload)}
       />
       )}
+      {isModelltest(current.item.payload) && <p className="text-xs text-almi-text-muted">{RR420_TRADEMARK}</p>}
     </div>
   );
 }

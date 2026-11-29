@@ -166,5 +166,18 @@ await t("every RR-420 gate PASSES on the shipped state", () => {
   assert.deepEqual(bad.map(([n, p]) => `${n}: ${p.slice(0, 3).join(" | ")}`), []);
 });
 
+await t("RR-424: the Modelltest test page and result page render the trademark line (RR420_TRADEMARK)", async () => {
+  const { readFileSync } = await import("node:fs");
+  const src = readFileSync(new URL("../../src/app/(app)/practice/session/[sessionId]/page.tsx", import.meta.url), "utf8");
+  assert.match(src, /import \{[^}]*\bRR420_TRADEMARK\b[^}]*\} from "@\/lib\/rr420\/labels"/, "the session page imports RR420_TRADEMARK");
+  const scored = src.slice(src.indexOf('if (current.status === "SCORED")'), src.indexOf("\n  return (", src.indexOf('if (current.status === "SCORED")')));
+  const testPage = src.slice(src.lastIndexOf("\n  return ("));
+  const rendersLine = (block: string) => /isModelltest\([^)]*\)\s*&&\s*<p className="text-xs text-almi-text-muted">\{RR420_TRADEMARK\}<\/p>/.test(block);
+  assert.ok(rendersLine(scored), "the result page (SCORED step) renders the trademark line for a Modelltest");
+  assert.ok(rendersLine(testPage), "the test page (IN_PROGRESS step) renders the trademark line for a Modelltest");
+  const completed = src.slice(src.indexOf('if (session.status === "COMPLETED")'), src.indexOf("const current ="));
+  assert.match(completed, /isModelltest\(a\.item\.payload\)\)\s*&&\s*<p className="[^"]*text-xs text-almi-text-muted">\{RR420_TRADEMARK\}<\/p>/, "the session result page (after 'See results') renders the trademark line for a Modelltest");
+});
+
 console.log(`RR-420 tests: ${pass} pass, ${fail} fail`);
 process.exit(fail ? 1 : 0);
