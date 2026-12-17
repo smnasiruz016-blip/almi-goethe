@@ -52,7 +52,7 @@ export const MODULE_DEFS: Record<GoetheModule, ModuleDef> = {
     label: "Hören (Listening)",
     scoringMode: "DETERMINISTIC",
     live: true,
-    blurb: "Listen to German audio and answer questions. The audio is recorded in advance with German voices.",
+    blurb: "Listen to German audio and answer questions. The audio is pre-rendered with computer-generated German voices.",
   },
   SCHREIBEN: {
     module: "SCHREIBEN",

@@ -13,6 +13,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import type { GoetheModule } from "@prisma/client";
+import { countWords } from "@/lib/rr452/words";
 
 const SUBMIT_BTN =
   "inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60";
@@ -287,7 +288,7 @@ function WritingComposer({ attemptId, prompt, payload }: { attemptId: string; pr
     wordMin?: number;
     wordMax?: number;
   };
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+  const words = countWords(text); // RR-452: the one shared rule
   const isSurvey = !!p.topic;
 
   return (

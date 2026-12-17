@@ -8,12 +8,12 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiGoethe Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, full-length practice, and CEFR-level estimates across A1–C2.",
+    "AlmiGoethe Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, 60 whole Lesen and Hören Modelltests, and CEFR-level estimates across A1–C2.",
 };
 
 const FEATURES = [
   "Honest AI feedback on Schreiben and Sprechen",
-  "Full-length practice across all four skills",
+  "60 whole Lesen and Hören practice tests (Modelltests) plus a 4-module mock",
   "CEFR-level estimates (A1–C2), shown as bands (never a fabricated overall)",
   "Adaptive practice that adjusts to your level",
   "Original material — never copied from Goethe",
@@ -35,7 +35,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
-            One subscription. Honest AI feedback and full-length practice. Cancel anytime.
+            One subscription. Honest AI feedback and whole practice tests. Cancel anytime.
           </p>
         </div>
 

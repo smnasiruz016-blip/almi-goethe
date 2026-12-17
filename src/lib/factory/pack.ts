@@ -37,9 +37,9 @@ export type PackWordRow = { number: string; level: ModelLevel; total: number };
 export type Pack = { file: string; title: string; author: string; date: string; items: PackItem[]; wordTable: PackWordRow[] };
 
 /** a word = a run of characters between spaces that holds a letter or a digit ("15" counts, a lone dash does not) */
-export function countWords(text: string): number {
-  return text.split(/\s+/).filter((t) => /[\p{L}\p{N}]/u.test(t)).length;
-}
+// RR-452: the one shared rule (src/lib/rr452/words.ts), re-exported for the factory
+export { countWords } from "@/lib/rr452/words";
+import { countWords } from "@/lib/rr452/words";
 
 const stripBold = (s: string) => s.replace(/\*\*([^*]+)\*\*/g, "$1");
 

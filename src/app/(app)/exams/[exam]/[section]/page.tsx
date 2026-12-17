@@ -1,4 +1,4 @@
-// Practice one section item. Loads a random active ExamItem (answer key stripped),
+// Practice one section item. Loads the learner's next active ExamItem (RR-452 sweep; answer key stripped),
 // opens writing/speaking to paid users and the free 48 hours (RR-397), and hands off to the client runner, which
 // submits to /api/exams/submit and renders the exam's own honest result.
 
@@ -18,11 +18,11 @@ export default async function ExamSectionPracticePage({
   searchParams,
 }: {
   params: Promise<{ exam: string; section: string }>;
-  searchParams: Promise<{ land?: string }>;
+  searchParams: Promise<{ land?: string; after?: string }>;
 }) {
   const user = await requireUser();
   const { exam: examSlug, section: sectionSlug } = await params;
-  const { land } = await searchParams;
+  const { land, after } = await searchParams;
   const examDef = examBySlug(examSlug);
   if (!examDef) notFound();
   const sectionDef = sectionDefFor(examDef.exam, sectionSlug);
@@ -36,7 +36,7 @@ export default async function ExamSectionPracticePage({
 
   const result = needsPaid
     ? null
-    : await pickClientItem(examDef.exam, sectionDef.key, { bundesland: land });
+    : await pickClientItem(examDef.exam, sectionDef.key, { bundesland: land, userId: user.id, after: after ?? null });
   const item = result?.kind === "item" ? result.item : null;
   const choices = result?.kind === "choice" ? result.items : null;
   const needsLand = result?.kind === "needs-bundesland";
@@ -116,6 +116,15 @@ export default async function ExamSectionPracticePage({
             </p>
           )}
           <ExamItemRunner item={item} isTestDaf={testDaf} thresholdPending={thresholdPending} />
+          {/* RR-452: the learner's sweep. Next item moves on from the item on screen to the next one of their own order that
+              they have not had this round, so pressing it again and again reaches every item of the section. */}
+          <Link
+            href={`/exams/${examSlug}/${sectionSlug}?${land ? `land=${land}&` : ""}after=${item.id}`}
+            data-testid="next-item"
+            className="inline-flex min-h-[44px] items-center font-semibold text-almi-coral-text hover:underline"
+          >
+            Next item →
+          </Link>
         </>
       )}
 

@@ -95,7 +95,7 @@ export function ExamsIndexPage() {
       <Hero
         eyebrow="German & Austrian exams"
         title="German and Austrian exams — for study, work, citizenship and integration"
-        intro="Eight separate exams, each with its own real format and scoring — across Germany and Austria. Pick the one your goal needs, see what it takes from your country, and practise free."
+        intro="Eight separate exams, each with its own sections, task types and scoring — across Germany and Austria. Pick the one your goal needs, see what it takes from your country, and practise free."
       />
       <section className="mt-10 space-y-4">
         {ALL_EXAM_SEO.map((e) => (

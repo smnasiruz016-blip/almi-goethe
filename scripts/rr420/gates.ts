@@ -134,7 +134,8 @@ export function gateSeedPath(): string[] {
   const imports = [...append.matchAll(/from "(\.\/[^"]+)"/g)].map((m) => m[1]).sort();
   if (imports.join(",") !== "./_failure,./hoeren,./lesen,./schreiben,./sprechen") out.push(`append.ts imports changed: ${imports.join(",")}`);
   const session = readFileSync(join(ROOT, "src", "lib", "goethe", "session.ts"), "utf8");
-  if (!/const notMt = \{ topicTag: \{ not: MT_TOPIC \} \};/.test(session) || (session.match(/\.\.\.notMt/g) ?? []).length < 3) out.push("the practice picker does not exclude Modelltests");
+  // RR-452: one picker query (the learner's sweep) instead of three random tries; every picker query must still spread notMt
+  if (!/const notMt = \{ topicTag: \{ not: MT_TOPIC \} \};/.test(session) || (session.match(/\.\.\.notMt/g) ?? []).length < (session.match(/prisma\.goetheItem\.findMany\(/g) ?? []).length - (session.match(/findMany\(\{\s*where: \{ id: input\.itemId/g) ?? []).length) out.push("the practice picker does not exclude Modelltests");
   return out;
 }
 

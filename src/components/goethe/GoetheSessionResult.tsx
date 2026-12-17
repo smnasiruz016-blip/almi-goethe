@@ -27,7 +27,7 @@ export function GoetheSessionResult({
     <div className="mx-auto max-w-2xl space-y-6">
       <header>
         <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">
-          {isMock ? "Full mock" : "Practice set"} · {session.level} · result
+          {isMock ? "4-module mock" : "Practice set"} · {session.level} · result
         </p>
         <h1 className="mt-1 text-2xl font-semibold text-almi-ink">Your practice estimates</h1>
         <p className="mt-1 text-sm text-almi-text-muted">{LEVEL_LABEL[session.level]}</p>

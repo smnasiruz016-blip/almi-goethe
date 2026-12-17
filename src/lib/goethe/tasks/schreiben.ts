@@ -12,6 +12,7 @@ import { z } from "zod";
 import type { GoetheLevel } from "@prisma/client";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
+import { countWords } from "@/lib/rr452/words";
 
 export const schreibenPayloadSchema = z.object({
   situation: z.string(),
@@ -90,9 +91,7 @@ function extractJson(text: string): unknown {
   return JSON.parse(text.slice(start, end + 1));
 }
 
-function wordCount(s: string): number {
-  return s.trim() ? s.trim().split(/\s+/).length : 0;
-}
+const wordCount = countWords; // RR-452: the one shared rule
 
 /** Evaluate a German Schreiben response against the four Goethe criteria with
  *  Claude Sonnet, at the candidate's CEFR level. */
