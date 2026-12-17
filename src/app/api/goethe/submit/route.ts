@@ -84,7 +84,7 @@ export async function POST(req: Request): Promise<NextResponse> {
     if (attempt.session?.mode === "MOCK") {
       if (!hasPaidAccess(user)) {
         return NextResponse.json(
-          { ok: false, error: "The full mock is part of a subscription. Unlock for $12/month.", upgradeUrl: "/pricing" },
+          { ok: false, error: "The 4-module mock is part of a subscription. Unlock for $12/month.", upgradeUrl: "/pricing" },
           { status: 402 },
         );
       }

@@ -17,6 +17,7 @@ import {
   honestyClause,
 } from "@/lib/exams/graders/originality";
 import type { ProductivePayload, SpeakingResponse, WritingResponse } from "@/lib/exams/tasks";
+import { countWords } from "@/lib/rr452/words";
 
 const TRAIT = z.enum(["strong", "adequate", "limited"]);
 type Trait = z.infer<typeof TRAIT>;
@@ -93,9 +94,7 @@ function extractJson(text: string): unknown {
   return JSON.parse(text.slice(start, end + 1));
 }
 
-function wordCount(s: string): number {
-  return s.trim() ? s.trim().split(/\s+/).length : 0;
-}
+const wordCount = countWords; // RR-452: the one shared rule
 
 /** Grade a productive response with Sonnet into a 0..1 fraction + trait feedback. */
 export async function evaluateProductive(input: {

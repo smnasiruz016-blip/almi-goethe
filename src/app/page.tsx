@@ -48,7 +48,7 @@ const PRICING_LINES = [
   "Honest AI feedback on Schreiben and Sprechen, level-aware (A1–C2)",
   "Free, auto-marked Lesen and Hören practice",
   "A per-module points estimate with the 60% pass mark, shown as ranges",
-  "Full mock for any level — all four modules in exam order",
+  "A 4-module mock at any level: one task from each module, in exam order",
   "Original German practice material — never copied from the Goethe-Institut",
   "Try free for 48 hours, no card. Then $12/month, cancel anytime",
 ] as const;
@@ -60,7 +60,7 @@ const FAQ = [
   },
   {
     q: "Which levels does AlmiGoethe cover?",
-    a: "All six CEFR levels: A1, A2, B1, B2, C1 and C2. You choose your level in your account, and your practice and full mock run at that level. The standards the AI applies are level-aware — an A1 short message and a C1 essay are judged very differently.",
+    a: "All six CEFR levels: A1, A2, B1, B2, C1 and C2. You choose your level in your account, and your practice and 4-module mock run at that level. The standards the AI applies are level-aware — an A1 short message and a C1 essay are judged very differently.",
   },
   {
     q: "Is the content in German?",
@@ -144,7 +144,7 @@ export default function Home() {
               Original German practice for all four modules at every CEFR level (A1–C2), with a
               per-module points estimate and the 60% pass mark — so you know exactly what to work on next.
               Preparing for a specific exam instead? We also cover TestDaF, telc, DSH, the DTZ, the
-              Einbürgerungstest and Austria&apos;s ÖSD — each on its real format.
+              Einbürgerungstest and Austria&apos;s ÖSD — each with its own sections and task types.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link
@@ -214,7 +214,7 @@ export default function Home() {
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center text-3xl font-semibold text-almi-ink">Six levels, one place to prepare</h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-base text-almi-text-muted">
-            Choose your CEFR level and every module and full mock runs at that standard.
+            Choose your CEFR level and every module and the 4-module mock run at that standard.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {LEVELS.map((v) => (
@@ -255,8 +255,8 @@ export default function Home() {
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Taking a specific German or Austrian exam?</h2>
           <p className="mt-3 text-base text-almi-text">
-            Practise the real exam — not a summary. Eight separate exams, each on its own official format
-            and scoring: TestDaF and DSH for university, telc Deutsch B1, B2 and C1 Hochschule for
+            Eight separate exams, each with its own sections, task types and scoring, with listening
+            audio in every Hörverstehen task (speaking is answered in writing for now): TestDaF and DSH for university, telc Deutsch B1, B2 and C1 Hochschule for
             citizenship, skilled work and university, the Deutsch-Test für Zuwanderer and the
             Einbürgerungstest for integration and citizenship in Germany, and the ÖSD Zertifikat B1 for
             Austria.

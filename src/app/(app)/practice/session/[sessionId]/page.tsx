@@ -4,7 +4,8 @@
 
 import { notFound, redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth";
-import { getSessionView, advanceSession } from "@/lib/goethe/session";
+import { getSessionView, advanceSession, startSession } from "@/lib/goethe/session";
+import { hasPracticeAccess } from "@/lib/billing/free-access";
 import { MODULE_DEFS } from "@/lib/goethe/registry";
 import { GoetheComposer } from "@/components/goethe/composer-map";
 import { GoetheResult } from "@/components/goethe/GoetheResult";
@@ -51,9 +52,37 @@ export default async function SessionPage({
   if (!session) notFound();
 
   if (session.status === "COMPLETED") {
+    // RR-452: a finished practice set leads straight to the next one at the same level and module: the learner's sweep serves
+    // items not yet served this round, so pressing it again and again walks the whole bank. Not for the mock or a Modelltest.
+    const practiceModule = session.mode === "PRACTICE_SET" && !session.attempts.some((a) => isModelltest(a.item.payload)) ? session.module : null;
+    async function nextSet() {
+      "use server";
+      const u = await requireUser();
+      const s = await getSessionView(sessionId, u.id);
+      if (!s || s.mode !== "PRACTICE_SET" || !s.module) redirect("/practice");
+      const def = MODULE_DEFS[s.module];
+      if (def.scoringMode === "AI" && !hasPracticeAccess(u)) redirect("/pricing");
+      const id = await startSession({ userId: u.id, mode: "PRACTICE_SET", level: s.level, module: s.module });
+      redirect(id ? `/practice/session/${id}` : "/practice");
+    }
     return (
       <>
         <GoetheSessionResult session={session} attempts={session.attempts} />
+        {practiceModule && (
+          <form action={nextSet} className="mx-auto mt-6 max-w-2xl">
+            <button
+              type="submit"
+              data-testid="next-set"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+            >
+              Next set →
+            </button>
+            <p className="mt-2 text-xs text-almi-text-muted">
+              More {MODULE_DEFS[practiceModule].label} at {session.level}, with items you have not had yet, until you have worked
+              through every item at this level.
+            </p>
+          </form>
+        )}
         {session.attempts.some((a) => isModelltest(a.item.payload)) && <p className="mx-auto mt-6 max-w-2xl text-xs text-almi-text-muted">{RR420_TRADEMARK}</p>}
       </>
     );

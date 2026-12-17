@@ -76,7 +76,7 @@ export function PrepCta({ levelHint }: { levelHint?: string }) {
       <p className="mt-2 text-sm text-almi-text">
         Original practice for all four Goethe modules — Lesen, Hören, Schreiben and Sprechen — at every
         CEFR level (A1–C2){levelHint ? `, including ${levelHint}` : ""}. Honest AI feedback on writing and
-        speaking, a points estimate per module with the 60% pass mark, and a full mock test.
+        speaking, a points estimate per module with the 60% pass mark, and a 4-module mock (one task per module).
       </p>
       <Link
         href="/signup"

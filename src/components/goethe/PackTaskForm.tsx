@@ -6,6 +6,8 @@
 import { useActionState } from "react";
 import { submitPack, type PackResult } from "@/app/(app)/practice/pack/actions";
 import { PackMarkdown } from "@/components/goethe/PackMarkdown";
+import { countWords } from "@/lib/rr452/words";
+import { MIN_PACK_WORDS } from "@/lib/rr452/pack-answer";
 
 const FIELD = "w-full rounded-lg border border-almi-bg-peach bg-almi-paper px-3 py-2 text-sm text-almi-ink";
 
@@ -19,14 +21,14 @@ export function PackTaskForm(props: {
 }) {
   const [state, action, pending] = useActionState<PackResult | null, FormData>(submitPack.bind(null, props.unitId), null);
   const done = state?.ok ? state : null;
-  const words = (s: string) => s.split(/\s+/).filter((t) => /[\p{L}\p{N}]/u.test(t)).length;
+  const words = countWords; // RR-452: the one shared rule
   return (
     <div className="space-y-5">
       <form action={action} className="space-y-3" data-testid="pack-form">
         {props.kind === "write" && (
           <label className="block text-sm text-almi-text">
-            Your text
-            <textarea name="answer" rows={10} className={`mt-1 ${FIELD}`} lang="de" disabled={!!done} onInput={(e) => { const el = e.currentTarget.nextElementSibling; if (el) el.textContent = `${words(e.currentTarget.value)} words`; }} />
+            Your text (at least {MIN_PACK_WORDS} words before the model answers)
+            <textarea name="answer" rows={10} required className={`mt-1 ${FIELD}`} lang="de" disabled={!!done} onInput={(e) => { const el = e.currentTarget.nextElementSibling; if (el) el.textContent = `${words(e.currentTarget.value)} words`; }} />
             <span className="text-xs text-almi-text-muted">0 words</span>
           </label>
         )}

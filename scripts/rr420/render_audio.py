@@ -12,12 +12,14 @@ PAUSE_S = 0.45
 # no console window for ffmpeg on Windows (the owner's screen must not fill with windows)
 NO_WINDOW = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
 
-async def line_mp3(text, voice, out):
+async def line_mp3(text, voice, out, pitch=None):
     err = None
     for attempt in range(5):
         try:
+            # RR-452: an optional pitch ("+10Hz") tells two speakers of one voice apart; None = the voice's own pitch, as before
+            comm = edge_tts.Communicate(text, voice, pitch=pitch) if pitch else edge_tts.Communicate(text, voice)
             # a request the free service never answers must not hang the run: give each line 120 s, then try again
-            await asyncio.wait_for(edge_tts.Communicate(text, voice).save(out), timeout=120)
+            await asyncio.wait_for(comm.save(out), timeout=120)
             # the free service sometimes stops early and returns a cut-off line (RR-420: 7 of 366 clips the first time). A German
             # line takes about 13 characters a second; faster than 22 means words are missing: try again.
             if os.path.getsize(out) > 0 and duration(out) >= len(text) / 22:
@@ -39,7 +41,7 @@ async def render(job, tmp):
     parts = []
     for i, l in enumerate(job["lines"]):
         f = os.path.join(tmp, f"{job['key']}-{i}.mp3")
-        await line_mp3(l["text"], l["voice"], f)
+        await line_mp3(l["text"], l["voice"], f, l.get("pitch"))
         parts.append(f)
     silence = os.path.join(tmp, "pause.mp3")  # the same codec as Edge's lines (24 kHz mono mp3), so the concat demuxer can join them
     if not os.path.exists(silence):

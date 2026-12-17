@@ -89,17 +89,17 @@ export default async function PracticePage() {
           <div>
             <div className="flex items-center gap-2">
               <span aria-hidden className="text-xl">🏁</span>
-              <h2 className="text-lg font-semibold text-almi-ink">Full mock</h2>
+              <h2 className="text-lg font-semibold text-almi-ink">4-module mock</h2>
               <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
                 Pro
               </span>
             </div>
             <p className="mt-2 max-w-xl text-sm text-almi-text">
-              All four modules at your level in exam order, then an honest per-module points estimate.
+              One task from each of the four modules at your level, in exam order, then an honest per-module points estimate.
               No fabricated overall.
             </p>
           </div>
-          <span className="text-sm font-semibold text-almi-coral-text">Start full mock →</span>
+          <span className="text-sm font-semibold text-almi-coral-text">Start the 4-module mock →</span>
         </div>
       </Link>
 

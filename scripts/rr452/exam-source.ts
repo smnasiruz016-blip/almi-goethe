@@ -1,0 +1,44 @@
+// RR-452 · every exam-engine item (ExamItem) from the seed sources the deploy reconciles from: the same list as
+// scripts/seed/exam-append.ts ALL, without its Prisma client, so importing this file never touches a database.
+import { ITEMS as TESTDAF } from "../seed/exams/testdaf";
+import { ITEMS as TESTDAF_LV } from "../seed/exams/testdaf-leseverstehen";
+import { ITEMS as TESTDAF_HV } from "../seed/exams/testdaf-hoerverstehen";
+import { ITEMS as TESTDAF_SA } from "../seed/exams/testdaf-schriftlicher-ausdruck";
+import { ITEMS as TESTDAF_MA } from "../seed/exams/testdaf-muendlicher-ausdruck";
+import { ITEMS as C1H } from "../seed/exams/telc-c1-hochschule";
+import { ITEMS as C1H_LVZ } from "../seed/exams/telc-c1h-lv-zuordnung";
+import { ITEMS as C1H_SB } from "../seed/exams/telc-c1h-sprachbausteine";
+import { ITEMS as C1H_LVT3 } from "../seed/exams/telc-c1h-lv-t3";
+import { ITEMS as C1H_HVT1 } from "../seed/exams/telc-c1h-hv-t1";
+import { ITEMS as C1H_HVT3 } from "../seed/exams/telc-c1h-hv-t3";
+import { ITEMS as C1H_MA } from "../seed/exams/telc-c1h-ma";
+import { ITEMS as B1 } from "../seed/exams/telc-b1";
+import { ITEMS as B1_LV } from "../seed/exams/telc-b1-leseverstehen";
+import { ITEMS as B1_SB } from "../seed/exams/telc-b1-sprachbausteine";
+import { ITEMS as B1_HV } from "../seed/exams/telc-b1-hoerverstehen";
+import { ITEMS as B1_SA } from "../seed/exams/telc-b1-schriftlicher-ausdruck";
+import { ITEMS as B1_SP } from "../seed/exams/telc-b1-sprechen";
+import { ITEMS as B2_LV_T2 } from "../seed/exams/telc-b2-lv-t2";
+import { ITEMS as B2_SB_T1 } from "../seed/exams/telc-b2-sb-t1";
+import { ITEMS as B2_HV } from "../seed/exams/telc-b2-hv";
+import { ITEMS as B2_LVZ } from "../seed/exams/telc-b2-lv-zuordnung";
+import { ITEMS as B2_SB_T2 } from "../seed/exams/telc-b2-sb-t2";
+import { ITEMS as B2_PROD } from "../seed/exams/telc-b2-produktiv";
+import { ITEMS as DTZ_HV } from "../seed/exams/dtz-hoeren";
+import { ITEMS as DTZ_LV } from "../seed/exams/dtz-lesen";
+import { ITEMS as DTZ_SA } from "../seed/exams/dtz-schreiben";
+import { ITEMS as DTZ_SP } from "../seed/exams/dtz-sprechen";
+import { ITEMS as EINB } from "../seed/exams/einbuergerungstest";
+import { ITEMS as EINB_BL } from "../seed/exams/einbuergerungstest-bundesland";
+import { ITEMS as DSH_HV } from "../seed/exams/dsh-hoerverstehen";
+import { ITEMS as DSH_LV } from "../seed/exams/dsh-leseverstehen";
+import { ITEMS as DSH_WS } from "../seed/exams/dsh-strukturen";
+import { ITEMS as DSH_TP } from "../seed/exams/dsh-textproduktion";
+import { ITEMS as DSH_SP } from "../seed/exams/dsh-muendlich";
+import { ITEMS as OESD_LV } from "../seed/exams/oesd-lesen";
+import { ITEMS as OESD_HV } from "../seed/exams/oesd-hoeren";
+import { ITEMS as OESD_SA } from "../seed/exams/oesd-schreiben";
+import { ITEMS as OESD_SP } from "../seed/exams/oesd-sprechen";
+
+export const ALL_EXAM_ITEMS = [...TESTDAF, ...TESTDAF_LV, ...TESTDAF_HV, ...TESTDAF_SA, ...TESTDAF_MA, ...C1H, ...C1H_LVZ, ...C1H_SB, ...C1H_LVT3, ...C1H_HVT1, ...C1H_HVT3, ...C1H_MA, ...B1, ...B1_LV, ...B1_SB, ...B1_HV, ...B1_SA, ...B1_SP, ...B2_LV_T2, ...B2_SB_T1, ...B2_HV, ...B2_LVZ, ...B2_SB_T2, ...B2_PROD, ...DTZ_HV, ...DTZ_LV, ...DTZ_SA, ...DTZ_SP, ...EINB, ...EINB_BL, ...DSH_HV, ...DSH_LV, ...DSH_WS, ...DSH_TP, ...DSH_SP, ...OESD_LV, ...OESD_HV, ...OESD_SA, ...OESD_SP];
+export const HV_ITEMS = ALL_EXAM_ITEMS.filter((it) => it.section === "HOERVERSTEHEN");

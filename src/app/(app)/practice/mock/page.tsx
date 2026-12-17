@@ -43,10 +43,11 @@ export default async function MockStartPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <p className="text-xs font-bold uppercase tracking-wider text-almi-accent-deep">AlmiGoethe</p>
-      <h1 className="text-3xl font-semibold text-almi-ink">Full mock</h1>
+      <h1 className="text-3xl font-semibold text-almi-ink">4-module mock</h1>
       <p className="text-base text-almi-text">
-        A full-length practice run at your level, in one sitting — all four modules in exam order:
-        Lesen, Hören, Schreiben and Sprechen.
+        A short run-through at your level, in one sitting: one task from each module, in exam order
+        (Lesen, Hören, Schreiben and Sprechen). It is not the full-length exam and it has no countdown; for a whole
+        Lesen or Hören paper, open a Modelltest.
         {user.targetLevel ? ` Currently set to ${LEVEL_LABEL[user.targetLevel]}.` : ""}
       </p>
 
@@ -68,7 +69,7 @@ export default async function MockStartPage() {
         </div>
       ) : needsPaid ? (
         <div className="rounded-xl border border-almi-accent/40 bg-almi-accent/10 px-4 py-3 text-sm text-almi-ink">
-          The full mock includes AI feedback and is part of a subscription.{" "}
+          The 4-module mock includes AI feedback and is part of a subscription.{" "}
           <a href="/pricing" className="font-semibold underline">
             Unlock for $12/month
           </a>
@@ -95,7 +96,7 @@ export default async function MockStartPage() {
               type="submit"
               className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
             >
-              {inProgress ? "Start a new mock →" : "Begin full mock →"}
+              {inProgress ? "Start a new mock →" : "Begin the 4-module mock →"}
             </button>
           </form>
         </div>

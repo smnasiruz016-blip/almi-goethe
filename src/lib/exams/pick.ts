@@ -17,6 +17,8 @@ import { objectivePayloadSchema, redactObjectivePayload } from "@/lib/exams/task
 import { sectionDefFor } from "@/lib/exams/registry";
 import { aufgabeCountFor } from "@/lib/exams/exam-structure";
 import { isBundeslandCode, type BundeslandCode } from "@/lib/exams/civic-factbase";
+import { learnerOrder, nextAfter, seenThisRound, sweepKey } from "@/lib/rr452/sweep";
+import { servedExamAudio, type ServedPart } from "@/lib/rr452/exam-audio-served";
 
 /** Sections whose items are true of exactly one Bundesland. */
 export const STATE_SCOPED_SECTIONS: readonly string[] = ["BUNDESLAND"];
@@ -85,6 +87,9 @@ export type ClientItem = {
   guidanceNote: string | null;
   timeLimitSeconds: number;
   kind: "objective" | "writing" | "speaking";
+  /** RR-452: the pre-rendered, listen-checked audio of a Hörverstehen item, one player per part, in order; null when the item
+   *  has no listening text or a part has no checked clip (then the runner shows the text, and says so). */
+  audio?: ServedPart[] | null;
   // Redacted payload (objective answer keys stripped); productive payloads carry no key.
   payload: unknown;
 };
@@ -102,11 +107,13 @@ export type PickResult =
   | { kind: "needs-bundesland" }
   | { kind: "empty" };
 
-/** Pick one random active item for (exam, section), with its answer key stripped. */
+/** Pick the learner's next active item for (exam, section), with its answer key stripped. RR-452: no longer Math.random():
+ *  the learner's sweep (src/lib/rr452/sweep.ts) serves the first item of their own order not yet served this round; `after`
+ *  (the item on screen when they pressed "Next item") moves on from it. Every item of the section is reached. */
 export async function pickClientItem(
   exam: GermanExam,
   section: string,
-  opts: { bundesland?: string } = {},
+  opts: { bundesland?: string; userId?: string; after?: string | null } = {},
 ): Promise<PickResult> {
   const def = sectionDefFor(exam, section);
   if (!def) return { kind: "empty" };
@@ -128,6 +135,7 @@ export async function pickClientItem(
       guidanceNote: true,
       timeLimitSeconds: true,
       payload: true,
+      level: true,
     },
   });
 
@@ -136,16 +144,25 @@ export async function pickClientItem(
     : items;
   if (pool.length === 0) return { kind: "empty" };
 
+  const ids = pool.map((it) => it.id);
+  const history = opts.userId
+    ? await prisma.examAttempt.findMany({ where: { userId: opts.userId, itemId: { in: ids } }, orderBy: { startedAt: "asc" }, select: { itemId: true } })
+    : [];
+  const order = learnerOrder(ids, sweepKey(opts.userId ?? "anon", "exam", exam, def.key, opts.bundesland ?? ""));
+  const seen = seenThisRound(ids, history.map((h) => h.itemId));
+  const byId = new Map(pool.map((it) => [it.id, it]));
+  const after = opts.after && byId.has(opts.after) ? opts.after : null;
+
   // 1-of-2 writing: pair two DISTINCT themes and let the learner pick one. Only when
   // at least two exist — with a single theme there is no choice to offer, so serve it.
   if (isOneOfTwoWriting(exam, def.key) && pool.length >= 2) {
-    const first = Math.floor(Math.random() * pool.length);
-    let second = Math.floor(Math.random() * (pool.length - 1));
-    if (second >= first) second += 1; // pick a distinct second index, uniformly
-    return { kind: "choice", items: [toClientItem(pool[first], def.kind), toClientItem(pool[second], def.kind)] };
+    // two DISTINCT themes, the next two of the learner's order
+    const first = nextAfter(order, seen, after)!;
+    const second = nextAfter(order, seen, first, { exclude: new Set([first]) })!;
+    return { kind: "choice", items: [toClientItem(byId.get(first)!, def.kind), toClientItem(byId.get(second)!, def.kind)] };
   }
 
-  const chosen = pool[Math.floor(Math.random() * pool.length)];
+  const chosen = byId.get(nextAfter(order, seen, after)!)!;
   return { kind: "item", item: toClientItem(chosen, def.kind) };
 }
 
@@ -165,6 +182,7 @@ function toClientItem(
   },
   kind: ClientItem["kind"],
 ): ClientItem {
+  const audio = row.section === "HOERVERSTEHEN" ? servedExamAudio(row) : null;
   let payload: unknown = row.payload;
   if (kind === "objective") {
     const parsed = objectivePayloadSchema.safeParse(row.payload);
@@ -181,5 +199,6 @@ function toClientItem(
     timeLimitSeconds: row.timeLimitSeconds,
     kind,
     payload,
+    audio,
   };
 }

@@ -12,6 +12,7 @@ import { MODULE_DEFS, mockPlan } from "@/lib/goethe/registry";
 import { fractionToModuleScore } from "@/lib/goethe/goethe-scale";
 import type { ModuleScore } from "@/lib/goethe/types";
 import { MT_TOPIC } from "@/lib/rr420/format";
+import { learnerOrder, nextAfter, seenThisRound, sweepKey } from "@/lib/rr452/sweep";
 
 const DIFFICULTIES: GoetheDifficulty[] = ["FOUNDATION", "CORE", "STRETCH"];
 const PRACTICE_SET_STEPS = 3;
@@ -29,29 +30,37 @@ function adaptDifficulty(current: GoetheDifficulty, fraction: number): GoetheDif
 
 type Picked = { id: string; taskType: GoetheTaskType };
 
+// RR-452: the learner's sweep (src/lib/rr452/sweep.ts) instead of Math.random(). The pool is every active item of the level and
+// module; the learner walks their own order of it and is served the first item not yet served in the current round, preferring
+// the adaptive difficulty, so no item repeats until the learner has had every item of the pool.
 async function pickItem(
+  userId: string,
   level: GoetheLevel,
   module: GoetheModule,
-  difficulty: GoetheDifficulty,
+  difficulty: GoetheDifficulty | null,
   excludeIds: string[] = [],
 ): Promise<Picked | null> {
-  const notIn = excludeIds.length ? { id: { notIn: excludeIds } } : {};
   // RR-420: a whole Modelltest (15–30 items) is never drawn into a short practice set or the 4-step mock; it is opened on its own
   // from /practice/modelltests.
   const notMt = { topicTag: { not: MT_TOPIC } };
-  const tries = [
-    { level, module, active: true, difficulty, ...notIn, ...notMt },
-    { level, module, active: true, ...notIn, ...notMt },
-    { level, module, active: true, ...notMt },
-  ];
-  for (const where of tries) {
-    const pool = await prisma.goetheItem.findMany({ where, select: { id: true, taskType: true } });
-    if (pool.length > 0) {
-      const p = pool[Math.floor(Math.random() * pool.length)];
-      return { id: p.id, taskType: p.taskType };
-    }
-  }
-  return null;
+  const pool = await prisma.goetheItem.findMany({
+    where: { level, module, active: true, ...notMt },
+    select: { id: true, taskType: true, difficulty: true },
+  });
+  if (pool.length === 0) return null;
+  const ids = pool.map((p) => p.id);
+  const history = await prisma.goetheAttempt.findMany({
+    where: { userId, itemId: { in: ids } },
+    orderBy: { startedAt: "asc" },
+    select: { itemId: true },
+  });
+  const byId = new Map(pool.map((p) => [p.id, p]));
+  const id = nextAfter(learnerOrder(ids, sweepKey(userId, "goethe", level, module)), seenThisRound(ids, history.map((h) => h.itemId)), null, {
+    prefer: difficulty ? (x) => byId.get(x)?.difficulty === difficulty : undefined,
+    exclude: new Set(excludeIds),
+  });
+  const p = id ? byId.get(id) : null;
+  return p ? { id: p.id, taskType: p.taskType } : null;
 }
 
 async function pickPracticeStart(
@@ -81,7 +90,7 @@ async function createStepAttempt(params: {
   difficulty: GoetheDifficulty;
   excludeIds?: string[];
 }): Promise<boolean> {
-  const picked = await pickItem(params.level, params.module, params.difficulty, params.excludeIds ?? []);
+  const picked = await pickItem(params.userId, params.level, params.module, params.difficulty, params.excludeIds ?? []);
   if (!picked) return false;
   await prisma.goetheAttempt.create({
     data: {

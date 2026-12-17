@@ -9,6 +9,29 @@
 
 import { useMemo, useState } from "react";
 import type { ClientItem } from "@/lib/exams/pick";
+import { countWords } from "@/lib/rr452/words";
+
+/** RR-452: the written summary of TestDaF "Fehler in der Zusammenfassung" follows the lecture in the script; it is the
+ *  learner's sheet (shown), not audio (never spoken). The same split as src/lib/rr452/exam-audio.ts SUMMARY_SPLIT. */
+const SUMMARY_SPLIT = /\n\s*ZUSAMMENFASSUNG:\s*/;
+
+/** The listening transcript, offered only AFTER the answers are in: in the exam there is no text to read along. */
+function Transcript({ obj }: { obj: { audioScript?: string; segments?: { id: string; label?: string; script: string }[] } | null }) {
+  if (!obj?.audioScript && !obj?.segments?.length) return null;
+  const script = obj.audioScript ? obj.audioScript.split(SUMMARY_SPLIT)[0] : null;
+  return (
+    <details className="mt-6 rounded-2xl border border-almi-bg-peach bg-almi-paper p-4">
+      <summary className="cursor-pointer text-sm font-semibold text-almi-ink">Transcript of what you heard</summary>
+      {script && <p className="mt-3 whitespace-pre-line text-[15px] leading-relaxed text-almi-text">{script}</p>}
+      {obj.segments?.map((s) => (
+        <p key={s.id} className="mt-2 text-[15px] leading-relaxed text-almi-text">
+          {s.label && <span className="font-semibold text-almi-ink">{s.label}: </span>}
+          {s.script}
+        </p>
+      ))}
+    </details>
+  );
+}
 
 type Option = { id: string; text: string };
 type Question = { id: string; stem: string; options?: Option[] };
@@ -110,9 +133,7 @@ const VERDICT_LABEL: Record<TelcResult["verdict"], string> = {
   "not-yet": "Not yet at the 60% mark",
 };
 
-function wordCount(s: string): number {
-  return s.trim() ? s.trim().split(/\s+/).length : 0;
-}
+const wordCount = countWords; // RR-452: the one shared rule
 
 export function ExamItemRunner({
   item,
@@ -181,12 +202,15 @@ export function ExamItemRunner({
 
   if (outcome) {
     return (
-      <ExamResult
-        outcome={outcome}
-        isTestDaf={isTestDaf}
-        thresholdPending={thresholdPending}
-        onAgain={() => window.location.reload()}
-      />
+      <>
+        <ExamResult
+          outcome={outcome}
+          isTestDaf={isTestDaf}
+          thresholdPending={thresholdPending}
+          onAgain={() => window.location.reload()}
+        />
+        {activeItem.audio && <Transcript obj={obj} />}
+      </>
     );
   }
 
@@ -200,10 +224,31 @@ export function ExamItemRunner({
         </div>
       )}
 
-      {obj?.audioScript && (
+      {/* RR-452: the pre-rendered audio (free Edge voices, rendered once, listen-checked), one player per part. The text is
+          not shown before the answers: the transcript opens after submitting. */}
+      {activeItem.audio && (
+        <div className="space-y-3 rounded-2xl border border-almi-bg-peach bg-almi-paper p-4" data-testid="exam-audio">
+          <p className="text-sm font-semibold text-almi-ink">🎧 Hören Sie {activeItem.audio.length > 1 ? "die Texte" : "den Text"}</p>
+          {activeItem.audio.map((a, i) => (
+            <div key={a.url}>
+              {a.label && <p className="mb-1 text-sm font-semibold text-almi-ink">{a.label}</p>}
+              <audio controls preload="none" src={a.url} className="w-full" aria-label={a.label ?? `Hörtext ${i + 1}`} />
+            </div>
+          ))}
+          <p className="text-xs text-almi-text-muted">Computer-generated German voices, pre-recorded. The transcript opens after you submit.</p>
+        </div>
+      )}
+      {activeItem.audio && obj?.audioScript && SUMMARY_SPLIT.test(obj.audioScript) && (
+        <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 text-[15px] leading-relaxed text-almi-ink">
+          <p className="mb-2 text-sm font-semibold">Zusammenfassung</p>
+          {obj.audioScript.split(SUMMARY_SPLIT)[1]}
+        </div>
+      )}
+
+      {!activeItem.audio && obj?.audioScript && (
         <details className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-4">
           <summary className="cursor-pointer text-sm font-semibold text-almi-ink">
-            🎧 Audio transcript (narration coming soon — read to practise for now)
+            🎧 Audio transcript (no audio for this item: read to practise)
           </summary>
           <p className="mt-3 text-[15px] leading-relaxed text-almi-text">{obj.audioScript}</p>
         </details>
@@ -211,11 +256,11 @@ export function ExamItemRunner({
 
       {/* Several short spoken texts (HV Teil 1 speakers, B2 HV Teil 3 Ansagen). The
           client receives these in `segments`; without this branch a Zuordnung showed
-          questions with nothing to read. Audio narration is TTS, coming soon. */}
-      {obj?.segments && obj.segments.length > 0 && (
+          questions with nothing to read. RR-452: shown only when the item has no checked audio. */}
+      {!activeItem.audio && obj?.segments && obj.segments.length > 0 && (
         <details open className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-4">
           <summary className="cursor-pointer text-sm font-semibold text-almi-ink">
-            🎧 Aussagen (Audio kommt bald — zum Üben als Text)
+            🎧 Aussagen (kein Audio für diese Aufgabe — zum Üben als Text)
           </summary>
           <div className="mt-3 space-y-2 text-[15px] leading-relaxed text-almi-text">
             {obj.segments.map((s) => (
@@ -361,8 +406,8 @@ export function ExamItemRunner({
               <p className="mt-1">{prod.instruction}</p>
               {activeItem.kind === "speaking" && (
                 <p className="mt-3 text-xs text-almi-text-muted">
-                  Audio recording is coming soon. For now, type (or paste) what you would say — it is
-                  graded as a transcript, never on accent or pronunciation.
+                  This section takes a typed answer: type (or paste) what you would say. It is graded as a
+                  transcript, never on accent or pronunciation.
                 </p>
               )}
             </div>

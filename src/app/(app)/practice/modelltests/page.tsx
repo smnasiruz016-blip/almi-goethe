@@ -35,7 +35,7 @@ export default async function ModelltestsPage({ searchParams }: { searchParams: 
         <h1 className="mt-1 text-3xl font-semibold text-almi-ink">Full practice tests, A1 to C2</h1>
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Five Modelltests per level. Each Lesen and Hören test has every Teil, in order, with the item count of the exam format. One
-          point per item; you see the points and the 60% pass mark, then every right answer and why. Hören audio uses recorded German voices.
+          point per item; you see the points and the 60% pass mark, then every right answer and why. Hören audio uses computer-generated German voices, pre-rendered.
         </p>
       </header>
       {missing && <p className="rounded-xl border border-almi-coral/40 bg-almi-coral/5 px-4 py-3 text-sm text-almi-coral-text">That test is not available yet.</p>}

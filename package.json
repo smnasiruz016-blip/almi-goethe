@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && node scripts/seo/uniqueness-gate.mjs && npm run gate:rule7 && npm run gate:titles && npm run gate:real-entity:proof && npm run gate:real-entity && npm run gate:reconcile:proof && npm run gate:conformance && npm run gate:answer-distribution:proof && npm run gate:answer-distribution && npm run gate:civic-sourcing:proof && npm run gate:civic-sourcing && npm run gate:state-draw && npm run gate:format:proof && npm run gate:redaction:proof && npm run gate:runner:proof && npm run gate:factory:proof && npm run gate:rr420 && npm run ledger && prisma generate && prisma migrate deploy && next build && npm run seed:prod",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && node scripts/seo/uniqueness-gate.mjs && npm run gate:rule7 && npm run gate:titles && npm run gate:real-entity:proof && npm run gate:real-entity && npm run gate:reconcile:proof && npm run gate:conformance && npm run gate:answer-distribution:proof && npm run gate:answer-distribution && npm run gate:civic-sourcing:proof && npm run gate:civic-sourcing && npm run gate:state-draw && npm run gate:format:proof && npm run gate:redaction:proof && npm run gate:runner:proof && npm run gate:factory:proof && npm run gate:rr420 && npm run gate:rr452 && npm run ledger && prisma generate && prisma migrate deploy && next build && npm run seed:prod",
     "gate:rule7": "tsx scripts/gates/rule7-gate.mts",
     "gate:titles": "tsx scripts/gates/title-uniqueness-gate.mts",
     "gate:real-entity": "tsx scripts/gates/real-entity-gate.mts",
@@ -43,7 +43,9 @@
     "gate:rr420:proof": "tsx scripts/rr420/rr420.test.mts",
     "rr420:sabotage": "tsx scripts/rr420/sabotage-rr420.mts",
     "rr420:local-pg": "tsx scripts/rr420/rr420-local-pg.test.ts",
-    "rr420:apply": "tsx scripts/rr420/apply-rr420.ts"
+    "rr420:apply": "tsx scripts/rr420/apply-rr420.ts",
+    "gate:rr452": "tsx scripts/gates/rr452-goethe-gate.mts",
+    "gate:rr452:proof": "tsx scripts/gates/rr452-goethe-gate.mts --red=all"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.91.1",

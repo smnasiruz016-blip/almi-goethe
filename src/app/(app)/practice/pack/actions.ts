@@ -6,6 +6,7 @@
 
 import { requireUser } from "@/lib/auth";
 import { allPackUnits, formMatches, type Block } from "@/lib/rr420/packs";
+import { MIN_PACK_WORDS, packAnswerReady } from "@/lib/rr452/pack-answer";
 
 export type PackResult =
   | { ok: true; model: Block[]; form?: { given: string; solution: string; ok: boolean }[]; rewrite?: { n: string; word: string; given: string; solution: string; note: string }[] }
@@ -28,7 +29,7 @@ export async function submitPack(unitId: string, _prev: PackResult | null, form:
     if (given.every((g) => !g.trim())) return { ok: false, error: "Write at least one rewrite first." };
     return { ok: true, model: u.model, rewrite: u.rewrite!.map((r, i) => ({ ...r, given: given[i] })) };
   }
-  if (u.module === "schreiben" && !text("answer").trim()) return { ok: false, error: "Write your answer first." };
+  if (u.module === "schreiben" && !packAnswerReady(text("answer"))) return { ok: false, error: `Write your answer first (at least ${MIN_PACK_WORDS} words): the model answers come after your attempt.` };
   if (u.module === "sprechen" && !text("answer").trim() && form.get("spoken") !== "yes") return { ok: false, error: "Speak your answer aloud (or write your notes) first, then tick the box." };
   return { ok: true, model: u.model };
 }

@@ -1,0 +1,9 @@
+{
+ "model": "faster-whisper medium",
+ "clips": {
+  "26d872ae46daed63dc47edae": "Notieren Sie bitte, die Anmeldung befindet sich in der Weberstraße 17, nicht 70. Zuständig ist Frau Schmidt mit TT am Ende. Ihre Vorgangsnummer lautet 9045. Der Termin ist am 13. März, also nicht am 30.",
+  "5ab431fe0c9be0f1f9a37959": "Hallo Frau Berger, hier der Sportverein Grün-Weiß. Das Training am Donnerstag fällt aus, weil die Halle belegt ist. Am Dienstag findet es wie immer statt.",
+  "6fb2e92f61c72d59cec2357e": "Liebe Kundinnen und Kunden, der Umtausch reduzierter Ware ist bei uns innerhalb von 14 Tagen möglich, sofern Sie den Kassenbon vorliegen. Ohne Bon können wir leider nichts umtauschen.",
+  "dde1e3dd34a7e96660d85e5a": "Die Vorlesung von Frau Prof. Meier findet ab kommender Woche im Raum D214 statt. Die Sprechstunde verschiebt sich auf Donnerstag, 16.30 Uhr. Die Anmeldung läuft über das Portal, das Kennwort lautet Seminar 2-3. Bei Rückfragen wenden Sie sich bitte an Herrn Kün im Sekretariat."
+ }
+}
