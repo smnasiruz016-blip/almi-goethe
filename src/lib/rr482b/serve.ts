@@ -7,6 +7,7 @@ import { isBundeslandCode, type BundeslandCode } from "@/lib/exams/civic-factbas
 import { KATALOG_SECTION, KATALOG_LAND_SECTION, PASS_COURSE, PASS_NATURALISATION, TEST_GENERAL, TEST_LAND, TEST_QUESTIONS } from "./katalog";
 
 import { toClient, type ClientQ, type Payload, type Row } from "./client-q";
+import { pictureFor } from "./pictures";
 export type { ClientQ } from "./client-q";
 
 async function rows(land: BundeslandCode | null): Promise<Row[]> {
@@ -19,7 +20,8 @@ async function rows(land: BundeslandCode | null): Promise<Row[]> {
     select: { title: true, section: true, payload: true },
   })) as unknown as Row[];
   // a Land row must carry its own Land (never serve another Land's questions)
-  return found.filter((r) => r.section === KATALOG_SECTION || r.payload.bundesland === land).sort((a, b) => (a.section === b.section ? a.payload.nr - b.payload.nr : a.section === KATALOG_SECTION ? -1 : 1));
+  // RR-482 round 3: a picture question is served only when its drawing exists in this deploy (an active row is never shown without its picture)
+  return found.filter((r) => (r.section === KATALOG_SECTION || r.payload.bundesland === land) && (!r.payload.picture || pictureFor(r.payload.picture) !== null)).sort((a, b) => (a.section === b.section ? a.payload.nr - b.payload.nr : a.section === KATALOG_SECTION ? -1 : 1));
 }
 
 export async function katalogCounts(land: BundeslandCode | null) {

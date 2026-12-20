@@ -29,7 +29,7 @@ export default async function EinbuergerungstestPage({ searchParams }: { searchP
         </p>
         <p className="mt-2 text-xs text-almi-text-muted">
           Source: BAMF, {KATALOG.title}, Stand {KATALOG.stand} (<a className="underline" href={KATALOG.url} rel="noopener noreferrer" target="_blank">bamf.de</a>). The right answers
-          were checked against BAMF&rsquo;s own Online-Testcenter. The pictures are AlmiGoethe&rsquo;s own simplified drawings.
+          were checked against BAMF&rsquo;s own Online-Testcenter. The pictures are AlmiGoethe&rsquo;s own simplified drawings; the maps are made with Natural Earth, public domain.
         </p>
       </div>
 
@@ -55,7 +55,7 @@ export default async function EinbuergerungstestPage({ searchParams }: { searchP
               <p className="text-sm text-almi-text">{counts.general} general questions + {counts.land} questions for {BUNDESLAENDER[land].name}.</p>
               {counts.land < 10 && (
                 <p className="text-xs text-almi-text-muted">
-                  {10 - counts.land} of the Land&rsquo;s questions (the map question) is not shown yet: it needs a map we have not drawn faithfully.
+                  {10 - counts.land} of the Land&rsquo;s questions (the map question) is not shown yet: its map is not switched on yet.
                 </p>
               )}
               <div className="flex flex-wrap gap-3">

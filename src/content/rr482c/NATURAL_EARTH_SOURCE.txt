@@ -1,0 +1,21 @@
+Made with Natural Earth, public domain.
+
+The 16 Einbürgerungstest map pictures (Land Aufgabe 8, "Welches Bundesland ist ...?") are drawn by
+scripts/rr482c/make-maps.mts from Natural Earth admin-1 data. Natural Earth is in the public domain
+(https://www.naturalearthdata.com/about/terms-of-use/): no permission is needed and no credit is required;
+we give the credit line above anyway.
+
+Downloaded 20 Dec 2026 from Natural Earth's official GitHub repository (nvkelso/natural-earth-vector):
+  file    ne_10m_admin_1_states_provinces.geojson  (1:10m Cultural Vectors, Admin 1 - States, Provinces)
+  url     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson
+  size    40726851 bytes
+  sha256  22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5
+  md5     52cc5e7685a1f08c9dd9e887aba987e7
+  commit  117488dc884bad03366ff727eca013e434615127 (last change to the file, 2022-05-05); repository VERSION 5.2.0-pre
+
+Used: the 16 features with adm0_a3 = DEU, matched by iso_3166_2 (DE-BW ... DE-TH). The download itself is not in the repo.
+Which four Länder each map numbers 1-4 follows the BAMF catalogue's own map for that question (MAP_OPTIONS in
+src/lib/rr482b/picture-ids.ts); no image from the BAMF PDF is used. scripts/rr482c/map-keycheck.test.mts proves from the
+drawn geometry that each keyed number points at the asked Land.
+
+To redraw: npx tsx scripts/rr482c/make-maps.mts <path to ne_10m_admin_1_states_provinces.geojson>

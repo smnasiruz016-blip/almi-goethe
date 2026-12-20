@@ -4,6 +4,8 @@ import { MODULE_DEFS } from "@/lib/goethe/registry";
 import { MODULE_ORDER, MODULE_LABEL, LEVELS, LEVEL_LABEL } from "@/lib/goethe/types";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 import { HeroLogin } from "@/components/rr482/HeroLogin";
+import { TrialText } from "@/components/rr482c/TrialText";
+import { SignupCta } from "@/components/rr482c/SignupCta";
 import { PracticeVolume } from "@/components/rr482/PracticeVolume";
 import { PassRulesTable, FormatNotes } from "@/components/rr482/PassRules";
 import { PASS_RULES } from "@/lib/rr482/pass-rules";
@@ -152,16 +154,17 @@ export default function Home() {
               Einbürgerungstest and Austria&apos;s ÖSD — each with its own sections and task types.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/signup"
+              {/* RR-482 round 3: signed in, the sign-up button is not drawn (HeroLogin beside it says "Go to your practice") */}
+              <SignupCta
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
+                signedIn={null}
               >
                 Practise free
-              </Link>
+              </SignupCta>
               <HeroLogin />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              Free for 48 hours, no card. Then $12/month, cancel anytime · Lesen &amp; Hören free · Original German material, never copied
+              <TrialText>{"Free for 48 hours, no card. Then $12/month, cancel anytime · Lesen & Hören free · Original German material, never copied"}</TrialText>
             </p>
           </div>
           <ScoreMockup />
@@ -302,19 +305,19 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month. Cancel anytime.</p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink"><TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime.</TrialText></p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
                 <span aria-hidden className="mt-0.5 flex-shrink-0 select-none font-bold text-almi-teal">✓</span>
-                <span>{line}</span>
+                <span><TrialText>{line}</TrialText></span>
               </li>
             ))}
           </ul>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/practice", label: "Go to your practice →" }}>
               Practise free
-            </Link>
+            </SignupCta>
           </div>
           <p className="mt-4 text-sm text-almi-text-muted">
             <Link href="/pricing" className="underline hover:text-almi-ink">See full pricing</Link>
@@ -330,7 +333,7 @@ export default function Home() {
             {FAQ.map((f) => (
               <div key={f.q} className="rounded-2xl border border-almi-bg-peach bg-almi-bg p-6">
                 <dt className="text-lg font-semibold text-almi-ink">{f.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{f.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText>{f.a}</TrialText></dd>
               </div>
             ))}
           </dl>
@@ -344,13 +347,12 @@ export default function Home() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
-            Real Goethe modules at your level, honest per-module points estimates, original German
-            material — try free for 48 hours, no card. Then $12/month.
+            <TrialText>Real Goethe modules at your level, honest per-module points estimates, original German material — try free for 48 hours, no card. Then $12/month.</TrialText>
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/practice", label: "Go to your practice →" }}>
               Practise free
-            </Link>
+            </SignupCta>
           </div>
         </div>
       </section>

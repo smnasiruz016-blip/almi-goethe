@@ -6,7 +6,9 @@
  * Each drawing is a self-contained SVG string (constants only, no user data), rendered by src/components/rr482b/KatalogPicture.tsx.
  */
 import type { BundeslandCode } from "@/lib/exams/civic-factbase";
-import { COAT_OPTIONS } from "./picture-ids";
+import { COAT_OPTIONS, MAP_OPTIONS } from "./picture-ids";
+// RR-482 round 3: the 16 Aufgabe 8 maps, generated from Natural Earth (public domain) by scripts/rr482c/make-maps.mts
+import karten from "@/content/rr482c/karten.json";
 
 // ───────────────────────── shared pieces ─────────────────────────
 const SHIELD = "M6 8 H94 V62 C94 92 72 108 50 116 C28 108 6 92 6 62 Z";
@@ -221,6 +223,12 @@ export function pictureFor(pid: string): PictureSet | null {
   if (pid === "flaggen") return { kind: "options", options: [flagUsa(), flagEu(), flagUn(), flagEmblem()] };
   if (pid === "stimmzettel") return { kind: "stem", svg: stimmzettel() };
   if (pid === "bundestag") return { kind: "stem", svg: bundestag() };
+  // RR-482 round 3: a map of Germany with the four Länder of MAP_OPTIONS numbered 1–4 ("Made with Natural Earth, public domain")
+  const k = pid.match(/^karte-([A-Z]{2})$/);
+  if (k && k[1] in MAP_OPTIONS) {
+    const svg = (karten as { maps: Record<string, string> }).maps[k[1]];
+    return svg ? { kind: "stem", svg } : null;
+  }
   const m = pid.match(/^wappen-([A-Z]{2})$/);
   if (m && m[1] in COAT_OPTIONS) {
     const land = m[1] as BundeslandCode;
