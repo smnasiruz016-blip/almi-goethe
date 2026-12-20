@@ -1,0 +1,3685 @@
+{
+ "voice": "de-DE-KatjaNeural (Edge, free)",
+ "clips": {
+  "Katalog 001": {
+   "id": "be6ff56bc6e0e5ac0c02bcb2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133344,
+   "durationSec": 22.22,
+   "sha256": "16a430f0938d26e00cd0e8d921dbd0e663798d5ccfedd42e020a9fbcad407252"
+  },
+  "Katalog 002": {
+   "id": "cc0ac52a7f6e5e7bc3f59e54",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 151632,
+   "durationSec": 25.27,
+   "sha256": "1be678877e16843e1d095b82b5f16f311b72e9270f52dd4703cb693febe9b9da"
+  },
+  "Katalog 003": {
+   "id": "d1b1d8ef507dc27069dc244c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 162576,
+   "durationSec": 27.1,
+   "sha256": "0ce097d784072ddfb3221989817c225eef06a7e6756b7eaf0f5d60f80afe21d9"
+  },
+  "Katalog 004": {
+   "id": "1dc1dc925c1935b3e494fc8c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108144,
+   "durationSec": 18.02,
+   "sha256": "161926c35a9805977feb69c1c4696de2b0fe330d0973741fff312a1d019ce91a"
+  },
+  "Katalog 005": {
+   "id": "6474b92af2a6573756df239f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 222912,
+   "durationSec": 37.15,
+   "sha256": "d6142b27949083224091bcb3104d07a8757e3acb2f7b58b1edb617daa3181b46"
+  },
+  "Katalog 006": {
+   "id": "5ae923f6b39c825330843a08",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98928,
+   "durationSec": 16.49,
+   "sha256": "01c9113b833cb98bf2ddfaed3cbc222f13802f1a3dcf21f8009ee244cae56459"
+  },
+  "Katalog 007": {
+   "id": "7586c5fa0eb8d66180c35a19",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134640,
+   "durationSec": 22.44,
+   "sha256": "918dd567a565aa329e2f0bc6217ec1bed7fdc0e9022bf98762271bfe34f33e7d"
+  },
+  "Katalog 008": {
+   "id": "52d7380c4978d91cce2d014e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129312,
+   "durationSec": 21.55,
+   "sha256": "30b060c88dd5038834e8fe8da959c1b370200a87751c87f976eeceb3e4510347"
+  },
+  "Katalog 009": {
+   "id": "162a0bbcbe3f6061a1743f8a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 126000,
+   "durationSec": 21,
+   "sha256": "286270544b746bc52647b5a075736851bc1ae538f0cd8877083e0edf71999e0e"
+  },
+  "Katalog 010": {
+   "id": "51266c41795cf6029c83a00a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105696,
+   "durationSec": 17.62,
+   "sha256": "b0ca795823304e6bd6867e9b1692e0add0f569a733f602f76673ecb5f0bbc193"
+  },
+  "Katalog 011": {
+   "id": "c809e72e138941229ba3f856",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 111456,
+   "durationSec": 18.58,
+   "sha256": "81074110cb504e0611ce4af49bc1b4e127530f5b2e09b0446325a0bbad4ee589"
+  },
+  "Katalog 012": {
+   "id": "43cbcf109603ce059ae18a71",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 222048,
+   "durationSec": 37.01,
+   "sha256": "96b177dd7f854b51602d9efa43f542a2f13926b616fd4e46e789c0688793deb0"
+  },
+  "Katalog 013": {
+   "id": "21725bf591a704d1e7637418",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 172224,
+   "durationSec": 28.7,
+   "sha256": "3109c8f3c0750d3faeaef4f566ef6ef7a63c248c621fc02fc292b3d23f94b8d8"
+  },
+  "Katalog 014": {
+   "id": "951e7b8755a262fd5b0b69ca",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 173232,
+   "durationSec": 28.87,
+   "sha256": "6fb149f0b3fadda5b313e8dc74efee6a2fac2fb97e2234289b9a46874dd0a306"
+  },
+  "Katalog 015": {
+   "id": "da0a30704383a0318e083766",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105552,
+   "durationSec": 17.59,
+   "sha256": "fa107a8bd1ea6c2ba2af9fcb1832e9ecf2e2adce19adf8614f245dfae76ba070"
+  },
+  "Katalog 016": {
+   "id": "29af333dba2d46214d0eb03e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154512,
+   "durationSec": 25.75,
+   "sha256": "7a24a1521c47c977cb77055e771dba6a0e697cd2c93569668d52f0afc900652f"
+  },
+  "Katalog 017": {
+   "id": "e11b5d5c4dcdaa29f17da63e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154368,
+   "durationSec": 25.73,
+   "sha256": "20a6032fd97678a48d5ffce11f379af813e04315bf89461494915e4e7e8374f1"
+  },
+  "Katalog 018": {
+   "id": "7f25681057e470c449d7fa24",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138672,
+   "durationSec": 23.11,
+   "sha256": "b623b943f4fec038838b324efaefdf3185e10d0a322badbdd12aeef0eb993b32"
+  },
+  "Katalog 019": {
+   "id": "aee5cca07f9ea95cb9141095",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 155952,
+   "durationSec": 25.99,
+   "sha256": "6d2fa017035c15388e627228dac0a80dffea7094abe3484fbdc021d2747470f8"
+  },
+  "Katalog 020": {
+   "id": "2c5c3bd54fd1ca8b0f0bee0e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 130464,
+   "durationSec": 21.74,
+   "sha256": "f47ffc363c0a7a7a18bcce216ec0bc49efc361fd3dd4893099811a07e490346d"
+  },
+  "Katalog 021": {
+   "id": "817b958216aa0e78b5b920f7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 25344,
+   "durationSec": 4.22,
+   "sha256": "1d2d15bb21a56743c3a3c803b2e4f8d737e807d558b9da9e88648a0121fe250f"
+  },
+  "Katalog 022": {
+   "id": "021e4bdafa4f2d5ea169e35f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95904,
+   "durationSec": 15.98,
+   "sha256": "3a2c0367c20fe340dac157f112538ff6800a217d1be82ad13ae6dc22c7bd4e7f"
+  },
+  "Katalog 023": {
+   "id": "cc57098949546fc7a961bc02",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 147168,
+   "durationSec": 24.53,
+   "sha256": "48e171f1e2b40760dffe97742dbed5fe21a93ec6b3a87b0e881fc96c8879c542"
+  },
+  "Katalog 024": {
+   "id": "e8cd4b9fbf717b0d50bcc504",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102528,
+   "durationSec": 17.09,
+   "sha256": "c6ebc64359b175bc19c1615bb7b8a8b2d31ae4c5089a9c23061146dc45d5267f"
+  },
+  "Katalog 025": {
+   "id": "62a153a2c5eb7472ae203a31",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114336,
+   "durationSec": 19.06,
+   "sha256": "b6ca8ff2f6f6fa7ef1cbcdbc30d8d4900365ff6cd2680b60e6beb826d7c23f7b"
+  },
+  "Katalog 026": {
+   "id": "75382eb7c7295947a48421f6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133920,
+   "durationSec": 22.32,
+   "sha256": "1a2b7506ab7737ca43e7e091536e4721b4c72248f8089e58d1a191b11584122c"
+  },
+  "Katalog 027": {
+   "id": "d262ed976301da0fa9d0b937",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99216,
+   "durationSec": 16.54,
+   "sha256": "b7157005a859d867a6eca440a9c2cb667f04ac556653a6c6b13c5d58dacde5b2"
+  },
+  "Katalog 028": {
+   "id": "8692a6255f2f7fa5621be9c9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112320,
+   "durationSec": 18.72,
+   "sha256": "44b745bd46c121563ff72889285fef5c04aff49eea44aded9e4e33645110251a"
+  },
+  "Katalog 029": {
+   "id": "50ff4f36f3a548d84a250094",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98208,
+   "durationSec": 16.37,
+   "sha256": "29ec0a347f3e610e069732868e81d834b67346e020ec61b0a02edb83406fc13a"
+  },
+  "Katalog 030": {
+   "id": "2efa3f430a4771f24b81320d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 109296,
+   "durationSec": 18.22,
+   "sha256": "b3bc388aadec795d23c9c3143ff2d27b4795d189ddf38b8ed29c950c288e0d2b"
+  },
+  "Katalog 031": {
+   "id": "821c829a73f44041aadc49ee",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 113904,
+   "durationSec": 18.98,
+   "sha256": "4e5e776342f7186d06d7111905057ea67e8d43d946633cfbbaa52c721c722005"
+  },
+  "Katalog 032": {
+   "id": "b605e577ecf6a8acf5e4361c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99360,
+   "durationSec": 16.56,
+   "sha256": "6cd12409c9d34d47d08ad2bfc5011daa6f25568ebdeec07456f208d1c64bdc1b"
+  },
+  "Katalog 033": {
+   "id": "424dbf7c07cd29cf5af881c4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 168768,
+   "durationSec": 28.13,
+   "sha256": "a4d69e76abe1668c7b437627a9a1c0036f3071eb135762911d2eb23c43e17145"
+  },
+  "Katalog 034": {
+   "id": "03a52dca378aab17601c9593",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99360,
+   "durationSec": 16.56,
+   "sha256": "de41dcad5b542401e415b72ed07282a0f60ffd5273f50f33fe3be6a42c24f370"
+  },
+  "Katalog 035": {
+   "id": "6759c6b4fd38fbf2d4c7eccf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108720,
+   "durationSec": 18.12,
+   "sha256": "7492dc6c61a3020f507ba05ab475381271dc5e3e0bffd935a823a27b1654d507"
+  },
+  "Katalog 036": {
+   "id": "6ff8520fc2ed5971e051d7c1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120816,
+   "durationSec": 20.14,
+   "sha256": "9086f83f73f0733075a7365635ebb53b734e314d66a4fc76a12836ae0290d022"
+  },
+  "Katalog 037": {
+   "id": "403cf0bdd4db8bda728340a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154656,
+   "durationSec": 25.78,
+   "sha256": "1e536c065087e57f86b249b8b523e0c72f0e8198b4ce1ff4f4433bc5c85c647f"
+  },
+  "Katalog 038": {
+   "id": "99cae3bca2dce72c8293b180",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 110448,
+   "durationSec": 18.41,
+   "sha256": "09e774fb4b446b8e3f22317ed9c59f728c6c6b4b89db9425149ca147c614f734"
+  },
+  "Katalog 039": {
+   "id": "1cf80506415baf8b7e6486d2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 125424,
+   "durationSec": 20.9,
+   "sha256": "5cee36ac371587114526aa01c71846c4717f109a3ae4ca047b765ea8818df987"
+  },
+  "Katalog 040": {
+   "id": "eb84d60810e3b6cb3de6338e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129456,
+   "durationSec": 21.58,
+   "sha256": "e8f87147a2d7878137063bc717df7d915f5b00aa0d3afb0cd706dd58bffb3da5"
+  },
+  "Katalog 041": {
+   "id": "52d4694ffdb4aa4b72c113f4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 164448,
+   "durationSec": 27.41,
+   "sha256": "7a8c1be6fa97a116ace79e536dac3967409481cc2d55b4752837438b614c1d75"
+  },
+  "Katalog 042": {
+   "id": "b8ab52cf410383fd2f2314be",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102528,
+   "durationSec": 17.09,
+   "sha256": "b7fbb2adc247efc89f823a4f86a99f1178e5a7afaac176602c2a28466e44af17"
+  },
+  "Katalog 043": {
+   "id": "1e9aa58385c77a3167490b35",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140688,
+   "durationSec": 23.45,
+   "sha256": "057600a4d600256824daf3cb5ad6dd1572f57a2cca3d1363bb81fa3a8c23e418"
+  },
+  "Katalog 044": {
+   "id": "74bf4b212936c2a0f79c1d8b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141408,
+   "durationSec": 23.57,
+   "sha256": "444f5b3d6a6e5d4e8f3244bbea5d1a0678fba031d5faafcf97800e5bd6574194"
+  },
+  "Katalog 045": {
+   "id": "1b33ac97df09c24e56c4ce94",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118368,
+   "durationSec": 19.73,
+   "sha256": "154790bca80cda0709298cf2fd3bce16f2fb7e3162933571426f59429d8ae208"
+  },
+  "Katalog 046": {
+   "id": "a4c84358b2b5f2b34795d747",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 162288,
+   "durationSec": 27.05,
+   "sha256": "a71c9f68b3c4232151ea5aba6f40b9f8a79bab27a4fa82363b9edb78076584f4"
+  },
+  "Katalog 047": {
+   "id": "3e95858d7dda5074c9d1c15a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 149904,
+   "durationSec": 24.98,
+   "sha256": "e3ecf623bc6171cb97de5e80caf1e68fd5f8432e5b151acd93f1d06ea4591954"
+  },
+  "Katalog 048": {
+   "id": "f80d1944b9608879c5ebef85",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124848,
+   "durationSec": 20.81,
+   "sha256": "8d8fa64fbc7611d2d1d2a5803eef8b4de557712a8fd80aab2d8f5561303d5656"
+  },
+  "Katalog 049": {
+   "id": "ceafd4b5780ea29e2f3e17e4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114048,
+   "durationSec": 19.01,
+   "sha256": "4aeb99fd1fd1f224112a3f2a4427f3258add6b2a4bd505b8d3b1f330a5eef0e8"
+  },
+  "Katalog 050": {
+   "id": "ebb957042cea686789ff2f99",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116208,
+   "durationSec": 19.37,
+   "sha256": "d2f232bec7587d8a8e4eaf74c115502c0c63eb7c75b5c61cae4263ee9d07af82"
+  },
+  "Katalog 051": {
+   "id": "5374d84708c8e447de556521",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 168912,
+   "durationSec": 28.15,
+   "sha256": "3331a57668c4fa0f023717acafb7df4583a4779fc213278d41c2af7a69c3a1a1"
+  },
+  "Katalog 052": {
+   "id": "fa9cd8138f53c3b7e411006d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129888,
+   "durationSec": 21.65,
+   "sha256": "c2c0d7216adb32e4eacb5e24f392b5c7394745ffb02455c78cab3cb37bfc5b28"
+  },
+  "Katalog 053": {
+   "id": "e27956b98a74bd32c363d897",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134496,
+   "durationSec": 22.42,
+   "sha256": "240a794f2c023bba7817fe43c051c460325684ce01033ed59b392f479b4d3549"
+  },
+  "Katalog 054": {
+   "id": "31629d79f7c1b4de68aee05a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104256,
+   "durationSec": 17.38,
+   "sha256": "e226295e7d52af457eeb84dea4c50a01a54663f2c68edac8c56179948b294ebf"
+  },
+  "Katalog 055": {
+   "id": "97197b4a59593ac32dc7e9d7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 127296,
+   "durationSec": 21.22,
+   "sha256": "9baeb6ab55dd61c9ab081cbc3212758c70032dcbe240bccf6e402c662fec0f8c"
+  },
+  "Katalog 056": {
+   "id": "5a3222c6f95141a76f4139e5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105120,
+   "durationSec": 17.52,
+   "sha256": "abf38154acee9bd053ef3e29238ab7c19ae62f02535171966da5334703a7e1e8"
+  },
+  "Katalog 057": {
+   "id": "aff990d0acebd71c0dee9538",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 190656,
+   "durationSec": 31.78,
+   "sha256": "402c52e64f6133d2ce9412d5968c43fbb467a9b0e06e9a505096a66af1168cb1"
+  },
+  "Katalog 058": {
+   "id": "3c5e243dd056caaf51e9a08b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 175104,
+   "durationSec": 29.18,
+   "sha256": "921545be2be31d23b25189b0d61417dc1c76223f152bffa862e4a27ddca06b40"
+  },
+  "Katalog 059": {
+   "id": "519c87c8e97520ceb79417c3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 159840,
+   "durationSec": 26.64,
+   "sha256": "15eb26d1e3d7709a4d65e829d1a31765f7931b7ea832cc26e18943a54842c720"
+  },
+  "Katalog 060": {
+   "id": "8bb10991f4a5e95d406d16eb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108576,
+   "durationSec": 18.1,
+   "sha256": "112d554cced10a601a72a03ae3bc662ef79da9b7ee7c2ece289e1085c96c6c65"
+  },
+  "Katalog 061": {
+   "id": "9fcbfbfad1e95ae807ba760d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 158256,
+   "durationSec": 26.38,
+   "sha256": "3fc920f4bf942f11f9e7e2ea8490bfb6d02e12e7cd07f4d6bf8ef4d809c4a17f"
+  },
+  "Katalog 062": {
+   "id": "e4e4513d7c6c0502a95cf30c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 115200,
+   "durationSec": 19.2,
+   "sha256": "420a0dc8d5873042d39a29fc5697641b1a14ac5e047669bf61e69e6aa27702ca"
+  },
+  "Katalog 063": {
+   "id": "d88ace89f7a78776c0029f63",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105984,
+   "durationSec": 17.66,
+   "sha256": "26c3d2d92057ad0b2be79ecd6a6f35c1d3fdb61b192d1d474357e030a6945a1d"
+  },
+  "Katalog 064": {
+   "id": "3dffd24927437e4b9b4af189",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129600,
+   "durationSec": 21.6,
+   "sha256": "f45752beb538a98c4d0a28364bd7326d76ac0d98a86732d20d803f878d4e09ca"
+  },
+  "Katalog 065": {
+   "id": "b61903ad6831f8582e6fc9bf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139680,
+   "durationSec": 23.28,
+   "sha256": "0cde8ab2eeddf097af3b42cc915066208d7727d635e0760922eb5d50f6ac69f6"
+  },
+  "Katalog 066": {
+   "id": "8b2791d180f403285b0a3cee",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 123408,
+   "durationSec": 20.57,
+   "sha256": "c5edec2d5588e8d1ecdb2c73f50b9a877b083124045e8fb62819edd41ea7d657"
+  },
+  "Katalog 067": {
+   "id": "402ef7551ef126629b419342",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116064,
+   "durationSec": 19.34,
+   "sha256": "3085dcd327c6eed62b3953bd1ddc2b7d43ab86714ecb5cc2c61fde2974694033"
+  },
+  "Katalog 068": {
+   "id": "1757583b08559704f7a48354",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 163296,
+   "durationSec": 27.22,
+   "sha256": "736937067eb79842e837037e4aadd707c3c811eafc1dba4f06d44a8ab2a4da10"
+  },
+  "Katalog 069": {
+   "id": "f96fe81a08bc66e08b99f820",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 130896,
+   "durationSec": 21.82,
+   "sha256": "89e39f0e33a255776649573844fe7dfebcd2b872dd8c71e75b899a5dec96a06b"
+  },
+  "Katalog 070": {
+   "id": "bb1ac8898922503d3a842f91",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 230256,
+   "durationSec": 38.38,
+   "sha256": "5b1f8b0043ad3c746b835a540f349713ebef6dfbcd2b5a92657ac652bd49b10d"
+  },
+  "Katalog 071": {
+   "id": "8342471b0d45856ecfe21f60",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 255312,
+   "durationSec": 42.55,
+   "sha256": "6d669c1d480b64ae277fb7b7724b6e6957c60d9f4d399ea59130ddcb7e382524"
+  },
+  "Katalog 072": {
+   "id": "f4bd992ffcf2b08ac991146f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120960,
+   "durationSec": 20.16,
+   "sha256": "d7b524900a91359324e67339db407540c5491d68227ab504250fdddc19de33bc"
+  },
+  "Katalog 073": {
+   "id": "5da0140553595c97194d1fd0",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154512,
+   "durationSec": 25.75,
+   "sha256": "b9c360cf5e4fc23df3f37a5d8439f6bd29101438275addf2e3a116ffc35e9e30"
+  },
+  "Katalog 074": {
+   "id": "f92bc9232214a1ac1116c7c4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105840,
+   "durationSec": 17.64,
+   "sha256": "3d2c4e721c1945c5f257cbd154e3ce31fab7a074ec1bd467ab7220b08c47e7a8"
+  },
+  "Katalog 075": {
+   "id": "11cfcefb1800a3c8bf5953a3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106272,
+   "durationSec": 17.71,
+   "sha256": "5f8eeffb1d36dbdfab2bbd7ec237188c9e726d52dc273943db5a31e5b5133017"
+  },
+  "Katalog 076": {
+   "id": "7aea0f0864330872da55cdc8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 127152,
+   "durationSec": 21.19,
+   "sha256": "635256c36e6ebc9a236af3bb7e9ffd57e9823c37c6291b5b335d436509d6a24a"
+  },
+  "Katalog 077": {
+   "id": "9077b978f2539c4d762bf148",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107712,
+   "durationSec": 17.95,
+   "sha256": "04c547660bf8d9556266ce2f331ac594313d10bf063c463973b5b7920c053f63"
+  },
+  "Katalog 078": {
+   "id": "17cbb849d0d9fa320a32a680",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134064,
+   "durationSec": 22.34,
+   "sha256": "44c2d651e3428b11ee1ef77ea1e414d28e4459aa3c10a2d0af51236a432d5ddb"
+  },
+  "Katalog 079": {
+   "id": "ec7b37b51fec5498c6f010c4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 128448,
+   "durationSec": 21.41,
+   "sha256": "33ad58ffab4003af723ff237705422db31d510194dfbe1fc50981b31db3ae0d5"
+  },
+  "Katalog 080": {
+   "id": "8063fc8e10e67a65be4a0843",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124272,
+   "durationSec": 20.71,
+   "sha256": "bfa6cbd87b4e8252a9059f51e7f21dafeec3e2cc0c4c9f2cf6a722cf00b73009"
+  },
+  "Katalog 081": {
+   "id": "60c6c29ac6e116f6f284bb7a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112032,
+   "durationSec": 18.67,
+   "sha256": "7d25aff6475759842e3f17aeacdb2ce98af54ee97fe638c32c0e901695f441e1"
+  },
+  "Katalog 082": {
+   "id": "4edbff3c5a888b324775319b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 153504,
+   "durationSec": 25.58,
+   "sha256": "605d79bb841e4694697570dde7d21dde435cb51415bfb280ce36a836a76a7892"
+  },
+  "Katalog 083": {
+   "id": "3c0813bc08ff6bed3f9a43c2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 113184,
+   "durationSec": 18.86,
+   "sha256": "30865e310e94f1a43466a609669ac1f25d1228aff093adbdfb34165c25caed28"
+  },
+  "Katalog 084": {
+   "id": "f2ce24443976b5986f6ef3df",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 145728,
+   "durationSec": 24.29,
+   "sha256": "9b6e20da0e2f85853824f5815ae76a94610eec7ec9ea30a85c1bfef332becc29"
+  },
+  "Katalog 085": {
+   "id": "651441f730f9a0435c7c32c2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134640,
+   "durationSec": 22.44,
+   "sha256": "d96c3884f61d8514553859d563be3c63693918655deb2c80229d6ce7338b6b35"
+  },
+  "Katalog 086": {
+   "id": "8c1030189bcbf5a98c7165ae",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124272,
+   "durationSec": 20.71,
+   "sha256": "d505778ed3c9b9efc34311526599b6311d766b1aef910c4c57635e61d585fea1"
+  },
+  "Katalog 087": {
+   "id": "b5516413440f5531bb358083",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 160416,
+   "durationSec": 26.74,
+   "sha256": "9471a7a3662383c795afbc2a1a9ba3a4fa0f409212999552085edf51684d8e51"
+  },
+  "Katalog 088": {
+   "id": "c19e502189b0bdf377ce2356",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 157680,
+   "durationSec": 26.28,
+   "sha256": "1bc1c793fae911a7c015aa07e0ec327008aeceaf04b3e9d09a0f6c4cd675e456"
+  },
+  "Katalog 089": {
+   "id": "3b54b5ac4a9b46b8e4b9e03e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 115344,
+   "durationSec": 19.22,
+   "sha256": "a17b87855fc0c7fcebca8744aec6d31fc37a70277160e4dfa2cb88984f07f886"
+  },
+  "Katalog 090": {
+   "id": "12ba067cc32a5749044e4163",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116064,
+   "durationSec": 19.34,
+   "sha256": "471447f60c442f40eca2d6e597088da321dc24b2f48e6eb8ef6049da62f160b0"
+  },
+  "Katalog 091": {
+   "id": "1688ad7294522bde4729ef5d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 210816,
+   "durationSec": 35.14,
+   "sha256": "bf2801d77894847a14fe777d873076983d9a1fe7ed7f8d5dc89ad851f06d956b"
+  },
+  "Katalog 092": {
+   "id": "2b538575fa4097a761d29e34",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129312,
+   "durationSec": 21.55,
+   "sha256": "b4b309ef91efe876327a412a589ea2cd274c33d3496e5a1129ca94b1496c499f"
+  },
+  "Katalog 093": {
+   "id": "d338bba757eeb0f622554182",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 171504,
+   "durationSec": 28.58,
+   "sha256": "67c7d87fcc52c875e40f623e047a57750dc002c7f5ca6e0eb0561b9cf489b886"
+  },
+  "Katalog 094": {
+   "id": "12c1ee95d358aa761dbd58b1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 117936,
+   "durationSec": 19.66,
+   "sha256": "52f94b13e05596c9106449e8454f8875ae4c9ed774c4851946dd76482d4495e0"
+  },
+  "Katalog 095": {
+   "id": "74902cc046b6b9470c475167",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103536,
+   "durationSec": 17.26,
+   "sha256": "c0d1fa501e3af677c8ed8f19c2cf07a1291cfc798d21b766567a00cbc391f0f7"
+  },
+  "Katalog 096": {
+   "id": "403e137b1e8728ea853c27f3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 160992,
+   "durationSec": 26.83,
+   "sha256": "29ba301f6da422ec4b9acfde0bf9f72ed0c1a2d2d0fa20ff3c2e6e56e510469e"
+  },
+  "Katalog 097": {
+   "id": "d83567016f8813b095bb6fe7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114336,
+   "durationSec": 19.06,
+   "sha256": "c63a7636d20048ec257fcde1be4c38e2413344294dce73c6f53b31f3fc5b9b3f"
+  },
+  "Katalog 098": {
+   "id": "2a41c7bf0a0b28c1f083acb7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 184608,
+   "durationSec": 30.77,
+   "sha256": "a475ad549efe9d7f6cf36c978b7840d9580ff781f8fd81670528bb372f88499f"
+  },
+  "Katalog 099": {
+   "id": "54dbf3783f6963614aa59654",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 142848,
+   "durationSec": 23.81,
+   "sha256": "f7cd66196b64eafa93c50cb82fe980111cae5c77a62288bac66dcbf278874095"
+  },
+  "Katalog 100": {
+   "id": "a463f152175fd69a7ae23acb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 121536,
+   "durationSec": 20.26,
+   "sha256": "0426574f3220c7ffbdc0054438c0f5b0a0e7b2244ea002c66cb27be612b7c709"
+  },
+  "Katalog 101": {
+   "id": "b68ded2b1dc8650f800db22e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120240,
+   "durationSec": 20.04,
+   "sha256": "ddd4237edef11f794a126a8196eaa2b47c18254536b6742c3f6edbab94a505a3"
+  },
+  "Katalog 102": {
+   "id": "9adcb6b3cc49698557cbcadf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 193392,
+   "durationSec": 32.23,
+   "sha256": "b9c5e3b548db4e5253d974dd3277a1ed4850f4b59457e4fed427595a8a919607"
+  },
+  "Katalog 103": {
+   "id": "4614798fd72c36ba83af8947",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 209088,
+   "durationSec": 34.85,
+   "sha256": "fac45f2d1c5076fc4ee598a4ec6debc278b12968472e691921c4e1c95dc3ca06"
+  },
+  "Katalog 104": {
+   "id": "8a7ad54f9c23754928535af6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 178128,
+   "durationSec": 29.69,
+   "sha256": "3f0550fa9705884d62b86185c4187f98e3181f92178c625f5b0c79df9ed719e2"
+  },
+  "Katalog 105": {
+   "id": "ed5eed7ec2280fab572420db",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 167472,
+   "durationSec": 27.91,
+   "sha256": "2ec338e1aa4475cbd1844ffa8030926a78f7ec4ef77677cc51aef1dd9b987ebb"
+  },
+  "Katalog 106": {
+   "id": "ae0b061189d81fbbd0b96c32",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 199296,
+   "durationSec": 33.22,
+   "sha256": "d729be024bc7cd2c46bda1e3cf0715686fd22decc46690cc6f34c406b8f9ec26"
+  },
+  "Katalog 107": {
+   "id": "6c35c4f36b961b44728db13c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102240,
+   "durationSec": 17.04,
+   "sha256": "c0c899c5265879c6312f5f61cedf880b5d53b303c560dc6fb22eb3ed2d189ec0"
+  },
+  "Katalog 108": {
+   "id": "07a544e9a4e4145140fa6700",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 208944,
+   "durationSec": 34.82,
+   "sha256": "dbb4eb8c3cc47cb310be340db9e29cdab5b01e510a5e015afbedf48a2c850c25"
+  },
+  "Katalog 109": {
+   "id": "1360833dd77dd0f105b7ac1c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114912,
+   "durationSec": 19.15,
+   "sha256": "b5d7dc228eaebc2209543c50e68ef092ccea36852c158efb5326397b2414a309"
+  },
+  "Katalog 110": {
+   "id": "16e83a4f7e6ce95e652df4f1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102816,
+   "durationSec": 17.14,
+   "sha256": "64b4f11c992161594ddc85e4f7d692ec03283e38978b87f9dbcf730c47f5cc78"
+  },
+  "Katalog 111": {
+   "id": "f0f6c1d0cbd263528a25c6be",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 173520,
+   "durationSec": 28.92,
+   "sha256": "2cc9dc5893463b64748291773030022e5440e1a75426b261b546403a1872db31"
+  },
+  "Katalog 112": {
+   "id": "9895c813d1d7e096a5992200",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97488,
+   "durationSec": 16.25,
+   "sha256": "a46554ef02b70d20fc4368fd37b50a727852a9ced4d26d2fb90f0b60e4306313"
+  },
+  "Katalog 113": {
+   "id": "35cdcfe5a8cecf9050fad596",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 164592,
+   "durationSec": 27.43,
+   "sha256": "46d0e8849b34f31d3ef6a363596ca4bf25bc2458a35e5f64484e71c42aa012e2"
+  },
+  "Katalog 114": {
+   "id": "c7a5fa1540bf05d7122d36db",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103392,
+   "durationSec": 17.23,
+   "sha256": "e5bfee42570f6e5ba834ee231c09bc285268e7435cb848f852ee69b654cf126d"
+  },
+  "Katalog 115": {
+   "id": "1eae16f5a1a2be17d8d7cf3e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 121248,
+   "durationSec": 20.21,
+   "sha256": "24fc0415b94b052e84f71e0f1729acb96690b328c1fe83c193df0d7babe0706f"
+  },
+  "Katalog 116": {
+   "id": "05351f9fcb35242af68abfe6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124848,
+   "durationSec": 20.81,
+   "sha256": "d3a821d7a545cc79d04ad8ed80ffe2ece313539714a482aa7d8a98ec0b9ba8bb"
+  },
+  "Katalog 117": {
+   "id": "0686213ea72e13d5f712d94e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 131328,
+   "durationSec": 21.89,
+   "sha256": "82e2cfb92061311dadc55ba62f5e7d4df185134163d25dbb80d8b2b68c72d2dc"
+  },
+  "Katalog 118": {
+   "id": "a3a637d9b81c0a63cc4004af",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120528,
+   "durationSec": 20.09,
+   "sha256": "3645a6c5743d4a9c1bd6f29de406f2f09a749d32b8be0b538767bffbc1f7d8e8"
+  },
+  "Katalog 119": {
+   "id": "989ecf3a0f6384d96ac026d1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 202320,
+   "durationSec": 33.72,
+   "sha256": "1f203ec51911c7886ede54717fb436e4c4017efb11f82839e5e9c8b06a020dd8"
+  },
+  "Katalog 120": {
+   "id": "13d5581e979f280d4dc4ebed",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118512,
+   "durationSec": 19.75,
+   "sha256": "eba679276ef175670f134ff5b2000840f8b9ccd497ffb8ccd435e65d46fc05c5"
+  },
+  "Katalog 121": {
+   "id": "b6a1bd8984292a8ded9ef50a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 144720,
+   "durationSec": 24.12,
+   "sha256": "2b30b96f5863e8f0081f0ae0cb2c58bec597e3005bb6c3a93e99db20aaa74054"
+  },
+  "Katalog 122": {
+   "id": "9f0f4325d43b15bcc319fadf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 149040,
+   "durationSec": 24.84,
+   "sha256": "208fe503b4a7998a302814049aedf2f6bbfeae267d49f58d055786f11772253f"
+  },
+  "Katalog 123": {
+   "id": "f104be8f1c5c2e807a17703d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 169776,
+   "durationSec": 28.3,
+   "sha256": "9b91309765f3307ffa77a627baaca7d87ef4ca42a1503695a83438c443bef594"
+  },
+  "Katalog 124": {
+   "id": "875faaadb7aae59268c0618b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 136800,
+   "durationSec": 22.8,
+   "sha256": "1f3c5e1bfc3077aab7fe92ddd02552e42d1bd9fb1733071288359f6a95efd2ae"
+  },
+  "Katalog 125": {
+   "id": "2e8edbc54d6f6df80dac37a4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 167904,
+   "durationSec": 27.98,
+   "sha256": "62938052b452bc28a09bb8ac5bccb74429d6c2043e282c1cae55b9f6b3a86fe6"
+  },
+  "Katalog 126": {
+   "id": "39e5844507fb641e6c2654dc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 168624,
+   "durationSec": 28.1,
+   "sha256": "de0bac3a1a0873953be5f0ff09dddb5c5580c9dbbe652a402a32e2367cd75ec9"
+  },
+  "Katalog 127": {
+   "id": "b9ec06c90cadeaf550794618",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 228384,
+   "durationSec": 38.06,
+   "sha256": "02ec93b911b9f09c920a6ed4a64679604c65ee3d7a25ed3f09769dba134595ea"
+  },
+  "Katalog 128": {
+   "id": "4339626373f629dc4c638060",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140400,
+   "durationSec": 23.4,
+   "sha256": "ced9253b174e9e74de77ea81b25e6f582feb37fe6f91b2cec0b8ffa8b09db260"
+  },
+  "Katalog 129": {
+   "id": "bcb7a1cbb0b105b0f249be9b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 144288,
+   "durationSec": 24.05,
+   "sha256": "50c4ea055ec4fc263c92f4747f59b2a9c8f9e6c1dff910885922326ade3ab693"
+  },
+  "Katalog 130": {
+   "id": "44428c5ae0309f1f6a9dfdbb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 29520,
+   "durationSec": 4.92,
+   "sha256": "4033e1282f41daf2dcaef8040e3e7edb0ee51a59d72e95cfe3179a374155ea7f"
+  },
+  "Katalog 131": {
+   "id": "4e7fa88daabdeefdd5b2c5e7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 136368,
+   "durationSec": 22.73,
+   "sha256": "607abda285b7489dbba427e7396dd76aedae2e1b56c323cac514e4247d610a89"
+  },
+  "Katalog 132": {
+   "id": "bf594e56d67d465c7f0e6196",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 186768,
+   "durationSec": 31.13,
+   "sha256": "71f4b3b1719305adb92960620a3f169b1ee91e458f93ab1836cdadcdf1a5df28"
+  },
+  "Katalog 133": {
+   "id": "3c6bb9df6cc731be5d36e97d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 159696,
+   "durationSec": 26.62,
+   "sha256": "0aed1eb762ce4779d923bb67de34ef72eb1b2c3e00494dd4d3463a1efb83f3a0"
+  },
+  "Katalog 134": {
+   "id": "77bb548488f071e3e16de015",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 246816,
+   "durationSec": 41.14,
+   "sha256": "eede102e48438bb0b28c968494afd4ff2a23ba6485c105b861a465870e7fcd32"
+  },
+  "Katalog 135": {
+   "id": "5e756679e20b7e70b8cbe23c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114912,
+   "durationSec": 19.15,
+   "sha256": "271af3fac31197139c5fd73f1bfb6cebe31006f72a829788cd14e9596ddc95a4"
+  },
+  "Katalog 136": {
+   "id": "64ad9405ddbb911fdd5fe887",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 148176,
+   "durationSec": 24.7,
+   "sha256": "8b6751f135283e7e97550f45b3061164c9ca336aa4e94d9e018b238419406cbc"
+  },
+  "Katalog 137": {
+   "id": "486873168762615dba2f9e2f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 122112,
+   "durationSec": 20.35,
+   "sha256": "85ffbbe740d5c4f874355a80e0f5f8709bccd732d8708d85c17674b2c85a4d39"
+  },
+  "Katalog 138": {
+   "id": "a80a45f49da840edb27a6efe",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 190512,
+   "durationSec": 31.75,
+   "sha256": "57767c10935f7b503c5a965003d644ef1845a3ac2a21b982e4765178786f5b4e"
+  },
+  "Katalog 139": {
+   "id": "759c831f493900520d84d8b6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 164016,
+   "durationSec": 27.34,
+   "sha256": "5f138dc7508b3ac4fcb6ae4be116f13c8b2a57e58cc27586646ac7d5c8b0d8f1"
+  },
+  "Katalog 140": {
+   "id": "7477ba1514a018ad5a3599b3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 159840,
+   "durationSec": 26.64,
+   "sha256": "985a032ca9adc380a208c60d7c6984a217130c773911a5778a80c3f10539d7df"
+  },
+  "Katalog 141": {
+   "id": "6f4b056f0464dd358452337c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 145296,
+   "durationSec": 24.22,
+   "sha256": "afc8503a35b3b2776f34b76b246bd0c8bdbf9297f83e2ec33cbce9787c0ccafa"
+  },
+  "Katalog 142": {
+   "id": "d76c8579f9088c4b9e152bdd",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 163584,
+   "durationSec": 27.26,
+   "sha256": "abe7518d3d6df4d91b4a428d77ab7b834558b7a0ff89f118bb9672a0856c266a"
+  },
+  "Katalog 143": {
+   "id": "44fa234606e75c846f4b4bf6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105264,
+   "durationSec": 17.54,
+   "sha256": "63baef854460400335259665b48f4f96e608010f6aece3f941ae37c486bbcad9"
+  },
+  "Katalog 144": {
+   "id": "6dda746d797febbd1ab410a3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118944,
+   "durationSec": 19.82,
+   "sha256": "6dbfbd09c77e71c668ea71ab92ed2bf79236b7505cb357a15fe3381877376ad3"
+  },
+  "Katalog 145": {
+   "id": "e1190ad3c6717dbba7a1ef9a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137376,
+   "durationSec": 22.9,
+   "sha256": "d2c4411cb7515a11b9a7983c6a3a534da831de7a553563dea716737942cf010b"
+  },
+  "Katalog 146": {
+   "id": "1fbddc26db3bfd42466e5777",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 101088,
+   "durationSec": 16.85,
+   "sha256": "4415326c9bb94d2cfa5f7b77ac32df967f7ce739f2626e8212474865ff9229c5"
+  },
+  "Katalog 147": {
+   "id": "6b7a9c907436549db83d2134",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 115632,
+   "durationSec": 19.27,
+   "sha256": "37a5bf1c7a8cb0effdebf0aba342e752b75dc4d766bf31bb86b9c09c8fa70920"
+  },
+  "Katalog 148": {
+   "id": "ddf0cbe85ebc710169303466",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133920,
+   "durationSec": 22.32,
+   "sha256": "a8d13fabc8dac8e63adecdb4f546d282427473bad0cd48c4dbbc48d64a966a98"
+  },
+  "Katalog 149": {
+   "id": "cce00a5c5929047c2e8b2570",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 132336,
+   "durationSec": 22.06,
+   "sha256": "19773590736ad19a2d84a176ca2b42c0391601b857d25852e70d0ee3ffe8da94"
+  },
+  "Katalog 150": {
+   "id": "fbd7c978c35a25e737e454de",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 157680,
+   "durationSec": 26.28,
+   "sha256": "e3261a45c3e1f0b677359e6efce35c88a6729183022577bca3a90b7366361b41"
+  },
+  "Katalog 151": {
+   "id": "7230e27826108b804ac9cfa2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103248,
+   "durationSec": 17.21,
+   "sha256": "fa29d8986a0fd18ed30a28d25072ef99dd552f61fb9756714648aebae77e567a"
+  },
+  "Katalog 152": {
+   "id": "33a316600d2bef207a040c24",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 201168,
+   "durationSec": 33.53,
+   "sha256": "4b828e2c733d1a45f1c1d444af493cd210a424a0984a7645ccb4896cfc252ca3"
+  },
+  "Katalog 153": {
+   "id": "5560ad34a7d31b714beecb5b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 136224,
+   "durationSec": 22.7,
+   "sha256": "d4eae826ca29bfe37e6fd4d9a8705bef5f4d460ab8638b85461ec86a70038c79"
+  },
+  "Katalog 154": {
+   "id": "e8acbddea3895291b43c7216",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134928,
+   "durationSec": 22.49,
+   "sha256": "7d3acb39222fb926f6d90f759874dabda358825bbda914a87c4cafac2fb11605"
+  },
+  "Katalog 155": {
+   "id": "c1707f22542e3f7de16e5965",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 201456,
+   "durationSec": 33.58,
+   "sha256": "505f7b938888442b555107da66189377765a1c9f55403c195b953bb13ed636fb"
+  },
+  "Katalog 156": {
+   "id": "5cd7a8384afa124e1a8c3449",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138816,
+   "durationSec": 23.14,
+   "sha256": "fff3d9bd923290ec54db33f83119b701b460725b1940cc6437dcc5a50f021bdf"
+  },
+  "Katalog 157": {
+   "id": "89ac0a21d7db4ac5ba1dfd31",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 129600,
+   "durationSec": 21.6,
+   "sha256": "497eae0b0b44aa6e2424ec8dca23a2b6784a58e57f4c0eda21ab533f734f0d5c"
+  },
+  "Katalog 158": {
+   "id": "034e22b6dfa8a787bd038aa2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95904,
+   "durationSec": 15.98,
+   "sha256": "707465da6a34d0a29831bf56b92b5f5410310a6c703cee107c7023d2f7136b27"
+  },
+  "Katalog 159": {
+   "id": "25b484a104dacb892b589972",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120384,
+   "durationSec": 20.06,
+   "sha256": "bbe342cb3652638ba9ad6d7948c735f4ad9ac2b8a2362d1aff93a4f8f1094011"
+  },
+  "Katalog 160": {
+   "id": "879792b413189ccdc19b7ac7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 130608,
+   "durationSec": 21.77,
+   "sha256": "2d1978880460ec2a5226995e1457515b9d9434fd8e35689ebae2d938b1fa02b6"
+  },
+  "Katalog 161": {
+   "id": "d370405e429739acc9b25a01",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 132768,
+   "durationSec": 22.13,
+   "sha256": "cc28524b1c557c93f6efae0359dccd1a78ed827d3642efb6e8864fe86fc219a4"
+  },
+  "Katalog 162": {
+   "id": "3f830995cf5394dc30726c9e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 167328,
+   "durationSec": 27.89,
+   "sha256": "e3f56c8d279bbff0760ccbfc08f79a7f15c01786c6a70fef1cddbf582d7eaa43"
+  },
+  "Katalog 163": {
+   "id": "6a9286688b8e7e7741c176f3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154800,
+   "durationSec": 25.8,
+   "sha256": "3b1177e71c8eebf348e8ad5be5a4316d63a760b0c98fe3bd7ae952e96b5fd6a5"
+  },
+  "Katalog 164": {
+   "id": "a5235ef31dc80a2335def7d9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 201744,
+   "durationSec": 33.62,
+   "sha256": "ca8ba20694e36e83eb29bebd44d4a9a2ef9959e01b3123e3145c155d61849d19"
+  },
+  "Katalog 165": {
+   "id": "71e2c049057ca1cbf2e87e52",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116640,
+   "durationSec": 19.44,
+   "sha256": "b9ffa90fce77f6b3710b07f58bdcc48f795d145380f0e536ff6e2f02f6cb0000"
+  },
+  "Katalog 166": {
+   "id": "d1eac8cbdf3caecb550605f6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 218016,
+   "durationSec": 36.34,
+   "sha256": "8fbc27b57170782c8f87a203184cd957342fb103cae3c16f8ce08c5165aea746"
+  },
+  "Katalog 167": {
+   "id": "413060a8d7a9556e278d97c2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 198000,
+   "durationSec": 33,
+   "sha256": "6fbe33b49e55cb6618e66209de06c77c3343a950ab71ad1196ea04593c07aa67"
+  },
+  "Katalog 168": {
+   "id": "02cb9a8dd2b0ae45889da578",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104544,
+   "durationSec": 17.42,
+   "sha256": "739cb4ff692ea18caf58f1e8ce68b018dfbf092f13ac8d4f93533a8afeb25b12"
+  },
+  "Katalog 169": {
+   "id": "39561a888315bc070813eb47",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138960,
+   "durationSec": 23.16,
+   "sha256": "49a78d10fd61ae2e475cf8082775e748f3b75abaa3ade206328067120964a16e"
+  },
+  "Katalog 170": {
+   "id": "2d56d4678913573b988b38b6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133776,
+   "durationSec": 22.3,
+   "sha256": "dc80b0ecf14af59f3984907124366f9f16a0a378a49c7caaa4282ad71e56682d"
+  },
+  "Katalog 171": {
+   "id": "31fea89604e9e8a1698a9d7c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 188784,
+   "durationSec": 31.46,
+   "sha256": "6c7bcc8fb6f05708247f07116b1dd45e0838c50abd581a638cf69f0a3d48857a"
+  },
+  "Katalog 172": {
+   "id": "beed968a314e0ff6c8247590",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138960,
+   "durationSec": 23.16,
+   "sha256": "013a3463eceb26d95a43943b2b8b603bb2d0c7e2318fed482515d492c1299f1b"
+  },
+  "Katalog 173": {
+   "id": "ed5a60572a25a29f7ef84214",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133632,
+   "durationSec": 22.27,
+   "sha256": "b7bcf58bf209672f314e71a5a7414ce3ceea66c9925d244343b9faa0cb3c74cb"
+  },
+  "Katalog 174": {
+   "id": "5bd6dbd8c86023366392e115",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 135504,
+   "durationSec": 22.58,
+   "sha256": "fa2ac1d17e562e47f0b886ca37435add111ee58c5b00d612fa482c7439698d9b"
+  },
+  "Katalog 175": {
+   "id": "14e351248f0a8c22d1797ddd",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97776,
+   "durationSec": 16.3,
+   "sha256": "254559442a841321960faf2407d2e254bf967768ad42e1f529908da75365e503"
+  },
+  "Katalog 176": {
+   "id": "31ba68d4ce4de7e85f77edaf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 265680,
+   "durationSec": 44.28,
+   "sha256": "45ae1bf7724e78f62879e774affb767c86ffe40fc72a37c7e8b1724cb83617fa"
+  },
+  "Katalog 177": {
+   "id": "6cb51414a2f45db7308d6f71",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 111744,
+   "durationSec": 18.62,
+   "sha256": "22913673ed51f5a3c1c8412c44ae11644b9e5d0e3a48d388c161194c22568a8c"
+  },
+  "Katalog 178": {
+   "id": "d645d66a7df89b040d14e128",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 267552,
+   "durationSec": 44.59,
+   "sha256": "7c27fcc2e58532edf2bc62622ae926ec149bad1fbf93b6be2e77838bcc792691"
+  },
+  "Katalog 179": {
+   "id": "0de39a7f5443d590280aa3f5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 149040,
+   "durationSec": 24.84,
+   "sha256": "af49eff72e74640801a99fe84f0549a84f229726503ddb0f7e64c162c90c5904"
+  },
+  "Katalog 180": {
+   "id": "a5caad93dfa61dcb72b29167",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112320,
+   "durationSec": 18.72,
+   "sha256": "0bd6409a905f25360cc31300d7dd1ec9ed664c2fb140780081d12c3beab4b9af"
+  },
+  "Katalog 181": {
+   "id": "c091997b62175e0cde87af97",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 188064,
+   "durationSec": 31.34,
+   "sha256": "b55973bd28b3a99f020c99344783bfcf12d57c4739ac70ee1f6243ebaf38e4b6"
+  },
+  "Katalog 182": {
+   "id": "19a018e52448d7cb743ea924",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 92016,
+   "durationSec": 15.34,
+   "sha256": "7342b5dacf2e8fbc9a5975d22ebcb826e93aff0cbb9845d5ffe33a14966786a0"
+  },
+  "Katalog 183": {
+   "id": "f1136148dd69369199c39702",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 111168,
+   "durationSec": 18.53,
+   "sha256": "d838156b5e231f5c62f3b32e308320d017a1e22210cb987fe7f005a50e1e0441"
+  },
+  "Katalog 184": {
+   "id": "11e7671bec2313411754bfaf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 158400,
+   "durationSec": 26.4,
+   "sha256": "015739e7e8c9236a6617d4d9d58a5fa58a57424cbf000229b1c9f940a5e3941c"
+  },
+  "Katalog 185": {
+   "id": "84f9e821c12781f55f3899f0",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 147168,
+   "durationSec": 24.53,
+   "sha256": "aaf78340f9613258b89f2cba72eb18fd4efba62564f43e5472b09a1f4d4ae39e"
+  },
+  "Katalog 186": {
+   "id": "b81e3c6f95c3cb07f97e96df",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 155664,
+   "durationSec": 25.94,
+   "sha256": "8085cde0b385b602bf365601e46091543320124ca1ebaa57311d8cac3f08dcec"
+  },
+  "Katalog 187": {
+   "id": "d34944ddda35cbee292ec0ad",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 125424,
+   "durationSec": 20.9,
+   "sha256": "81220af09d9a2a83061bc7d22c7855571b04cb5e7b887a7793469a4a2a76ccce"
+  },
+  "Katalog 188": {
+   "id": "09566fa38735be0cd98a62a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138816,
+   "durationSec": 23.14,
+   "sha256": "031751ad2a98295d3c3803100011643a02d545565f0d7ad593b52e0e05eda783"
+  },
+  "Katalog 189": {
+   "id": "373a754e17b8e169e906abe3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 130896,
+   "durationSec": 21.82,
+   "sha256": "5191cfd95e2c1a750cacc5f9992dcb9527fb07198c89a0543aaa7722f46245a5"
+  },
+  "Katalog 190": {
+   "id": "3bb3e6c9e4a860bb51e12227",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118080,
+   "durationSec": 19.68,
+   "sha256": "11762c31ffeffc7527cd8886e70e103ef82e997bd2e2366699d280af070ca813"
+  },
+  "Katalog 191": {
+   "id": "5417fc98f018eb2b5a088e87",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141552,
+   "durationSec": 23.59,
+   "sha256": "3676f88c118d8b96d11d38dee1530a058dad05e93a1e31b866330a368d883518"
+  },
+  "Katalog 192": {
+   "id": "17bee4e28fe9ba6772c3fe0e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105840,
+   "durationSec": 17.64,
+   "sha256": "54415228aee3fe4bed0faba41d4669b403660049e446d21b6cd26c929d86c074"
+  },
+  "Katalog 193": {
+   "id": "95604ce18933b9d5b44cf67b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134064,
+   "durationSec": 22.34,
+   "sha256": "7a5d0d0501e90d7f70667214cfb2c070a43065e697ea62538e340d4967ccb591"
+  },
+  "Katalog 194": {
+   "id": "41c2b8a739b947f7baf081b7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104400,
+   "durationSec": 17.4,
+   "sha256": "d6ca5e64f43c674ab212c1df9a4c66a617bcfa92b7b8345c4c3003232e217b79"
+  },
+  "Katalog 195": {
+   "id": "f74d937968988d1f251cf367",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112320,
+   "durationSec": 18.72,
+   "sha256": "e575472d33b43efb4ba3ac961433e2247932553b07b1343246a00b6c12fe2b48"
+  },
+  "Katalog 196": {
+   "id": "fee2ccc253d765a74607dfb5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 194832,
+   "durationSec": 32.47,
+   "sha256": "c701b9972d54db708b23261f4104eb95ab03087a1e8075164ba09b93b3b1db4b"
+  },
+  "Katalog 197": {
+   "id": "af873cfe8fca657ae9954c67",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103824,
+   "durationSec": 17.3,
+   "sha256": "a65f2a5917306e5b83e50599b47330c5beb2909afebf4e5d5b7f38e6392029cd"
+  },
+  "Katalog 198": {
+   "id": "4142a3bd5115b43ac959c7f2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 110016,
+   "durationSec": 18.34,
+   "sha256": "7be2bf6ccec107ee25379a38f8eb60a6e8b2439b76974d41d53667453365be16"
+  },
+  "Katalog 199": {
+   "id": "354e80a8af319532ac0425a7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 132624,
+   "durationSec": 22.1,
+   "sha256": "62d35255458dc16f7ad9223d38288632430e86c154aba76ac2c2d471810c3764"
+  },
+  "Katalog 200": {
+   "id": "9262f1ca67f0cdb7f64a6f3b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114192,
+   "durationSec": 19.03,
+   "sha256": "3be8e690b66ed77949c80b09859a9a067d9f51b6018e1e505c8474d5adc2db89"
+  },
+  "Katalog 201": {
+   "id": "fcb220f84172e6736710a0a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 233856,
+   "durationSec": 38.98,
+   "sha256": "3317dcb4b8401c287352885dd9e2905c97b2e2a142b47cfebf1dafb2c3a9eadf"
+  },
+  "Katalog 202": {
+   "id": "2984b425d091a31903e91f99",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112032,
+   "durationSec": 18.67,
+   "sha256": "26a32f076e005703490d046d1d38d4257293f752a9b12bb42d1df37cd4618758"
+  },
+  "Katalog 203": {
+   "id": "46b418878fea06498fea60cc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107712,
+   "durationSec": 17.95,
+   "sha256": "eb6b496f11480e2857e3a78ddb16baf4087626cf333d637f8189923ed69f0f55"
+  },
+  "Katalog 204": {
+   "id": "db317110442bff6c1742b3bd",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 179856,
+   "durationSec": 29.98,
+   "sha256": "39cd87e8b80597384597467b25bfb7734872778ff902d175eb721c2b312f54bf"
+  },
+  "Katalog 205": {
+   "id": "adc769bdc0466ecc8cd1bfc7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140256,
+   "durationSec": 23.38,
+   "sha256": "f042b53f7dd55dd373ba0da2f5bb21eeba95b80bb59495b24eb5b08643aff77d"
+  },
+  "Katalog 206": {
+   "id": "73d23786ade85e16c163d1d2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 148608,
+   "durationSec": 24.77,
+   "sha256": "e230c2ff9fe8594b2fb8880221f04624423038f693590c9ce75d52d1827ac2a8"
+  },
+  "Katalog 207": {
+   "id": "b77fd01582cb302c213fa14b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108864,
+   "durationSec": 18.14,
+   "sha256": "31e54042520f38ed4ea8959542b2624ff0b0b6dbc6ebbf71fc5fddbfddca8d1c"
+  },
+  "Katalog 208": {
+   "id": "2288847ed5fecff4487c03af",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 131328,
+   "durationSec": 21.89,
+   "sha256": "9c2fdb3e2b161632244183a6ede5bd6e27c58f8e86b930012331a54b8472b499"
+  },
+  "Katalog 209": {
+   "id": "43010a8eb645e159b44b7f0f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27936,
+   "durationSec": 4.66,
+   "sha256": "3fa85d53defeccef3afd30b309ff966c4b47270357602754fdfc8888d853eb3e"
+  },
+  "Katalog 210": {
+   "id": "5bff0212b74016d8c7146368",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 159408,
+   "durationSec": 26.57,
+   "sha256": "191827e12f9cf111bd66d284e78280e5432bb1747f85e725387b4321239264cb"
+  },
+  "Katalog 211": {
+   "id": "bebb9d206bc925b26dbc3fd8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105984,
+   "durationSec": 17.66,
+   "sha256": "9e5eddad9acd0eda7c7c006748ab483d29263e459cc0239441562ca906b99d68"
+  },
+  "Katalog 212": {
+   "id": "841826f85acd9133aa961df8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 119808,
+   "durationSec": 19.97,
+   "sha256": "0ea9b8e02c87b5247e512e8b73e35a717515f7057d1dbe188eb576d12d86d326"
+  },
+  "Katalog 213": {
+   "id": "7c45b4c2044982537fa92652",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 115488,
+   "durationSec": 19.25,
+   "sha256": "7f363867ec6db01edb342f09eab6d480b911ed98e02f08d9084924aca2ef4fb5"
+  },
+  "Katalog 214": {
+   "id": "ff07eb156c65a5f1da735924",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 101952,
+   "durationSec": 16.99,
+   "sha256": "b111d57c73eb17ea0511f5113cab6a61325fce49d2d8c2c364c1f47935f221ec"
+  },
+  "Katalog 215": {
+   "id": "60c82400192a92d8cf3384d4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 110592,
+   "durationSec": 18.43,
+   "sha256": "7984895be939cc39b67555be982492c73b77e827b1b1110de4d5c4616ea77e06"
+  },
+  "Katalog 216": {
+   "id": "5bce4aa98b21fac7dc90ab13",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 120384,
+   "durationSec": 20.06,
+   "sha256": "3ca1fc314e186623bce0a5b7d79bf49877fc25e0e52170b167d92aeed583d68a"
+  },
+  "Katalog 217": {
+   "id": "da8583c42fb3e9fab24ad732",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 201744,
+   "durationSec": 33.62,
+   "sha256": "c84c70f5a3ffc629e2ac1e89df90dcfedbcd410b6f7e421b02f599b061884214"
+  },
+  "Katalog 218": {
+   "id": "931467659eec055ca0b3438d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 111744,
+   "durationSec": 18.62,
+   "sha256": "8b779aaf4fd05f8d988ece3d5fbc6bf3a073b44b1abb9e4a2f0a2f5421515aeb"
+  },
+  "Katalog 219": {
+   "id": "e6d6cf765cbf98961f4535a9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139824,
+   "durationSec": 23.3,
+   "sha256": "8f57232d425960d17368bc3e84c8ad5a5265d613152977ace1bb267f4dcb7136"
+  },
+  "Katalog 220": {
+   "id": "6a721c64cc13cf4c3e1df869",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 186048,
+   "durationSec": 31.01,
+   "sha256": "3cc74f7fa737cb3c868f96adbb3c9fcdd9c54dd1d354914cad76d361f76dfe24"
+  },
+  "Katalog 221": {
+   "id": "5fae8f313fea438cf1bbf20a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 186192,
+   "durationSec": 31.03,
+   "sha256": "b67768230125759314679cb91a71de71c7902f98c3cc1e0b64f94f6c90fda5bc"
+  },
+  "Katalog 222": {
+   "id": "55e1408f0810325aa28536d1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96048,
+   "durationSec": 16.01,
+   "sha256": "0480e2a16f2d6bdf76f421113124c5629f574ca90448c569333f466f06068bd9"
+  },
+  "Katalog 223": {
+   "id": "f972e498a34fd6f26a6efb32",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99360,
+   "durationSec": 16.56,
+   "sha256": "4ed11bca4d20322852455f473ad704390d0d1ad9250d944d9ae93dff1a1dc342"
+  },
+  "Katalog 224": {
+   "id": "6addc0d00b834625da444cc7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108288,
+   "durationSec": 18.05,
+   "sha256": "4441b0043f521135fc8b09da1216769085a8692e168a3d43cd82ef94d4c39edb"
+  },
+  "Katalog 225": {
+   "id": "a1b523617c1830abc7aaa5d6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106272,
+   "durationSec": 17.71,
+   "sha256": "149b0f643e88c44fa6adf473e3934897f791a9a5b1954943acfe21b0b9974da7"
+  },
+  "Katalog 226": {
+   "id": "0014e3a138ed29b4a83a67ac",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 24480,
+   "durationSec": 4.08,
+   "sha256": "858efec10735a70f34fdf86a81d2c1e8dee6cf0e79a6c9b17ddb909d29ac49f4"
+  },
+  "Katalog 227": {
+   "id": "bf2f8dccfbcedca84ecd00e2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98064,
+   "durationSec": 16.34,
+   "sha256": "fb05e6239a53240a934b6db63d4a190d9007697b84e0a14671935d97b991047b"
+  },
+  "Katalog 228": {
+   "id": "12f0ffa40b7cd663b84b091a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141408,
+   "durationSec": 23.57,
+   "sha256": "6e3471fd974397571766e5fd8ba9f1bf5a6daa0fd92207ff55de8c6d36062cc8"
+  },
+  "Katalog 229": {
+   "id": "659cac222391bf3de38431d1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99792,
+   "durationSec": 16.63,
+   "sha256": "8a6dd90a5bf9969f91ef86a2186fe4adf2c7f527c3760ecba933ac88e39a22cd"
+  },
+  "Katalog 230": {
+   "id": "c4183adc9d28931ce5785904",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108288,
+   "durationSec": 18.05,
+   "sha256": "9ffc3cc4ebca129b33cfb428986f9661401b5b0c5f59c41b3ab917eea593b806"
+  },
+  "Katalog 231": {
+   "id": "a3aae132b580e755e68e7f4a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 188640,
+   "durationSec": 31.44,
+   "sha256": "8478157a82b442575c6de53da1168cce9c7e0f84f0912eda16d0de3cb998e693"
+  },
+  "Katalog 232": {
+   "id": "0dd448deb869d49a1ec13a2f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 133344,
+   "durationSec": 22.22,
+   "sha256": "b566ae3b3438017db95e4ae2d4175d1c30f6277aa0e9751e3ec874ce678a57b2"
+  },
+  "Katalog 233": {
+   "id": "c73d52813dc0e92cdff0b260",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 100224,
+   "durationSec": 16.7,
+   "sha256": "ac01324e45b13ab3c3f3e5224db80416b4cd33e9027b88d7755d31e4665adcaf"
+  },
+  "Katalog 234": {
+   "id": "109a0b6f69eba8997ff650bc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96336,
+   "durationSec": 16.06,
+   "sha256": "578736b6fbb4e1a7e33a1364e267d6ed5cc33499f918ed10df58579f18d921f5"
+  },
+  "Katalog 235": {
+   "id": "ebb62bee47f0cf6e49cbe452",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 227520,
+   "durationSec": 37.92,
+   "sha256": "ab41a0cf543365a09dd978dad4473446eed8d3cb6d9061bf51618f3568b976a2"
+  },
+  "Katalog 236": {
+   "id": "fdcb626c6482d1eceb6a08e9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 113040,
+   "durationSec": 18.84,
+   "sha256": "725b58e99055154b4d66665d1c07a4077940a1b6834730f6295f34805e1bdadf"
+  },
+  "Katalog 237": {
+   "id": "ab17972e9767af6c922a0c3e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 188784,
+   "durationSec": 31.46,
+   "sha256": "148e188192e716ce279aa27aeaac2af9e5c53719c2ec4ee46f8f39ff36678c81"
+  },
+  "Katalog 238": {
+   "id": "46b20fdaab1b4c8e3eb54555",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138240,
+   "durationSec": 23.04,
+   "sha256": "267beb90ef5ad806605b5cdb83aab07d75f51e5143b8c2f86c6bf106087b81b9"
+  },
+  "Katalog 239": {
+   "id": "25598550e164cded55ac4eb7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 154080,
+   "durationSec": 25.68,
+   "sha256": "ae07beee7596696be21ac6943a57d88bf8707754fd12447edaabd024420cae80"
+  },
+  "Katalog 240": {
+   "id": "2b7b1ea9125d6ac7f4bbfe4a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 128448,
+   "durationSec": 21.41,
+   "sha256": "b44d454771f4b47184f60e11330576c45693b0d6d1eb2e74e26dd71b7c4056dc"
+  },
+  "Katalog 241": {
+   "id": "5b5a5754227d09c9791495b7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 174960,
+   "durationSec": 29.16,
+   "sha256": "d07c2eeaf7a3736861114c0136cd2b0bd5fff2e35e139a5700dbfe216c0e96a2"
+  },
+  "Katalog 242": {
+   "id": "f3191d4601b244bfe4ecbbd6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 119088,
+   "durationSec": 19.85,
+   "sha256": "465c88fd457e49acb88e21de726ae76e8916c3897f30ae515f5437d72ec825f1"
+  },
+  "Katalog 243": {
+   "id": "74430f3efc9377dce0d04903",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 236736,
+   "durationSec": 39.46,
+   "sha256": "592c695a156e57512b1149f3e05f99fb2ec9db4cd1e191dc28a7d78e5ea71460"
+  },
+  "Katalog 244": {
+   "id": "6d923277a7a62f700a1f0e30",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 127728,
+   "durationSec": 21.29,
+   "sha256": "f784794cd0686d743f4b8e09f8bfcd8c36ab2ebf29b9f1aa0ff44acf976bf730"
+  },
+  "Katalog 245": {
+   "id": "6f515a6642280365b6dce63d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 184176,
+   "durationSec": 30.7,
+   "sha256": "ba71ef6c7f0149691b237914bf1e2faa8d04bd80ab1efc637ad01ef59cbea347"
+  },
+  "Katalog 246": {
+   "id": "a98415b143de42e7c2fd1859",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 101520,
+   "durationSec": 16.92,
+   "sha256": "9956c9d599d77cc2a9971130cf63b3353f316b0fd7caf9f16764ab4039caa306"
+  },
+  "Katalog 247": {
+   "id": "af06432bf55652cac52fe207",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 146880,
+   "durationSec": 24.48,
+   "sha256": "b353d6a6882a1925e9ad50828c12bdc81902edb54f7c66c39fce0958cb1c24a8"
+  },
+  "Katalog 248": {
+   "id": "db052a44dccbe8b90ae3cd6e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108000,
+   "durationSec": 18,
+   "sha256": "6fd73eed671cb9bb8cd9b9ce09c0bbcf34e9af7dc9f926b2d476fd92691b6f39"
+  },
+  "Katalog 249": {
+   "id": "4a196197e6a6ea18d350916b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 109440,
+   "durationSec": 18.24,
+   "sha256": "ecfc71893159fca20d835520e31a56d391f7d936e54b4f35d97d851b7652090a"
+  },
+  "Katalog 250": {
+   "id": "b9302a7e70fdd71d04029d6f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 128880,
+   "durationSec": 21.48,
+   "sha256": "3667df8add91d583e7382a6b61c56e8a73a369f14a6ae6e9c7528442bf723845"
+  },
+  "Katalog 251": {
+   "id": "b421840685633fb2a7ed7719",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124128,
+   "durationSec": 20.69,
+   "sha256": "c9c09c52a59ee0f38f62428d5826187d7d380d492a103e750e74d17a278b9c74"
+  },
+  "Katalog 252": {
+   "id": "f1253b8bccf56811be464368",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 172368,
+   "durationSec": 28.73,
+   "sha256": "3a7b881a12404255221e9a2a2d74bd75c1effaa8d603a7ca5542e417e42be9f9"
+  },
+  "Katalog 253": {
+   "id": "b66429244549cd11329b1089",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118512,
+   "durationSec": 19.75,
+   "sha256": "fb5361cfee86baae8bfb0d0d6b6204f77076788168929d7bb4e7b6dccfea2772"
+  },
+  "Katalog 254": {
+   "id": "32a53f11b0f140d2514b4ee6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 223344,
+   "durationSec": 37.22,
+   "sha256": "20d8273817fc16fc806bbe577499ba12962640c0c910ef607491b23830462486"
+  },
+  "Katalog 255": {
+   "id": "9c3b89d2b0e5636a5fd624ae",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112320,
+   "durationSec": 18.72,
+   "sha256": "eea8427490dd2291f248bf88ed0e9ad82d16fe01c6d6554ad29b5c3dc43f6d10"
+  },
+  "Katalog 256": {
+   "id": "2563083561dd0c1f4d1f9057",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 162576,
+   "durationSec": 27.1,
+   "sha256": "eac62fc3d0a51a145bece5c5abb39fd1628b0616de04297c7ddf38267c7579b1"
+  },
+  "Katalog 257": {
+   "id": "601fde418c60b3b0360d8b3b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 134064,
+   "durationSec": 22.34,
+   "sha256": "c6373803cb1a69db6e18d03d4253809a7db3007baf311c64f5c4cd3ce6874a38"
+  },
+  "Katalog 258": {
+   "id": "580a4ef8210841fe000662a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 163440,
+   "durationSec": 27.24,
+   "sha256": "da330ce372b33a9e6153b81f7e31ad5b18784960c1394d19dd33f712e4683b15"
+  },
+  "Katalog 259": {
+   "id": "079225a2bbe7f929f6e06eaf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 127584,
+   "durationSec": 21.26,
+   "sha256": "85abedcbccf2e03bfa80e5a1f098a1d2a2a500c1c9b5fa006f17b083c5ec10fe"
+  },
+  "Katalog 260": {
+   "id": "065a00f154676d03f4b38b64",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 122544,
+   "durationSec": 20.42,
+   "sha256": "58a39bf3aac9542aa73d3147200b08cc7c92697dc75ad72877cc5691dbaeb0d9"
+  },
+  "Katalog 261": {
+   "id": "04cdca769e6a2216185d5e77",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 143136,
+   "durationSec": 23.86,
+   "sha256": "d36b6c3c933b9c4d954d44cdf50fcadddf2368730b27ea1487e933de3fc34339"
+  },
+  "Katalog 262": {
+   "id": "0522fe3de058115babed17b4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 206352,
+   "durationSec": 34.39,
+   "sha256": "869a89c4d5c4e67e1e85f7f48c6f576c03c54080364c1d5b8e15635e445060c2"
+  },
+  "Katalog 263": {
+   "id": "460f3b2eaa96361d8d0fcb88",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 172800,
+   "durationSec": 28.8,
+   "sha256": "cb8c7c9e2297eacbf1c9f54ac8119fc8ce11bb141c80c44fcc4bb2a82ed3eaff"
+  },
+  "Katalog 264": {
+   "id": "d053eca3cbe481ece9855565",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 118800,
+   "durationSec": 19.8,
+   "sha256": "744a707f0e1669904242c5db143791203d2887bfeb88e1df23216f6dde6187e2"
+  },
+  "Katalog 265": {
+   "id": "5c840508592c655df86e1a0a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124272,
+   "durationSec": 20.71,
+   "sha256": "7339752caee22b32132c0529afd2c49e542042845456052480fe2e1dae8cc7df"
+  },
+  "Katalog 266": {
+   "id": "1187b610caf3c288128c4bb4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124128,
+   "durationSec": 20.69,
+   "sha256": "bb0484942ca205449b5c609a2a793fb543c7a61fd2c8d1ebca5f925d37919a9f"
+  },
+  "Katalog 267": {
+   "id": "6c0779f8adf9479cd4a20a65",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 241488,
+   "durationSec": 40.25,
+   "sha256": "265b4e27fbd5b160f83511bf95ae2568df3ebb730dddcbb44cee781860e2e050"
+  },
+  "Katalog 268": {
+   "id": "fd675a9b88fe6932a5a5fd38",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 258336,
+   "durationSec": 43.06,
+   "sha256": "e3cd46b0ef029a248b5b7c9cfcf6a915f42b7fca4585ac5bcd181804baee57d6"
+  },
+  "Katalog 269": {
+   "id": "e9645f080ec7b1cfce10b5a5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139536,
+   "durationSec": 23.26,
+   "sha256": "b86e19edaa8e45a0b597b04577e9d64e0b9b18889b54dcff3ef403d87fc89419"
+  },
+  "Katalog 270": {
+   "id": "390aaf44da4889b5b1f8c3d6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124704,
+   "durationSec": 20.78,
+   "sha256": "322056369d019a4ac1a34311ad7be46af2b7017894f94b844f638aad8b271c11"
+  },
+  "Katalog 271": {
+   "id": "91b5fde5514cfa6081be1df8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 124848,
+   "durationSec": 20.81,
+   "sha256": "79dfaa9ccf90293e47b1c097517428491dd59aa83698087eab19551f7109e1f0"
+  },
+  "Katalog 272": {
+   "id": "b65da2652a3e29b6c77db54f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 165456,
+   "durationSec": 27.58,
+   "sha256": "31df8ec89e4b4ce5951097c6b1a44c6560b55772f5eaf56e82e520709c985895"
+  },
+  "Katalog 273": {
+   "id": "ea909d4b4f2bc516b2312cd7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114624,
+   "durationSec": 19.1,
+   "sha256": "379a77adc9787f01d6469c14069fcf51cefbcbb593c4fa15570ce7cd95dbce22"
+  },
+  "Katalog 274": {
+   "id": "e978b87d135a4ac9f656cd93",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 148176,
+   "durationSec": 24.7,
+   "sha256": "61b23cd186b9d3a988b397c3b608fa50454e3e29ea24dbd811b6cae1c0fcf393"
+  },
+  "Katalog 275": {
+   "id": "7e309853b7df2108fcf78bff",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139824,
+   "durationSec": 23.3,
+   "sha256": "0514452a5ef6dbaf922f8d5515c5ce08605bcb1d21f45f3b73c929984acc087a"
+  },
+  "Katalog 276": {
+   "id": "0b4f577b7647669cb3769b33",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 167760,
+   "durationSec": 27.96,
+   "sha256": "34d4ea3054e6925527d35b7a5bd64b73b7fba18e7ca41e83714a1c3aed3410a1"
+  },
+  "Katalog 277": {
+   "id": "273327027f3e12bbf3512158",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 186048,
+   "durationSec": 31.01,
+   "sha256": "92e8b779b4273e5f94d918172bbfde1c7eca650ce589a15495b2519aa91cc5bb"
+  },
+  "Katalog 278": {
+   "id": "4479a6ec57cf35e293ca07c6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 171648,
+   "durationSec": 28.61,
+   "sha256": "168c600a0bb1bc11c9e7ba775f3bee71218a4b7929d826d683b171bed0731b5e"
+  },
+  "Katalog 279": {
+   "id": "6aedced882d5ff2e1683e087",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 194112,
+   "durationSec": 32.35,
+   "sha256": "01e5b33c50bd00d87151248906a8cad2571f207f7bb2654ccf2a6ba9edfb5295"
+  },
+  "Katalog 280": {
+   "id": "e87202322ae6d111ecee1393",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 131616,
+   "durationSec": 21.94,
+   "sha256": "e2a7acb7af1aef266fa09997d346e3d5b90effaf06d8870a344e4b7fa3bebfeb"
+  },
+  "Katalog 281": {
+   "id": "edd67b38a161b05c09b1aefc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 183744,
+   "durationSec": 30.62,
+   "sha256": "adbdd5ed71c78d648c34ade600413ceea476da27f229035770288fa23a171d40"
+  },
+  "Katalog 282": {
+   "id": "123222a339fa30a77165e614",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 149328,
+   "durationSec": 24.89,
+   "sha256": "5ab51a476ad05895cc267260ff6e10080d838f9d4b53ada1f73d3655cc14edb7"
+  },
+  "Katalog 283": {
+   "id": "a205be861ad6e81661d329ba",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 147600,
+   "durationSec": 24.6,
+   "sha256": "a1b8f35dab46a231a3a290216366396e637814a37bb301be626cd01d1d9c4afa"
+  },
+  "Katalog 284": {
+   "id": "34688d97d6431bf5a39e8b43",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 210816,
+   "durationSec": 35.14,
+   "sha256": "0c8cde46de1ddff56253e016f2b0a33f9709466c7a5c07c88e2587d9b556d28c"
+  },
+  "Katalog 285": {
+   "id": "1691e076cc1a99b0fa064f83",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 155376,
+   "durationSec": 25.9,
+   "sha256": "15ddb3fe3eb0cb4797a6d4996306be1c2a7138a573c97c112bef605bc5c78ae9"
+  },
+  "Katalog 286": {
+   "id": "e68535c89dfe7b3e744229d7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 152352,
+   "durationSec": 25.39,
+   "sha256": "7be4759dbd6f61e213382ca32497eba8b04a6d55012a56fc01872db234401fb0"
+  },
+  "Katalog 287": {
+   "id": "fee3150e59a1cd6b5591bc8d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138096,
+   "durationSec": 23.02,
+   "sha256": "9283b295fa575ee6caa5f7f0fc75f3144acf9eb0fe2fb3b1a2de26fa37445332"
+  },
+  "Katalog 288": {
+   "id": "e715baaa848562bc2e4bd681",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 163008,
+   "durationSec": 27.17,
+   "sha256": "cb0a3f78cb738adc24e6ef6cfec8ad48818527660a8b14400e0ca636476ce02f"
+  },
+  "Katalog 289": {
+   "id": "1e1065580e36eb02e0a16f80",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 197136,
+   "durationSec": 32.86,
+   "sha256": "cd289517bd39d695f5c6905cc5856bfb7abacddda77920549fd55f0084a60b16"
+  },
+  "Katalog 290": {
+   "id": "0344902318f751b52dc9a15f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 185040,
+   "durationSec": 30.84,
+   "sha256": "2fe56546b7b22fc876abd05f650f7e4e919c54a69dafde9081e6acbc74c2d9ee"
+  },
+  "Katalog 291": {
+   "id": "713b4a754265ee69bf4e5497",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 207792,
+   "durationSec": 34.63,
+   "sha256": "e78a6cce8ce4402f4b047e4c8aebbc4c5951638bbe8294fee0b09184541879c2"
+  },
+  "Katalog 292": {
+   "id": "9165e982aead32fd05ed78d1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 164016,
+   "durationSec": 27.34,
+   "sha256": "d7945721d0b9688628dc97cce50d35357a69708108ca810ebe841f0128634206"
+  },
+  "Katalog 293": {
+   "id": "9987e5489a89c233203586b6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116784,
+   "durationSec": 19.46,
+   "sha256": "bcd60a46e32e9f02fc725ed64874108e85ae599e71b160c7c592c860ed83f80c"
+  },
+  "Katalog 294": {
+   "id": "96393b5bed9bfaa57486f50c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105120,
+   "durationSec": 17.52,
+   "sha256": "520b94caeed2c22af80142b68c1a6611b0190b2a65b093124d23879067c848f5"
+  },
+  "Katalog 295": {
+   "id": "0b7ec3c17e05772d853e1586",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 113760,
+   "durationSec": 18.96,
+   "sha256": "f6d85d622e2ead7fe45f1dc669237834a3ee0ab2981c66085f3ef7121b7e1b01"
+  },
+  "Katalog 296": {
+   "id": "17dcf987bf6c59ef250c8ca5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116064,
+   "durationSec": 19.34,
+   "sha256": "b64f56a11a6f7ac9cbff26ba7949b4fd783ff0ed2c5460ffeddd6069a6c03209"
+  },
+  "Katalog 297": {
+   "id": "7854ce52751bc83013ced128",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108000,
+   "durationSec": 18,
+   "sha256": "96275eac68e363ffb16b98e2a0201c5431b2a5d0269348f331fc3d8b949d750f"
+  },
+  "Katalog 298": {
+   "id": "5eb0285bb8afba21f292eaf4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 152496,
+   "durationSec": 25.42,
+   "sha256": "88ccd1f4d791e3dbb9cbae58ddd69df5e23d3202c7a3100c477e5c0cf2972512"
+  },
+  "Katalog 299": {
+   "id": "d790ea7ee1cb88f854f1d19f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 177408,
+   "durationSec": 29.57,
+   "sha256": "a11631303a8570551e74fb37ca45bd245fa2c0f0e0d06eb7b89346ebfb1724cf"
+  },
+  "Katalog 300": {
+   "id": "0f24d5a5bbaa4052aeadcc2b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 116928,
+   "durationSec": 19.49,
+   "sha256": "60ac21717aa26c28410900a6317edef17f808666887e7211cbbd09701081e5b7"
+  },
+  "Katalog BW 01": {
+   "id": "1d45ba97c80baed18bde1ecc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27648,
+   "durationSec": 4.61,
+   "sha256": "fddd1a93e4501811dda29b6157f8fd70283ca5fc5508ad29b3200ed7969c37ed"
+  },
+  "Katalog BW 02": {
+   "id": "d29629c271c9bfef3f26cb41",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114192,
+   "durationSec": 19.03,
+   "sha256": "0d9d1bc87315e9d82ade58b1d5c3620780333ac9283fa1ccbd43ee033a705b70"
+  },
+  "Katalog BW 03": {
+   "id": "262a0e131887e4902eb4c4f5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96192,
+   "durationSec": 16.03,
+   "sha256": "b3601a78635ef9143291447b4570171a205a840f75cf8610cb5faacd38217f9d"
+  },
+  "Katalog BW 04": {
+   "id": "b07dc24b947d83e1c0bb7b09",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107568,
+   "durationSec": 17.93,
+   "sha256": "bd4d954b052d981c5581766178853b475dfc2af422337370f94f72255cebdb9f"
+  },
+  "Katalog BW 05": {
+   "id": "bcc743e347bfcd5436c3f0f2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108288,
+   "durationSec": 18.05,
+   "sha256": "b24032c21ceb188794928df57d8b6c2b7eb94aecd0f835f94ed5024e14c6f37a"
+  },
+  "Katalog BW 06": {
+   "id": "f7fc78feada380f608e510ea",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141408,
+   "durationSec": 23.57,
+   "sha256": "e32c0354299466f2630fe5bfcaddcc25f2d3b72877e82180f77e3d30adcd1f1d"
+  },
+  "Katalog BW 07": {
+   "id": "65da818d1fad60ebd9be5321",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99360,
+   "durationSec": 16.56,
+   "sha256": "82688ef33e8cc9018acb07cf398e11ebf60c9fc6048e997e70da9f6705ae242a"
+  },
+  "Katalog BW 08": {
+   "id": "ecfbba9cc7f68f523f5bf325",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 22896,
+   "durationSec": 3.82,
+   "sha256": "0de629140eb276c15debadd4c50cb5f0448e6876d70bb96c248e48f7afd3f5a2"
+  },
+  "Katalog BW 09": {
+   "id": "b32897243ed95c7ff4c3d9c3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 150768,
+   "durationSec": 25.13,
+   "sha256": "69d5b4badf7067a5d5c057e1e1b43e3b20d80e2141cfc432592bf8c5185b7ad3"
+  },
+  "Katalog BW 10": {
+   "id": "aab0637b9daa8c0bbf2e2c29",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 143568,
+   "durationSec": 23.93,
+   "sha256": "4c6ad9a55c1f3b6e502dd71c7d84075777df6c1ab35c633c48c62a4801844397"
+  },
+  "Katalog BY 01": {
+   "id": "cc697fd47f7623dd4d11939f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 23472,
+   "durationSec": 3.91,
+   "sha256": "602bc4d0a84d0b1d9da7b1b9d452c3ee5e44c75a84ebea58e0b686a3a8efce65"
+  },
+  "Katalog BY 02": {
+   "id": "7c4c4a4a9897a71a4ca9a8eb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99792,
+   "durationSec": 16.63,
+   "sha256": "847909f7ffc193e23e1ac7528922d123af643e26d9f02d7c73fc68c648f711e5"
+  },
+  "Katalog BY 03": {
+   "id": "f211e82c00cf558243b28c68",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 91872,
+   "durationSec": 15.31,
+   "sha256": "618564fc11a26d85e6ad2a3705c6f55f8d4e835340ac512ab544c523d30c57bf"
+  },
+  "Katalog BY 04": {
+   "id": "c776b89dd3a90a248c838325",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103536,
+   "durationSec": 17.26,
+   "sha256": "96d07d77a0a79bae4e20ce9c684200b2fc5330ff12eaffe5b905d3dbfc885996"
+  },
+  "Katalog BY 05": {
+   "id": "952cdfdd9986f47cdc99be2a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103248,
+   "durationSec": 17.21,
+   "sha256": "9fce206e1a97a7cbb0582c352d86fa4ffe3ac5a3e1e52b5fc350368126ece0ef"
+  },
+  "Katalog BY 06": {
+   "id": "5b1ece6e047952f6c36de905",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137376,
+   "durationSec": 22.9,
+   "sha256": "9b3932818ce5ccce66793f08cfe60faac6de3c3e0441710a627c3860541048bd"
+  },
+  "Katalog BY 07": {
+   "id": "2de6e644e472ec180804fe1c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96480,
+   "durationSec": 16.08,
+   "sha256": "8fd8d07c5c62e921afa4839108a853910fb8c2fe1cab456055f1b486a8f1270c"
+  },
+  "Katalog BY 08": {
+   "id": "fdd405524caee4b1b8850dda",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 18288,
+   "durationSec": 3.05,
+   "sha256": "e65a615e906eb72add451e09c819b827c778aac5d197f321192ac4f4526782f4"
+  },
+  "Katalog BY 09": {
+   "id": "b6cb1470c82164c31a8f0d20",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 146880,
+   "durationSec": 24.48,
+   "sha256": "70ef07f1121c260f7119c73621b14f4726e0190e22723a491897b80cbc08405a"
+  },
+  "Katalog BY 10": {
+   "id": "d7296ef8b42cb5e49b96d452",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138960,
+   "durationSec": 23.16,
+   "sha256": "dda5718e58fc376549081aef312f64b26d939c7576ca0b04e81c300a194eff0a"
+  },
+  "Katalog BE 01": {
+   "id": "3d26a311051aa872b2c65ca6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 24480,
+   "durationSec": 4.08,
+   "sha256": "29268f7be9fe1e4327d48cc364f050f662202f9690342d97fcb1194df5b06fb3"
+  },
+  "Katalog BE 02": {
+   "id": "2a170eb415275c6d2047526f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98928,
+   "durationSec": 16.49,
+   "sha256": "c1a75a673efecc4c1735ab22056f7c37f1cae066948a4ebee27cbc5b895cb1b7"
+  },
+  "Katalog BE 03": {
+   "id": "1972a06a3d77b021c6bb2c44",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95616,
+   "durationSec": 15.94,
+   "sha256": "57a67cb0b71720293a85b36db12460d3db932c8f2eca99b9167f164fba557971"
+  },
+  "Katalog BE 04": {
+   "id": "6f97c78cb483ef8ca125e6a8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 121536,
+   "durationSec": 20.26,
+   "sha256": "b23240feeba50c463c701d69857ecb6017c41cbc91c058cc5514a38dd470030f"
+  },
+  "Katalog BE 05": {
+   "id": "5a5974855c0f4819a1154f15",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104832,
+   "durationSec": 17.47,
+   "sha256": "6be7ac344d2f350046e170d72e8ad6b8f22bcce0506149fd65baaed8dfcfdb65"
+  },
+  "Katalog BE 06": {
+   "id": "4e5cf4026b82c7dddf7bc5e3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137808,
+   "durationSec": 22.97,
+   "sha256": "cf19996c5e72a40d10f08587d8628572e8ef5e7be9912aeb0af32d9872f0f4c5"
+  },
+  "Katalog BE 07": {
+   "id": "26566d2d2879b2e6f1baa71e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94464,
+   "durationSec": 15.74,
+   "sha256": "3e0afa6e047a2da3c1d4d40a86e3e82914b54fa7285f74d345c5153b488805be"
+  },
+  "Katalog BE 08": {
+   "id": "bfbbf5802c44466deaad3fd1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 19008,
+   "durationSec": 3.17,
+   "sha256": "2ab1e89d333200df611b6f1df25317fac7699601825a44957d5f68c312c055ad"
+  },
+  "Katalog BE 09": {
+   "id": "957529f16970ff283e1798a9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 163296,
+   "durationSec": 27.22,
+   "sha256": "c193e92b89a2384fb34db8c6b3d41ba718542d41d77705045914a7e56774c93b"
+  },
+  "Katalog BE 10": {
+   "id": "0282a7f7bc8c19098b95896b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 146448,
+   "durationSec": 24.41,
+   "sha256": "7e2a1d7b5111d5738d9edca4d66fe11d3a3dcd5cc1aea1b3e5703a5321c3317c"
+  },
+  "Katalog BB 01": {
+   "id": "0cc73c82cae99c521b6639c6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 25344,
+   "durationSec": 4.22,
+   "sha256": "c7f588680cf8c0af2f00c039a98909082197d259e988da1f161f189c25d0c4b2"
+  },
+  "Katalog BB 02": {
+   "id": "0802010108852caba8537acb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103968,
+   "durationSec": 17.33,
+   "sha256": "8473f6141a3f25f7a217843fb55907f059ef9539da1b1fba2d9b90fd4787be94"
+  },
+  "Katalog BB 03": {
+   "id": "51aaea1f3952a860c1573bc4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94032,
+   "durationSec": 15.67,
+   "sha256": "ad4a12419df43793de2afdad39eea8a8d5cf251e8764e67917090346c13424a3"
+  },
+  "Katalog BB 04": {
+   "id": "c065ed723a68067b917caf4e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106272,
+   "durationSec": 17.71,
+   "sha256": "052ffa48a81d1ba3e99ab139c1ecac701d623c37c9ea918d6148be05aec0a2c3"
+  },
+  "Katalog BB 05": {
+   "id": "155b1baefe2f77a9604979a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104832,
+   "durationSec": 17.47,
+   "sha256": "59e3c2143454ad5e288a0db92b9f521ed2152735db5937f655396e05538649e0"
+  },
+  "Katalog BB 06": {
+   "id": "6b8a9a04990ac8e7b14f3b4c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137376,
+   "durationSec": 22.9,
+   "sha256": "995c7688752ba6158602b7f14a11f8114099d60fc5888179961b34f041c18a37"
+  },
+  "Katalog BB 07": {
+   "id": "82fa032f04a10c2aa343ac3f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98640,
+   "durationSec": 16.44,
+   "sha256": "d0a298d1b0187866a4077ccca663e30bdca795a284654de8f2a547127ed7bf44"
+  },
+  "Katalog BB 08": {
+   "id": "e8bfbc247c85342911cf914c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 20448,
+   "durationSec": 3.41,
+   "sha256": "bdd492e4448034e45e20ad4204e12c52d734457221df62771925f0fd640dd6eb"
+  },
+  "Katalog BB 09": {
+   "id": "0217b118a940f52c5e3f9e2a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 148752,
+   "durationSec": 24.79,
+   "sha256": "d86b8f7ff330ad1539266abbea36129ef4338cfbfc7d500b4e1455ed82fc4a42"
+  },
+  "Katalog BB 10": {
+   "id": "e39b66781551161fa287cb5c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141120,
+   "durationSec": 23.52,
+   "sha256": "e822dcd13035158887e4b663d4714f59ab9386c0b52e4a14ac331a226c8a8cbc"
+  },
+  "Katalog HB 01": {
+   "id": "b7aa5d4360c38542f44b9483",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 25200,
+   "durationSec": 4.2,
+   "sha256": "926220690c1874d7b095a53ecdac9b68bc2bef9d766772cfbd81e81aeb765d13"
+  },
+  "Katalog HB 02": {
+   "id": "afebf75ef304a33e5a295985",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 92448,
+   "durationSec": 15.41,
+   "sha256": "3c02599a80cccb631400944feb2d54097032c050d7738c6c1aeac3a3d3eb02fb"
+  },
+  "Katalog HB 03": {
+   "id": "8a742291af05b68816c1e5d1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94752,
+   "durationSec": 15.79,
+   "sha256": "6d8a991c68708c1d127f04da0dbceb39dd39c84e41a35b15dc2affcc023d877a"
+  },
+  "Katalog HB 04": {
+   "id": "55e438352114070de38f8111",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 114912,
+   "durationSec": 19.15,
+   "sha256": "3276145b3b62c6aab85e738b28c2b6cf5b91b288816c76a1ea65b3384f3d8189"
+  },
+  "Katalog HB 05": {
+   "id": "b6a7c80f19fd7b673ace2d62",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102816,
+   "durationSec": 17.14,
+   "sha256": "04cda53684c6b003a77aef5ca9071245ef47d8d8ecb37be3b2e19dc25988cba2"
+  },
+  "Katalog HB 06": {
+   "id": "70086ff7c471b5cc93d6c41c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 138096,
+   "durationSec": 23.02,
+   "sha256": "f8d0e407f1504537adc9d048f802e23b2e446cd84d9d97defea9a52192cbe778"
+  },
+  "Katalog HB 07": {
+   "id": "f6fe77de77f7e7301b821225",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 90144,
+   "durationSec": 15.02,
+   "sha256": "3d1e89bdecc452ea92037591907d94796cdfaa2a4284161173b977fc5a52c08e"
+  },
+  "Katalog HB 08": {
+   "id": "0002b830a4c2435470d3165d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 18432,
+   "durationSec": 3.07,
+   "sha256": "5f5af6e51ac27b9d93088c52d0bc584c6ff55c307707a91945c5672cfb57629c"
+  },
+  "Katalog HB 09": {
+   "id": "c477d151a6263fbd62b955ef",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 164736,
+   "durationSec": 27.46,
+   "sha256": "47e7cfc8e5eeb252e79a28ce4f29a16e2d9d9de021de413cb7c4d216b1d667e1"
+  },
+  "Katalog HB 10": {
+   "id": "de7942805d689cdf667d48f6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 145296,
+   "durationSec": 24.22,
+   "sha256": "9a7bdd8dfa94c467c3cd1e815ac481cd9f7e16fd77d233445743002716a0939d"
+  },
+  "Katalog HH 01": {
+   "id": "73b310046ef533958b329fa9",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27504,
+   "durationSec": 4.58,
+   "sha256": "cb7fd01395e86499bd1817c0428bc20a8208e3f1319a0bb7085315ecae4aa5ef"
+  },
+  "Katalog HH 02": {
+   "id": "9dadb5e76085244829c17acd",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98496,
+   "durationSec": 16.42,
+   "sha256": "140d9e3feff1f31848c569c27dfbe77c5463f8db8e9c0be1d1ce466292ba2dd2"
+  },
+  "Katalog HH 03": {
+   "id": "8bd051721b970d67211bd74d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95472,
+   "durationSec": 15.91,
+   "sha256": "8397fb2c9efd12ebf0f850693121b29f9c7e71d7cb3d20f7fbb41b41942bd8a8"
+  },
+  "Katalog HH 04": {
+   "id": "c6342f479d2cd7b1de1572b6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 117504,
+   "durationSec": 19.58,
+   "sha256": "c32da8da178021e46b954e90fdd1dd7264d3266eaca62c85c77e23a8e75582ce"
+  },
+  "Katalog HH 05": {
+   "id": "7bd70899925c77c59baa7396",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105264,
+   "durationSec": 17.54,
+   "sha256": "e815d240dbba59b9d6d69f9ae66a4a4738a5d14ad571f4a92f96c6d97044fcb2"
+  },
+  "Katalog HH 06": {
+   "id": "0e158bb5ad92c17221780de4",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137808,
+   "durationSec": 22.97,
+   "sha256": "e3888ef7ab2ae30d80fdabd6106105405037766cad8b4844652d295f416a95e5"
+  },
+  "Katalog HH 07": {
+   "id": "41a8668c51685f9b01ba3283",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 92592,
+   "durationSec": 15.43,
+   "sha256": "6329810407f41b6af0bce88220bf22d400b6675411b8755e006b4a35ec686702"
+  },
+  "Katalog HH 08": {
+   "id": "c3c9422c5a4716ef87106917",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 19296,
+   "durationSec": 3.22,
+   "sha256": "fe40d3368e5b6708a18b0c2ba818b579001698d62f9b71830a582df626113ffd"
+  },
+  "Katalog HH 09": {
+   "id": "48a631e0d03f1acf32e57ab8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 161568,
+   "durationSec": 26.93,
+   "sha256": "2fd479a07bec621557e9f119677bb2e6c81cb4b8ff199ba415b0273921663315"
+  },
+  "Katalog HH 10": {
+   "id": "862b4079205d2eefe80e1c1c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 145152,
+   "durationSec": 24.19,
+   "sha256": "113d8e5693f8d87a069ae54efa37a7d4f0d72acf6ee92c955c3017063392dbe4"
+  },
+  "Katalog HE 01": {
+   "id": "d1d75a2d0eb5b70060d28b18",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 23616,
+   "durationSec": 3.94,
+   "sha256": "675238947df5e5744c498f9f72211466fd3eb90e92282b630741c79aa51cbd3d"
+  },
+  "Katalog HE 02": {
+   "id": "9c30a45e13365e8caa88e7f7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 98928,
+   "durationSec": 16.49,
+   "sha256": "1fe1b7b5e344f4cfc3ab959991d170b53675dcd59c0b019fef9caaff24e06b49"
+  },
+  "Katalog HE 03": {
+   "id": "07ff4cb5f02210e8e6129e7e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 91872,
+   "durationSec": 15.31,
+   "sha256": "9acfb02ba24e5c58f87930d24a07f3615b3916834d74e6c3fe76788f19fe58c7"
+  },
+  "Katalog HE 04": {
+   "id": "4630ab48ae1f767a93bcc5c1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103680,
+   "durationSec": 17.28,
+   "sha256": "3bd999432f622047895662e42bf8443101e4141bcf6fb16416bfa7ff1b8ce35a"
+  },
+  "Katalog HE 05": {
+   "id": "dbf50338e7423a43f887c272",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102384,
+   "durationSec": 17.06,
+   "sha256": "aa03bbbfcc9f2012f2d2fe6270d583dab8c9bd6f1f1e9f1bd5cb1b5025c03651"
+  },
+  "Katalog HE 06": {
+   "id": "24c0e348bae3aa4ddc4929a5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 136368,
+   "durationSec": 22.73,
+   "sha256": "51089ab76e322a16fd84ab409f0c460334098929fac59d180b67cd15a27c8aa0"
+  },
+  "Katalog HE 07": {
+   "id": "1798dd4efba2d73c2543784b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94320,
+   "durationSec": 15.72,
+   "sha256": "b88306a79fdc4aa77d46be3befbe1b1e9e4b61d8b19365516ff2ec221daaf82e"
+  },
+  "Katalog HE 08": {
+   "id": "5195bf3fce72dbd82ffa574d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 18432,
+   "durationSec": 3.07,
+   "sha256": "c28128fcbaa17b574ed50fe6c5cfd3d11e4ad04bf3a8e3b886893de12c49413e"
+  },
+  "Katalog HE 09": {
+   "id": "85b53c1d3bc909a0de7971a8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 146880,
+   "durationSec": 24.48,
+   "sha256": "f2a040bd706e5638a1d5c6a7e81093384c4c31e7268fa95fe59fd328f010a390"
+  },
+  "Katalog HE 10": {
+   "id": "9cd0106f78cc01fa414d107f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140112,
+   "durationSec": 23.35,
+   "sha256": "58d291031734ae760ea2052c210eaf123c2afd9d26c86e3bbc0e6bf6f1a0e08c"
+  },
+  "Katalog MV 01": {
+   "id": "783c41edee3f79718401eaf1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 29664,
+   "durationSec": 4.94,
+   "sha256": "1385027c5d76903ccb5476bcca0e06d450eb518926866bc3f79b81bc8d055c15"
+  },
+  "Katalog MV 02": {
+   "id": "9d12f2e4e0e19fd015b636bc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 112608,
+   "durationSec": 18.77,
+   "sha256": "12bd68e91097213259f716c4074a808a6a241f1455274f655bafc5ea1e794aa8"
+  },
+  "Katalog MV 03": {
+   "id": "d5219864d6f631f1bdfea344",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97632,
+   "durationSec": 16.27,
+   "sha256": "5e0467747aec3ee3be94ddaa2914449e0f039fcdf87975ec6ebfae5c36b7ee7e"
+  },
+  "Katalog MV 04": {
+   "id": "0e4ddadc0b779709f7e1af2f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 109728,
+   "durationSec": 18.29,
+   "sha256": "f2c4198567e378137b55de9451f6ac67ae578a77b162ff5daf205e79dad74c2c"
+  },
+  "Katalog MV 05": {
+   "id": "2acf880341e29057299ab565",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 113328,
+   "durationSec": 18.89,
+   "sha256": "20434686df54a41df993dc3e7e7f6d2511bd6c784058bceb5b0058af927fed24"
+  },
+  "Katalog MV 06": {
+   "id": "e895680e2562cbb628cca870",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141408,
+   "durationSec": 23.57,
+   "sha256": "4189dda9a21b7b36363d8d4f507c0bd4348a7c0501c7f62745f4bc9c78e20ebf"
+  },
+  "Katalog MV 07": {
+   "id": "9549a2ed8c7ae3ce67b050d8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 100224,
+   "durationSec": 16.7,
+   "sha256": "2595358638c5e3349b6853b0b7c039982abeb526003df90d4b30c37d98e41819"
+  },
+  "Katalog MV 08": {
+   "id": "ee9adc02de7fee40520805e7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 24480,
+   "durationSec": 4.08,
+   "sha256": "b5f7f5b7608ab55aea41bb2d1b825018ad90c307e6e7eb65d4bfee9db8ebb4dd"
+  },
+  "Katalog MV 09": {
+   "id": "22597cf96010c044caba4261",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 152496,
+   "durationSec": 25.42,
+   "sha256": "b2af336864709a32fb7242261490cf9d4ee0d0ad7a278406b376a6b8c6234e68"
+  },
+  "Katalog MV 10": {
+   "id": "1a689a6d698aa8f69c7cb73f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 144432,
+   "durationSec": 24.07,
+   "sha256": "03e1d7c50e3e933ba77ccbdfa0637ce0d10c4e45d9dfb227b3856dfdd39369e1"
+  },
+  "Katalog NI 01": {
+   "id": "25db431813db44adfe6247a3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 26352,
+   "durationSec": 4.39,
+   "sha256": "9786f6c55e9d29c51a6ac0b596b2604c6f3aab677879059f107b488850c2ad7a"
+  },
+  "Katalog NI 02": {
+   "id": "3eefa4f207379c777100b2b5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105120,
+   "durationSec": 17.52,
+   "sha256": "ae08176c8f8b5fe6b03cedc7c56efe9cec96d83039d62663c917eaa910de7942"
+  },
+  "Katalog NI 03": {
+   "id": "2767b8ab192c8ba8fa715162",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95328,
+   "durationSec": 15.89,
+   "sha256": "7699ad349dfb14d753325ddf55e54eadfe784cd4518a08e5e43fd08046307b16"
+  },
+  "Katalog NI 04": {
+   "id": "c8fa291ad00e6dab81cf7062",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106992,
+   "durationSec": 17.83,
+   "sha256": "be027384d9880db56491b5dd525ebb582a763e2a279a7da65decead064b8a481"
+  },
+  "Katalog NI 05": {
+   "id": "2509807e02c3d120f2163f86",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106704,
+   "durationSec": 17.78,
+   "sha256": "1401ddb12888cedef62b56e6f474278f89f520cdb779b86a903cde477678c043"
+  },
+  "Katalog NI 06": {
+   "id": "dc6c22d8fc6c668ddcbbf44f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139248,
+   "durationSec": 23.21,
+   "sha256": "2d088f414b88d3f60e35e9ae0be5f91a450c1ad11cc4960082b65ea31fdc11e5"
+  },
+  "Katalog NI 07": {
+   "id": "e746c10672de550bac2a601b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99648,
+   "durationSec": 16.61,
+   "sha256": "9b78b06b1c512c5f26c29dadd72ec7e2729320fd65148d2d30f49e7bc0bde8c6"
+  },
+  "Katalog NI 08": {
+   "id": "194cb66559a8ed7c4f763e73",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 21312,
+   "durationSec": 3.55,
+   "sha256": "03eaba8be559b744ff58d0f95d55332b7b5355ef6f760d4d2baf4d1e08ff2d89"
+  },
+  "Katalog NI 09": {
+   "id": "ca9ccb3dab97ea4c8aac02c1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 149904,
+   "durationSec": 24.98,
+   "sha256": "cfe949e23e7bd010899b3b039f6e6b79d0ac4e84d2457f73b626bc5ae41ca49c"
+  },
+  "Katalog NI 10": {
+   "id": "cfb0daf76486f8fc093bbe00",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141984,
+   "durationSec": 23.66,
+   "sha256": "8c61f4c83597058fbb0531f7aba09be9670c7fadc98728c012ec9a3116e01504"
+  },
+  "Katalog NW 01": {
+   "id": "f62276d7658d971120640f38",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 28656,
+   "durationSec": 4.78,
+   "sha256": "13d5e592ed119dd5980f8ef1af051019eb919824f5c2745a03eee6fc551c4df7"
+  },
+  "Katalog NW 02": {
+   "id": "f45e909a93f187719af12ea1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107280,
+   "durationSec": 17.88,
+   "sha256": "5e8b2ed440bd3b463b5594e7e11278f4871a2fdc3f1f5bfe74e257d1fd149d87"
+  },
+  "Katalog NW 03": {
+   "id": "8d161909b1aba3043592b3f1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96480,
+   "durationSec": 16.08,
+   "sha256": "2839c6e8cc107891c8833770fde0d92ab551d0a6943c30ce278eef3098786b56"
+  },
+  "Katalog NW 04": {
+   "id": "a5f972e83bdca652d8dfa9f1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108864,
+   "durationSec": 18.14,
+   "sha256": "15a377cf6580cb86944e8873efcd6e1a26307633eae839a9302c6f8432714eb8"
+  },
+  "Katalog NW 05": {
+   "id": "7eda80060e1296c6042cadbc",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107280,
+   "durationSec": 17.88,
+   "sha256": "8179630d36dc34640342256bbd8b899c58d343982775ed340b03250337a8e296"
+  },
+  "Katalog NW 06": {
+   "id": "d9cf87a8504b14f40b6c6c6d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141264,
+   "durationSec": 23.54,
+   "sha256": "980070218392a34f39b22d2c2ef4de284d5eff5d4b5416c6e7bcdce88ca38643"
+  },
+  "Katalog NW 07": {
+   "id": "a4fe4fd90dcc91a3245754a2",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97344,
+   "durationSec": 16.22,
+   "sha256": "676cc4565ffa0b7329d50af36b02fc29dc8fd3ba4bdc4abcd1bd79e236c7a9a9"
+  },
+  "Katalog NW 08": {
+   "id": "8680c54fed50dcc36f131532",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 23472,
+   "durationSec": 3.91,
+   "sha256": "31ac27292b1701d76fe0ef34d5b2edde339cf53f7c6e629c3e8ef7199c66e27f"
+  },
+  "Katalog NW 09": {
+   "id": "5ffd398bb367327a525a35cf",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 151920,
+   "durationSec": 25.32,
+   "sha256": "a497889bdf68fc8876aa110d3efa25c126eced85fdead7a6a788d92ee33c1972"
+  },
+  "Katalog NW 10": {
+   "id": "aea2c7fd273bf6cece88df82",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 144144,
+   "durationSec": 24.02,
+   "sha256": "2fa9138f088262cf77ddb144a1184c4118c74f67e9e273ee97bd6114fb84c272"
+  },
+  "Katalog RP 01": {
+   "id": "a5ef36a2f898e7d0bd4f0e5f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27504,
+   "durationSec": 4.58,
+   "sha256": "0727e0e4884c0d29cdbd185d7527e83f0ed23d0b979da9bf48676a12f4e9b754"
+  },
+  "Katalog RP 02": {
+   "id": "dc5b5e925c5939a49a163646",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102528,
+   "durationSec": 17.09,
+   "sha256": "9460b05beba48ee25baf521412968abbfa453f727412ebed58078c98da0c7657"
+  },
+  "Katalog RP 03": {
+   "id": "5324304897c4142bf12639e8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95328,
+   "durationSec": 15.89,
+   "sha256": "964c5866b17f043d83b02a8a1342de0c1eadc26fcd0175c83139b87d69764a54"
+  },
+  "Katalog RP 04": {
+   "id": "8beae360a2f8dfbb40175fa3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107712,
+   "durationSec": 17.95,
+   "sha256": "be0dc242b73a2ea2b471f14d4fbb1e4da3c89ecaca864c615d34f9fb427e0c8a"
+  },
+  "Katalog RP 05": {
+   "id": "e5d10702e18cf2f15416667e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107856,
+   "durationSec": 17.98,
+   "sha256": "3ffb046be3c8821d8fc8e811f0dd6618489e346f18f5167b5e84604271e70e1f"
+  },
+  "Katalog RP 06": {
+   "id": "e4408660e3961f8dff1f45c5",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139824,
+   "durationSec": 23.3,
+   "sha256": "e3e055af4610afdd16b40d5ce0656652d47a3168f8bb16f92d5c8f4b71ed5ed2"
+  },
+  "Katalog RP 07": {
+   "id": "b3c72ffaebc1abf864216519",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 102672,
+   "durationSec": 17.11,
+   "sha256": "a6636e736347d9acf41f07ab2165a947640667c276f13226693638a852e2696c"
+  },
+  "Katalog RP 08": {
+   "id": "a22a404c18ca5411b49c3316",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 22320,
+   "durationSec": 3.72,
+   "sha256": "e7d9993019eb8a90c4290e8b17581b898c18e1acf2557ebeff6d6968c539f6e7"
+  },
+  "Katalog RP 09": {
+   "id": "1e005f444f50a841853bd4a3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 150768,
+   "durationSec": 25.13,
+   "sha256": "89838647342ade4386c351be0b4af2e0aefef8f4934f9eb57dedd1b7b7c501dd"
+  },
+  "Katalog RP 10": {
+   "id": "f1ce46a1d7ba2c386716c563",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 142992,
+   "durationSec": 23.83,
+   "sha256": "dc23ef59dbb73ba1f52b833e2eb4f5608d7ba688aec221f9c2f6929b29f8c570"
+  },
+  "Katalog SL 01": {
+   "id": "f744d73587066ef65583f2a7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 25344,
+   "durationSec": 4.22,
+   "sha256": "f4c8fda492515c2f464849781ad7c40df0682faa7314e553f9248ad81ab34057"
+  },
+  "Katalog SL 02": {
+   "id": "94198c31885ceffe042dde04",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106848,
+   "durationSec": 17.81,
+   "sha256": "2b1d397aaaebb717f44d27ee90863ecc7f7a760b39f93d7010ce4dee60642691"
+  },
+  "Katalog SL 03": {
+   "id": "1bffccbd31e28846d8e7f063",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94032,
+   "durationSec": 15.67,
+   "sha256": "82db574cb8e5bfb602171b17eee267dce72a899b04923e07f094b69c0b45677f"
+  },
+  "Katalog SL 04": {
+   "id": "4db452cf6f3607add1c536c7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104688,
+   "durationSec": 17.45,
+   "sha256": "e881567ec2b0e51616b22e35dc6f7c50d15814a98c04cd8cee5ca7f5a7c1acd2"
+  },
+  "Katalog SL 05": {
+   "id": "d9b3bd3f68f74b3bb4fa49d6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 105552,
+   "durationSec": 17.59,
+   "sha256": "f23de9abd4950c7fea7565afde59d3d99e0fa2b73ca25ad08bf47ca2c478e244"
+  },
+  "Katalog SL 06": {
+   "id": "dd251567c6366346f5958486",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137952,
+   "durationSec": 22.99,
+   "sha256": "0a07076ce8d800c9ea130fcf090e136909ea98ea2a683b62d30430a5f41faf71"
+  },
+  "Katalog SL 07": {
+   "id": "56345244e7c9eac2742fec69",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97632,
+   "durationSec": 16.27,
+   "sha256": "724d8f5a6724fa6ad8ddd27d6d6c27c654434ccdec3cc08909899eba495c6c54"
+  },
+  "Katalog SL 08": {
+   "id": "daf383ff1404ad3468e6e600",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 20880,
+   "durationSec": 3.48,
+   "sha256": "e6b6ae2039a752be0fd5096287fdc1e70f16f94adc7f12d262ee8f34f7108938"
+  },
+  "Katalog SL 09": {
+   "id": "63130c7e9b150ffa20362ffb",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 148464,
+   "durationSec": 24.74,
+   "sha256": "d8e2ada373806f5aeb233fd052546e870ad74cc4e6ed14f7b81ea6fec6954439"
+  },
+  "Katalog SL 10": {
+   "id": "99be4bef7022a8f7db9a13bd",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 141120,
+   "durationSec": 23.52,
+   "sha256": "8f99adfa20c634080152e3b5ff7f7977fa12472cb026e7eccf8f6c3979f9385f"
+  },
+  "Katalog SN 01": {
+   "id": "f2124c91a29b2eddd78514a1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 23616,
+   "durationSec": 3.94,
+   "sha256": "565820ae77c61814da15ffe97237c6dca4ad16ddbf65214c3e3c8cd03b6b9238"
+  },
+  "Katalog SN 02": {
+   "id": "e1806b70a731d58838415d28",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 99936,
+   "durationSec": 16.66,
+   "sha256": "e559ca7acdb0407e2755c41e7183cb9327f768176e2fb32a0dc34a92ecad3c8e"
+  },
+  "Katalog SN 03": {
+   "id": "e8fb39fe78713e266dddc73f",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 92592,
+   "durationSec": 15.43,
+   "sha256": "ea8bed1b4a04328f908b40a2fa99d3b3abdae6b93b9384957497ae1f55729a60"
+  },
+  "Katalog SN 04": {
+   "id": "7c3951f7c6ec0843b09d5202",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103968,
+   "durationSec": 17.33,
+   "sha256": "b7d61382b89887cd8e419fb2919e371556ba0887b47fec6d10b1d452c4a0d26b"
+  },
+  "Katalog SN 05": {
+   "id": "362ccdacb9d9c7a50cf6bafe",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 103680,
+   "durationSec": 17.28,
+   "sha256": "928e9c4361f79e99b02846ac94732b5b93af148dd48e48291056b1d351d4f49c"
+  },
+  "Katalog SN 06": {
+   "id": "0264f5bf51f72a92e45781a3",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 136368,
+   "durationSec": 22.73,
+   "sha256": "923cbac13448125ee805ffede937938a7e5623a32b9a43fcd044411bfaf82699"
+  },
+  "Katalog SN 07": {
+   "id": "6b6ffc8c9f52721859fa623a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 94464,
+   "durationSec": 15.74,
+   "sha256": "6aef41829fcb5a57326dcbf4201e0f44bfa6820107ce6c4ecdfbfd8ae21be5ec"
+  },
+  "Katalog SN 08": {
+   "id": "5b664478c8667580e449d270",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 18576,
+   "durationSec": 3.1,
+   "sha256": "8282c8f1ef6b2c96116cf3cced45f2d80e8c64863c46969baddfe82e23beb98a"
+  },
+  "Katalog SN 09": {
+   "id": "e650e4169e5616657330f60b",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 147456,
+   "durationSec": 24.58,
+   "sha256": "6cefa77c7c1953b17dd64014d7af0778172974d60a0099eb59bd55d0cf7eeeab"
+  },
+  "Katalog SN 10": {
+   "id": "27a04d4f42841a373ed6302e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 139248,
+   "durationSec": 23.21,
+   "sha256": "d1ee1e397b992dac73c41b4894e98a7b3e47850d73050d5701d8b14b8aef58e5"
+  },
+  "Katalog ST 01": {
+   "id": "0d1636475d2d7403848c7177",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27360,
+   "durationSec": 4.56,
+   "sha256": "9da54adb280c9e1c60ca5b78f2c1ee34b47e86988700e26ef3d68b9a5ace58e7"
+  },
+  "Katalog ST 02": {
+   "id": "3608ed6d58757bb9ec927933",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97344,
+   "durationSec": 16.22,
+   "sha256": "33e82a34bfea03046a678ef809388565f33c66385b6fbba4a2b5aa1390403420"
+  },
+  "Katalog ST 03": {
+   "id": "2f2831b921d722f806ca89c0",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95616,
+   "durationSec": 15.94,
+   "sha256": "22908c889a8d60b900695f0759233aa8434887aee377b321604109f656fa4ba8"
+  },
+  "Katalog ST 04": {
+   "id": "8baadd9fb421402f06be4849",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 106992,
+   "durationSec": 17.83,
+   "sha256": "64855accf0969ea27b4e94d4ce8f3df04998e247e4ddd3256e8f49bf3f85e88d"
+  },
+  "Katalog ST 05": {
+   "id": "86bdb66b1769029e5936f0ed",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107712,
+   "durationSec": 17.95,
+   "sha256": "4eeba01b1342c5648538b80357f6be51ae3e228579dcc80471c25e35c3e8fb2f"
+  },
+  "Katalog ST 06": {
+   "id": "8b6f1811aa33ecd2052b2e18",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140112,
+   "durationSec": 23.35,
+   "sha256": "5280a8e6c4237d8818cc8bee58d78a9bc37a466eef4f00ad1d1f978792a0e9dd"
+  },
+  "Katalog ST 07": {
+   "id": "d52c67e0ed88de46e9110745",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 97344,
+   "durationSec": 16.22,
+   "sha256": "7a956781b9a550f0991704b4c7d38bb1a01e587bba385aee1e817a13d0485207"
+  },
+  "Katalog ST 08": {
+   "id": "4a8e06b18335e6d8abda185e",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 22176,
+   "durationSec": 3.7,
+   "sha256": "2c19490c82eb654fb6fd4e3f6d437ae6f3e1c85636fde69e770942e2f5bab5c5"
+  },
+  "Katalog ST 09": {
+   "id": "dbbcb79c3653887e429a71f0",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 150192,
+   "durationSec": 25.03,
+   "sha256": "8a07b325572fa672b0f255a2c22cb02778c7c8ef354a268fbf9069dbd4bb8f59"
+  },
+  "Katalog ST 10": {
+   "id": "f59a8617cd5b7eb866faf099",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 142128,
+   "durationSec": 23.69,
+   "sha256": "4db691270122cdfb5e0bb68a03c255b21e48b01597313d3e1e83192b7164d5a0"
+  },
+  "Katalog SH 01": {
+   "id": "366aac3b2be4d3c47adf3373",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 27936,
+   "durationSec": 4.66,
+   "sha256": "247be70cbc66fda67c1a0cf6106213207e9279146753f1a31d0d34a48a71522e"
+  },
+  "Katalog SH 02": {
+   "id": "20c079886bda225c76e54b87",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 111600,
+   "durationSec": 18.6,
+   "sha256": "2bb73fc0cbaf6b86074ff412b1ee90eb183faf4cb0b2ace8674ac474d99d0728"
+  },
+  "Katalog SH 03": {
+   "id": "905dc5302ee8bf410c1bd108",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 96336,
+   "durationSec": 16.06,
+   "sha256": "bfeade98563ffd805cf9c9600ceeef252d722ec2977d780ba633bf00e4ad6638"
+  },
+  "Katalog SH 04": {
+   "id": "2e1003caee8806bb17d48e28",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 108144,
+   "durationSec": 18.02,
+   "sha256": "ec9dfc9fde6dcaaa1366a827510b09a77bd19c8d02bd7ab90d92c3c13eab148f"
+  },
+  "Katalog SH 05": {
+   "id": "97e8266b89ee0d7d011aaee6",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 107856,
+   "durationSec": 17.98,
+   "sha256": "abeec98d4c1dc577826bbd6d6b1bdf8f9a1512725d5ff7640c235a49265dc381"
+  },
+  "Katalog SH 06": {
+   "id": "de38e310906419b017dcdcab",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 144000,
+   "durationSec": 24,
+   "sha256": "7acb046c7154b3158d1544306ebfe170b3c0987d4085aaae8ee9164627e2d519"
+  },
+  "Katalog SH 07": {
+   "id": "43b3692c833fd758221c5c07",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 95616,
+   "durationSec": 15.94,
+   "sha256": "8728f925077c4af7735cc471c2d8b1a8b30f0d4002cfa51cb580726c9ea70831"
+  },
+  "Katalog SH 08": {
+   "id": "c5702fef625d7a9341b6bee0",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 23328,
+   "durationSec": 3.89,
+   "sha256": "efc20882f8edf4cb8f78f2534ddf55af05174271d96b048fef0acb21b3f20ac8"
+  },
+  "Katalog SH 09": {
+   "id": "cb0c89430ca46e912921eb02",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 151056,
+   "durationSec": 25.18,
+   "sha256": "47da134e0a815025bb38100ee1137176bfb8c62b53536bdd82e51892c15572fa"
+  },
+  "Katalog SH 10": {
+   "id": "f34f9ab804efe3c7c6f140c7",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 143568,
+   "durationSec": 23.93,
+   "sha256": "18bd1dd9f1edadf9bae9877c709265146e8bd3b0145dbbf4ed0dfa2c34e3ae51"
+  },
+  "Katalog TH 01": {
+   "id": "89dac4740fb7527615e03090",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 24048,
+   "durationSec": 4.01,
+   "sha256": "690af91b2f1209613746550e987110febb7ec9e9a341d7c333c51ed1c5360468"
+  },
+  "Katalog TH 02": {
+   "id": "57c1f82016a85dcff800732d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 100080,
+   "durationSec": 16.68,
+   "sha256": "e4a52a16b01af79704fc733a04442b35bca6b300d8e3831283cfef66568c7386"
+  },
+  "Katalog TH 03": {
+   "id": "3f96e25fc84a9fa9f2ed68a1",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 93024,
+   "durationSec": 15.5,
+   "sha256": "dd82bff21a2c3611787fdefbfc9a2c6e3eb88281f6f1f6d9b3c3c6e4f578cc20"
+  },
+  "Katalog TH 04": {
+   "id": "7679de1e26bae0526b747a1c",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104976,
+   "durationSec": 17.5,
+   "sha256": "1eaeeff4ce0b297d08bff33f80fd7678647cc5a8d3c3ca14a0c029482c69ac05"
+  },
+  "Katalog TH 05": {
+   "id": "4b2a915b6757a40364b4af4a",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 104688,
+   "durationSec": 17.45,
+   "sha256": "35f6515391d3e3a2c4b416f09867207b7ffa7fbccb35497db2f8e67275977b8c"
+  },
+  "Katalog TH 06": {
+   "id": "e7611f71bb92363b09fee07d",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 137808,
+   "durationSec": 22.97,
+   "sha256": "467fe73dea1f6be92f57f10e341f0569c7da60d595e735f5cea7e442c7bcc4b2"
+  },
+  "Katalog TH 07": {
+   "id": "d1232a00c21dbb226eb781ca",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 91296,
+   "durationSec": 15.22,
+   "sha256": "59f08967ce2d3412abaf497f4fcd98491e63c4bc3aa48b18a273d9280ad30c10"
+  },
+  "Katalog TH 08": {
+   "id": "a1ae849ac40ea1e3690e01c8",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 19152,
+   "durationSec": 3.19,
+   "sha256": "05e0b89a1b93eb8fe535b04359386a6fa16060fb81a252ca81a6fc0af5f3790a"
+  },
+  "Katalog TH 09": {
+   "id": "5c72a729ad8c28db2d437a87",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 147888,
+   "durationSec": 24.65,
+   "sha256": "42ef09350c0da752b1a7dd06574c5c867d5cc808edd4af756cf29cdd279e02b6"
+  },
+  "Katalog TH 10": {
+   "id": "48bff1e160e5036764d25f76",
+   "voice": "de-DE-KatjaNeural",
+   "rate": "-5%",
+   "bytes": 140976,
+   "durationSec": 23.5,
+   "sha256": "5a23bdb8d6c61f7d8abb161ab9e8cb0d64d3a0dc9ccaf6f85b9a7f0f54f97132"
+  }
+ }
+}

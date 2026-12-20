@@ -7,7 +7,7 @@
  *   general 130       four ballot papers (Bundestagswahl), numbered 1–4
  *   general 226       four flags, numbered 1–4: USA · Europäische Union · Vereinte Nationen · an emblem flag (distractor)
  *   Land Aufgabe 1    four Land coats of arms, numbered 1–4 (COAT_OPTIONS, read from the PDF's picture order)
- *   Land Aufgabe 8    a map of Germany with four Länder numbered 1–4 (needs the real state borders: HELD, see PICTURE_DRAWN)
+ *   Land Aufgabe 8    a map of Germany with four Länder numbered 1–4 (drawn from Natural Earth, public domain: MAP_OPTIONS, round 3)
  */
 import type { BundeslandCode } from "@/lib/exams/civic-factbase";
 
@@ -31,6 +31,31 @@ export const COAT_OPTIONS: Record<BundeslandCode, [BundeslandCode, BundeslandCod
   TH: ["BW", "MV", "SN", "TH"],
 };
 
+/**
+ * RR-482 round 3 · the four Länder numbered 1–4 on each Land's Aufgabe 8 map ("Welches Bundesland ist …?"), in the PDF's numbering
+ * (read from the map picture on the PDF page of each Land's Aufgabe 8, as COAT_OPTIONS was). The map itself is an ORIGINAL drawing
+ * generated from Natural Earth (public domain) by scripts/rr482c/make-maps.mts; no image from the PDF is used.
+ * scripts/rr482c/map-keycheck.test.mts proves, from the drawn geometry, that the keyed number points at the asked Land.
+ */
+export const MAP_OPTIONS: Record<BundeslandCode, [BundeslandCode, BundeslandCode, BundeslandCode, BundeslandCode]> = {
+  BW: ["RP", "BW", "HE", "BY"],
+  BY: ["HE", "BW", "TH", "BY"],
+  BE: ["HB", "SL", "HH", "BE"],
+  BB: ["NI", "ST", "MV", "BB"],
+  HB: ["HB", "SL", "HH", "BE"],
+  HH: ["HB", "SL", "HH", "BE"],
+  HE: ["NW", "RP", "HE", "TH"],
+  MV: ["SH", "ST", "MV", "BB"],
+  NI: ["NI", "TH", "ST", "SN"],
+  NW: ["NI", "RP", "NW", "HE"],
+  RP: ["RP", "BW", "HE", "BY"],
+  SL: ["HB", "SL", "HH", "BE"],
+  SN: ["NI", "TH", "ST", "SN"],
+  ST: ["NI", "TH", "ST", "SN"],
+  SH: ["SH", "NI", "MV", "BB"],
+  TH: ["NI", "TH", "ST", "SN"],
+};
+
 /** the ids that have an original drawing. A picture question whose id is not here is written INACTIVE (never served). */
 export const PICTURE_DRAWN: ReadonlySet<string> = new Set<string>([
   "emblems-bund",
@@ -38,6 +63,8 @@ export const PICTURE_DRAWN: ReadonlySet<string> = new Set<string>([
   "stimmzettel",
   "flaggen",
   ...(Object.keys(COAT_OPTIONS) as BundeslandCode[]).map((c) => `wappen-${c}`),
+  // RR-482 round 3: the 16 Aufgabe 8 maps, drawn from Natural Earth (owner GREEN, 20 Dec evening)
+  ...(Object.keys(MAP_OPTIONS) as BundeslandCode[]).map((c) => `karte-${c}`),
 ]);
 
 type Q = { nr: number; stem: string; pictureOptions: boolean };

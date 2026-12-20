@@ -18,7 +18,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { BUNDESLAENDER, BUNDESLAND_CODES, type BundeslandCode } from "../../src/lib/exams/civic-factbase";
 import { KATALOG, KATALOG_PDF_MD5, katalogRowsFrom, PASS_COURSE, PASS_NATURALISATION, TEST_GENERAL, TEST_LAND, TEST_MINUTES, TEST_QUESTIONS, type Katalog, type KatalogRow } from "../../src/lib/rr482b/katalog";
-import { COAT_OPTIONS, PICTURE_DRAWN, pictureIdOf } from "../../src/lib/rr482b/picture-ids";
+import { COAT_OPTIONS, MAP_OPTIONS, PICTURE_DRAWN, pictureIdOf } from "../../src/lib/rr482b/picture-ids";
 import { pictureFor } from "../../src/lib/rr482b/pictures";
 import { toClient } from "../../src/lib/rr482b/client-q";
 
@@ -105,6 +105,8 @@ function check(w: World): string[] {
     if (!drawn && r.active) f.push(`K5 ${r.title}: must be inactive`);
   }
   for (const c of BUNDESLAND_CODES) { const k = cat.states[c]?.[0]?.key; if (k !== undefined && k !== null && COAT_OPTIONS[c][k] !== c) f.push(`K5 ${c} Aufgabe 1: the key is picture ${k + 1}, which is drawn as the coat of ${COAT_OPTIONS[c][k]}`); }
+  // RR-482 round 3: the map questions (Land Aufgabe 8) put the key on the asked Land (the geometry itself: scripts/rr482c/map-keycheck.test.mts)
+  for (const c of BUNDESLAND_CODES) { const k = cat.states[c]?.[7]?.key; if (k !== undefined && k !== null && MAP_OPTIONS[c][k] !== c) f.push(`K5 ${c} Aufgabe 8: the key is number ${k + 1}, which the map puts on ${MAP_OPTIONS[c][k]}`); }
   const gk = (n: number) => cat.general[n - 1]?.key;
   if (gk(21) !== 0) f.push("K5 Aufgabe 21: the key is not picture 1 (the Bundesadler drawing)");
   if (gk(209) !== 3) f.push("K5 Aufgabe 209: the key is not picture 4 (the DDR emblem drawing)");
@@ -142,8 +144,9 @@ const FAULTS: Record<string, { rule: string; apply: (w: World) => void }> = {
   "two Länder swapped": { rule: "K3", apply: (w) => { const a = w.cat.states.BE; w.cat.states.BE = w.cat.states.HH; w.cat.states.HH = a; } },
   "no catalogue date": { rule: "K4", apply: (w) => { w.cat.stand = ""; } },
   "a non-BAMF URL": { rule: "K4", apply: (w) => { w.cat.url = "https://example.org/fragen.pdf"; } },
-  "a picture served undrawn": { rule: "K5", apply: (w) => { w.drawn = new Set([...w.drawn, "karte-BE"]); } },
+  "a picture served undrawn": { rule: "K5", apply: (w) => { const d = w.draw; w.draw = (id) => (id === "karte-BE" ? null : d(id)); } }, // round 3: every id is drawn now, so the drawing goes missing instead
   "a coat order swapped": { rule: "K5", apply: (w) => { const q = w.cat.states.BY[0]; q.key = ((q.key ?? 0) + 1) % 4; w.keys.states.BY["1"].correct = q.key; } },
+  "a map number on the wrong Land": { rule: "K5", apply: (w) => { const q = w.cat.states.SH[7]; q.key = ((q.key ?? 0) + 1) % 4; w.keys.states.SH["8"].correct = q.key; } },
   "a drawing that loads an outside image": { rule: "K5", apply: (w) => { const d = w.draw; w.draw = (id) => { const p = d(id); return p && p.kind === "stem" ? { kind: "stem", svg: p.svg.replace("</svg>", '<image href="https://x.test/a.png"/></svg>') } : p; }; } },
   "a 40-minute test": { rule: "K6", apply: (w) => { w.format.minutes = 40; } },
   "pass mark 16": { rule: "K6", apply: (w) => { w.format.pass = 16; } },

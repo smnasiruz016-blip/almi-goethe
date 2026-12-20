@@ -2,6 +2,7 @@
 
 // RR-482 round 2 · one catalogue question: the stem, its picture (an original drawing), and the four answers (text, or pictures 1–4).
 import type { ClientQ } from "@/lib/rr482b/serve";
+import { ReadAloudButton } from "@/components/rr482c/ReadAloudButton";
 
 export function Svg({ markup, className }: { markup: string; className?: string }) {
   // the markup is one of our own constant drawings (src/lib/rr482b/pictures.ts), never user content
@@ -19,6 +20,8 @@ export function KatalogQuestion({ q, n, value, onPick, mark, disabled }: { q: Cl
         {n !== undefined ? `Frage ${n} · ` : ""}Aufgabe {q.shown}{q.land ? " · Bundesland" : ""}
       </p>
       <p className="mt-1 text-base font-semibold text-almi-ink">{q.stem}</p>
+      {/* RR-482 round 3: read aloud (drawn only when this question has a clip) */}
+      {q.audio && <div className="mt-2"><ReadAloudButton src={q.audio} /></div>}
       {q.picture?.kind === "stem" && <Svg markup={q.picture.svg} className="mt-3 block w-full max-w-md [&>svg]:h-auto [&>svg]:w-full" />}
       <div className={pics ? "mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4" : "mt-3 space-y-2"}>
         {q.options.map((o, i) => {
