@@ -26,7 +26,7 @@ export default async function EinbTestPage({ searchParams }: { searchParams: Pro
       <h1 className="text-2xl font-semibold text-almi-ink">Test: 33 questions, {TEST_MINUTES} minutes</h1>
       <p className="text-sm text-almi-text">
         30 general questions and 3 about {BUNDESLAENDER[land].name}, drawn from the official BAMF catalogue. You can change your answers until you hand in the test; the
-        clock keeps running if you leave the page. {PASS_NATURALISATION} correct answers pass the Einbürgerungstest ({PASS_COURSE} the &ldquo;Leben in Deutschland&rdquo; course test).
+        clock keeps running if you leave the page. {`${PASS_NATURALISATION} correct answers pass the Einbürgerungstest (${PASS_COURSE} the “Leben in Deutschland” course test).`}
       </p>
       <KatalogTest land={land} landName={BUNDESLAENDER[land].name} set={set!} questions={qs} minutes={TEST_MINUTES} passMark={PASS_NATURALISATION} courseMark={PASS_COURSE} />
       <Link href={`/einbuergerungstest?land=${land}`} className="inline-block text-sm text-almi-text-muted underline">← Einbürgerungstest</Link>

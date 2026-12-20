@@ -55,7 +55,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     tagline:
       "The standardised German test for university admission, reported as a level (TDN) per section — with no overall score and no pass or fail.",
     format:
-      "Four sections — Leseverstehen (reading), Hörverstehen (listening), Schriftlicher Ausdruck (writing) and Mündlicher Ausdruck (speaking). It is offered on paper and as TestDaF digital at licensed test centres and online; check the official centre finder for where you can sit it.",
+      "Four sections — Leseverstehen (reading), Hörverstehen (listening), Schriftlicher Ausdruck (writing) and Mündlicher Ausdruck (speaking). It is taken as a digital exam at licensed test centres; check the official centre finder for where you can sit it.",
     scoring:
       "Each of the four sections is graded independently and reported as a TestDaF-Niveaustufe (TDN) — TDN 5, TDN 4 or TDN 3 — or as 'unter TDN 3' if below the band. There is no single total and no pass or fail: every section stands on its own. Universities set the TDN they want, commonly TDN 4 in each section.",
     usedFor:
@@ -127,7 +127,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     exam: "DTZ",
     name: "Deutsch-Test für Zuwanderer",
     fullName: "Deutsch-Test für Zuwanderer (DTZ)",
-    provider: "the Bundesamt für Migration und Flüchtlinge (BAMF); exam by telc / the Goethe-Institut",
+    provider: "the Bundesamt für Migration und Flüchtlinge (BAMF) or the DTZ exam providers (telc, g.a.s.t.)",
     cefr: "A2–B1",
     eyebrow: "Integration & citizenship German",
     tagline:

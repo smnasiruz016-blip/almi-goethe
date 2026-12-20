@@ -287,4 +287,4 @@ export type OesdExamResult = {
 };
 
 export const EXAM_ESTIMATE_DISCLAIMER =
-  "This is an AlmiGoethe practice estimate, not an official result. TestDaF, telc, and the TestDaF-Institut / g.a.s.t. calibrate the real exams. Confirm the level and result you need with the exam provider, your university, or the relevant German authority.";
+  "This is an AlmiGoethe practice estimate, not an official result. The real exams are set and marked by their own providers. Confirm the level and result you need with the exam provider, your university, or the relevant German authority.";
