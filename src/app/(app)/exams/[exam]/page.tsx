@@ -53,6 +53,13 @@ export default async function ExamSectionsPage({
         </div>
       )}
 
+      {def.exam === "EINBUERGERUNGSTEST" && (
+        <Link href="/einbuergerungstest" className="block rounded-2xl border-2 border-almi-accent bg-almi-accent/5 p-5 text-sm text-almi-text">
+          <p className="font-semibold text-almi-ink">New: the official BAMF catalogue · test with 33 questions in 60 minutes</p>
+          <p className="mt-1">All 300 general questions + the 10 for your Land, with the right answers checked against BAMF. Choose your Land →</p>
+        </Link>
+      )}
+
       <div className="grid gap-3 sm:grid-cols-2">
         {def.sections.map((s) => (
           <Link
@@ -72,7 +79,9 @@ export default async function ExamSectionsPage({
       </div>
 
       <p className="text-xs text-almi-text-muted">
-        Original to AlmiGoethe — never copied from official exam material. Practice estimates only.
+        {def.exam === "EINBUERGERUNGSTEST"
+          ? "These sections are original to AlmiGoethe; the official BAMF questions are in the catalogue test above. Practice estimates only."
+          : "Original to AlmiGoethe — never copied from official exam material. Practice estimates only."}
       </p>
     </div>
   );
