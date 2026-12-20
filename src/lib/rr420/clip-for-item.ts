@@ -7,6 +7,7 @@ import { clipForLive, clipForText, clipUrl, liveKey, newKey, type Clip } from ".
 export { liveKey, newKey };
 import { isModelltest } from "./format";
 import manifest from "@/content/rr420-audio/manifest.json";
+import { rr482Clip, rr482Served } from "@/lib/rr482/audio";
 
 export type ManifestEntry = { file: string; sha256: string; bytes: number; durationSec: number; textSha256: string; voices: string[]; listen: { ok: boolean; recall: number } };
 export const MANIFEST = manifest as unknown as Record<string, ManifestEntry>;
@@ -27,6 +28,21 @@ export function clipFor(item: ItemLike, teil?: number, text?: number): Clip | nu
   const q = p as { audioScript?: unknown; speakers?: { role: string; voice: string }[] };
   if (typeof q?.audioScript !== "string" || !q.audioScript.trim()) return null;
   return clipForLive(q.audioScript, q.speakers ?? [], liveKey(item.level, item.taskType, item.title));
+}
+
+/**
+ * RR-482 · a pack-mock text (or a Teil's spoken instruction when `intro`) is spoken with the pack's OWN voices: its URL, if that
+ * clip passed its listen check. Returns undefined when the item is not a pack-mock text (then the RR-420 path decides).
+ */
+export function rr482UrlFor(item: ItemLike, teil?: number, text?: number, intro?: boolean): string | null | undefined {
+  const p = item.payload;
+  if (!isModelltest(p) || p.module !== "hoeren" || !teil) return undefined;
+  const t = p.teile[teil - 1];
+  if (!t) return undefined;
+  if (intro) return t.intro?.length ? rr482Served(rr482Clip(t.intro)) : null;
+  const x = text === undefined ? undefined : t.texts[text];
+  if (!x?.spoken?.length) return undefined;
+  return rr482Served(rr482Clip(x.spoken));
 }
 
 /** the URL of a CHECKED clip, or null (no clip, or its listen check failed) */

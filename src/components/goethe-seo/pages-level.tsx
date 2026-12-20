@@ -5,6 +5,8 @@
 import type { GoetheLevel } from "@prisma/client";
 import { LEVEL_INFO, LEVELS, PURPOSES } from "@/lib/goethe/seo/levels";
 import { levelHubUrl, GOETHE_INDEX } from "@/lib/goethe/seo/urls";
+import { PracticeVolume } from "@/components/rr482/PracticeVolume";
+import { goethePassRule } from "@/lib/rr482/pass-rules";
 import {
   SeoShell,
   Breadcrumb,
@@ -40,6 +42,8 @@ export function LevelHub({ level }: { level: GoetheLevel }) {
           ))}
         </ul>
       </section>
+      <p className="mt-6 text-sm text-almi-text" data-testid="level-pass-rule">Pass rule: {goethePassRule(level).rule}</p>
+      <PracticeVolume level={level} />
       <PrepCta levelHint={`Goethe ${level}`} />
       <LinkChips
         title="Other levels"

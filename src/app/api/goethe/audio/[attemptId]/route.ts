@@ -8,7 +8,7 @@
 import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { clipFor, servedUrl } from "@/lib/rr420/clip-for-item";
+import { clipFor, rr482UrlFor, servedUrl } from "@/lib/rr420/clip-for-item";
 
 export const runtime = "nodejs";
 
@@ -30,7 +30,9 @@ export async function GET(req: Request, ctx: { params: Promise<{ attemptId: stri
   const q = new URL(req.url).searchParams;
   const teil = q.has("teil") ? Number(q.get("teil")) : undefined;
   const text = q.has("text") ? Number(q.get("text")) : undefined;
-  const url = servedUrl(clipFor(attempt.item, teil, text));
+  // RR-482: a pack-mock text, or a Teil's spoken instruction (?intro=1), is served from its own checked clip
+  const own = rr482UrlFor(attempt.item, teil, text, q.get("intro") === "1");
+  const url = own === undefined ? servedUrl(clipFor(attempt.item, teil, text)) : own;
   if (!url) {
     return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 404 });
   }

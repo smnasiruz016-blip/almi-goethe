@@ -2,3 +2,6 @@
 # scripts/rr420/rr420.test.mts. -text keeps git from ever rewriting their line endings.
 src/content/rr420/** -text
 public/audio/goethe/** -text binary
+# RR-482: the B1/B2 pack mocks are copied byte for byte from the factory (md5 pinned in src/lib/rr482/pack-mocks.ts).
+src/content/rr482/** -text
+public/audio/rr482/** -text binary

@@ -182,7 +182,7 @@ export function GoetheResult({
         </p>
       </header>
 
-      <GoetheScore label={`${MODULE_LABEL[attempt.module]} (this task)`} score={score} />
+      <GoetheScore label={`${MODULE_LABEL[attempt.module]} (this task)`} score={score} level={attempt.level} />
 
       <ObjectiveReview item={item} attempt={attempt} />
 

@@ -14,6 +14,7 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import type { GoetheModule } from "@prisma/client";
 import { countWords } from "@/lib/rr452/words";
+import { UmlautKeys } from "@/components/rr482/UmlautKeys";
 
 const SUBMIT_BTN =
   "inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60";
@@ -290,6 +291,7 @@ function WritingComposer({ attemptId, prompt, payload }: { attemptId: string; pr
   };
   const words = countWords(text); // RR-452: the one shared rule
   const isSurvey = !!p.topic;
+  const textRef = useRef<HTMLTextAreaElement | null>(null); // RR-482: the on-screen German keys of the digital exam
 
   return (
     <div className="space-y-5">
@@ -314,7 +316,9 @@ function WritingComposer({ attemptId, prompt, payload }: { attemptId: string; pr
         )}
         {p.instruction && <p className="mt-3 text-sm text-almi-text">{p.instruction}</p>}
       </div>
+      <UmlautKeys target={textRef} onChange={setText} />
       <textarea
+        ref={textRef}
         value={text}
         onChange={(e) => setText(e.target.value)}
         rows={12}

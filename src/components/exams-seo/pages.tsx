@@ -24,6 +24,14 @@ import {
   type ExamSeo,
 } from "@/lib/exams/seo/exams-data";
 import { examHubUrl } from "@/lib/exams/seo/urls";
+import { PASS_RULES } from "@/lib/rr482/pass-rules";
+import { PracticeVolume } from "@/components/rr482/PracticeVolume";
+
+// RR-482: each exam's own pass rule (never "60% per part" for the DTZ, the Einbürgerungstest or the DSH)
+function examRule(exam: string): string {
+  const k = ({ TELC_B1: "TELC_B1", TELC_B2: "TELC", TELC_C1_HOCHSCHULE: "TELC", DTZ: "DTZ", EINBUERGERUNGSTEST: "EINBUERGERUNGSTEST", DSH: "DSH", OESD_B1: "OESD_B1", TESTDAF: "TESTDAF" } as const)[exam as "DTZ"];
+  return k ? PASS_RULES[k].rule : "";
+}
 
 function ExamPrepCta({ exam }: { exam: ExamSeo }) {
   return (
@@ -34,7 +42,7 @@ function ExamPrepCta({ exam }: { exam: ExamSeo }) {
         speaking.{" "}
         {exam.exam === "TESTDAF"
           ? "You get a TDN estimate per section, with no invented overall score and no pass/fail — exactly how TestDaF reports."
-          : "You get a percentage estimate per part against the 60% pass mark."}{" "}
+          : `The pass rule: ${examRule(exam.exam)}`}{" "}
         All material is original — we never copy {exam.provider}&apos;s exam papers.
       </p>
       <Link
@@ -130,6 +138,7 @@ export function ExamHubPage({ exam }: { exam: ExamSeo }) {
         intro={exam.tagline}
       />
       <ExamFacts exam={exam} />
+      <PracticeVolume exam={exam.exam} />
       {purposes.length > 0 && (
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">By purpose</h2>

@@ -16,3 +16,4 @@ dist/
 # RR-420: audio work folder (jobs, rendered list, transcript parts)
 scripts/rr420/_work/
 scripts/rr452/_work/
+scripts/rr482/_work/

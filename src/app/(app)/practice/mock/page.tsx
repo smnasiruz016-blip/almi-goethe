@@ -53,9 +53,9 @@ export default async function MockStartPage() {
 
       <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 text-sm text-almi-text">
         <p>
-          At the end you get an honest points estimate for each module — a range, with the 60% pass
-          mark. There is no overall score: the Goethe-Zertifikat reports each module on its own, so we
-          don&apos;t invent a composite. Confirm the level you need with the Goethe-Institut.
+          At the end you get an honest points estimate for each module — a range. From B1 to C2 each module
+          is passed on its own at 60%; at A1 the pass rule is 60 of 100 points overall, and at A2 60 overall with at
+          least 45 written and 15 oral, so at A1 and A2 a single module is only a guide. We don&apos;t invent a composite. Confirm the level you need with the Goethe-Institut.
         </p>
       </div>
 

@@ -59,7 +59,7 @@ export type MtItem = {
   answer: string; // server-side only
   why: string; // server-side only, shown after submit
 };
-export type MtText = { id?: string; title: string; body: string; clip?: string };
+export type MtText = { id?: string; title: string; body: string; clip?: string; /** RR-482 pack mocks: the pack's own voices, line by line (server-side only) */ spoken?: { voice: string; text: string }[] };
 export type MtTeil = {
   n: number;
   head: string;
@@ -73,6 +73,9 @@ export type MtTeil = {
   /** the letters a MATCH answer may take in this Teil (with "x" = "no ad fits" only where the official shape has it) */
   letters: string[];
   items: MtItem[];
+  /** RR-482 pack mocks (Hören): the spoken instruction of this Teil, and the reading time before the recording */
+  intro?: { voice: string; text: string }[];
+  readSeconds?: number;
 };
 import { MT_FORMAT, MT_TOPIC, isModelltest } from "./format";
 export { MT_FORMAT, MT_TOPIC, isModelltest };

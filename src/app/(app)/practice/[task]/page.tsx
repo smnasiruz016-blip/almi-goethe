@@ -61,7 +61,7 @@ export default async function TaskStartPage({
         <p>
           <span className="font-semibold text-almi-ink">Scoring:</span>{" "}
           {isObjective ? "auto-marked instantly" : "honest AI trait feedback"}, turned into a practice
-          points estimate (60% pass mark) for {MODULE_LABEL[def.module]}.{" "}
+          points estimate for {MODULE_LABEL[def.module]} (a module passes at 60% from B1 to C2; A1 and A2 are passed on the overall total).{" "}
           {user.targetLevel
             ? `Practising at ${LEVEL_LABEL[user.targetLevel]}.`
             : "Choose your level in your account first."}{" "}

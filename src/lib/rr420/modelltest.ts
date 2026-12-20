@@ -7,6 +7,16 @@
  */
 import { z } from "zod";
 import type { MtItem, MtKind, MtPayload } from "./content";
+import { fixTeile } from "@/lib/rr482/official";
+
+/**
+ * RR-482 · the live rows of 15 Modelltests carry a format error (B2 Lesen Teil 2/3 swapped; B2 Hören Teil 2 and A2 Hören Teil 2 with
+ * the wrong play count). Until the owner's GREEN corrects the rows, every reader puts the Teile in the official order and play count
+ * (item ids stay, so stored answers still match). A correct payload passes through unchanged.
+ */
+export function officialOrder(p: MtPayload): MtPayload {
+  return { ...p, teile: fixTeile(p.level, p.module, p.teile) };
+}
 
 export type ClientItem = { id: string; kind: MtKind; stem: string; options?: { id: string; text: string }[]; text: number };
 export type ClientText = { id?: string; title: string; body?: string; audio?: true };
@@ -23,6 +33,9 @@ export type ClientTeil = {
   letters: string[];
   /** how often the learner may play each text of this Teil (from its heading: "zweimal" → 2, "einmal" → 1) */
   plays: number;
+  /** RR-482: this Teil has a spoken instruction (served by the audio route with ?intro=1) and a reading time in seconds */
+  intro?: true;
+  readSeconds?: number;
   items: ClientItem[];
 };
 export type ClientModelltest = { format: MtPayload["format"]; level: string; module: MtPayload["module"]; test: number; teile: ClientTeil[] };
@@ -30,7 +43,8 @@ export type ClientModelltest = { format: MtPayload["format"]; level: string; mod
 export const playsFor = (head: string) => (/zweimal/i.test(head) ? 2 : /einmal/i.test(head) ? 1 : 2);
 
 /** the client copy: every key, every WARUM and every Hören script removed */
-export function sanitizeModelltest(p: MtPayload): ClientModelltest {
+export function sanitizeModelltest(raw: MtPayload): ClientModelltest {
+  const p = officialOrder(raw);
   return {
     format: p.format,
     level: p.level,
@@ -58,6 +72,8 @@ export function sanitizeModelltest(p: MtPayload): ClientModelltest {
         }),
       };
       for (const k of ["anweisung", "thema", "frage", "personen"] as const) if (t[k] !== undefined) c[k] = t[k];
+      if (p.module === "hoeren" && t.intro?.length) c.intro = true;
+      if (typeof t.readSeconds === "number") c.readSeconds = t.readSeconds;
       return c;
     }),
   };
@@ -91,7 +107,8 @@ function display(t: MtPayload["teile"][number], i: MtItem, v: string): string {
 export type ReviewTeil = { n: number; head: string; rows: { id: string; stem: string; your: string; correct: string; ok: boolean; why: string }[] };
 
 /** after submit only: per Teil, the learner's answer, the right answer and the WARUM */
-export function reviewModelltest(p: MtPayload, response: unknown): { teile: ReviewTeil[]; correct: number; total: number } {
+export function reviewModelltest(raw: MtPayload, response: unknown): { teile: ReviewTeil[]; correct: number; total: number } {
+  const p = officialOrder(raw);
   const answers = ((response as { answers?: Record<string, unknown> } | null)?.answers ?? {}) as Record<string, unknown>;
   const teile = p.teile.map((t) => ({
     n: t.n,

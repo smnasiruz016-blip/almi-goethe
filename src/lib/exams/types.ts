@@ -94,7 +94,10 @@ export type TelcExamResult = {
 // TestDaF's TDN and telc's %-per-part): a single FIXED TOTAL out of 100, summed
 // from four sections (Hören 25 · Lesen 25 · Schreiben 20 · Sprechen 30), then
 // banded into a DUAL OUTCOME — the one exam that returns A2 OR B1 from the same
-// paper. There are NO per-section minimums; only the aggregate is banded.
+// paper.
+//
+// RR-482: from 1 Nov 2026 (IntTestV change, BGBl. I 2026 Nr. 306) B1 needs Sprechen at B1, one written part (Hören/Lesen or
+// Schreiben) at B1 AND the other written part at least at A2 — so the parts DO have minimums now. aggregateDtz applies that rule.
 //
 // VERIFIED (official DTZ Prüfungshandbuch, goethe.de): ≥60 → B1 · 33–59 → A2 ·
 // <33 → nicht bestanden. Written 100 min + oral 15 min.
@@ -140,7 +143,7 @@ export type DtzExamResult = {
   bandLabel: string; // "B1" | "A2" | "nicht bestanden (unter A2)"
   b1Threshold: 60;
   a2Threshold: 33;
-  noSectionMinimums: true; // the aggregate is banded; sections have no gate
+  noSectionMinimums: false; // RR-482: since 1 Nov 2026 B1 needs Sprechen B1 + one written part B1 + the other at least A2
   thresholdVerified: boolean; // true — sourced from the DTZ Prüfungshandbuch
 };
 

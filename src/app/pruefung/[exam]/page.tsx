@@ -4,7 +4,8 @@ import { ALL_EXAM_SEO, examSeoBySlug } from "@/lib/exams/seo/exams-data";
 import { examHubUrl } from "@/lib/exams/seo/urls";
 import { ExamHubPage } from "@/components/exams-seo/pages";
 
-export const revalidate = false;
+// RR-482: the page shows practice counts from the database, so it is rebuilt at most once an hour
+export const revalidate = 3600;
 export const dynamicParams = false;
 
 // Prebuild the four exam hubs (the only prebuilt routes — the rest is on-demand ISR).

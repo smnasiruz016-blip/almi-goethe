@@ -3,6 +3,10 @@ import Link from "next/link";
 import { MODULE_DEFS } from "@/lib/goethe/registry";
 import { MODULE_ORDER, MODULE_LABEL, LEVELS, LEVEL_LABEL } from "@/lib/goethe/types";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { HeroLogin } from "@/components/rr482/HeroLogin";
+import { PracticeVolume } from "@/components/rr482/PracticeVolume";
+import { PassRulesTable, FormatNotes } from "@/components/rr482/PassRules";
+import { PASS_RULES } from "@/lib/rr482/pass-rules";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
 export const revalidate = 3600;
@@ -30,7 +34,7 @@ const PROMISES = [
   {
     title: "Honest estimates, shown as ranges",
     detail:
-      "We never invent a precise score. You see each module as a points range with the 60% pass mark — because honest prep means showing the uncertainty.",
+      "We never invent a precise score. You see each module as a points range next to the pass rule of your level — because honest prep means showing the uncertainty.",
   },
   {
     title: "Original German material",
@@ -47,7 +51,8 @@ const PROMISES = [
 const PRICING_LINES = [
   "Honest AI feedback on Schreiben and Sprechen, level-aware (A1–C2)",
   "Free, auto-marked Lesen and Hören practice",
-  "A per-module points estimate with the 60% pass mark, shown as ranges",
+  "A per-module points estimate shown as a range, next to the real pass rule of your level",
+  "Whole timed Lesen and Hören Modelltests at every level, with the item counts of the exam",
   "A 4-module mock at any level: one task from each module, in exam order",
   "Original German practice material — never copied from the Goethe-Institut",
   "Try free for 48 hours, no card. Then $12/month, cancel anytime",
@@ -56,7 +61,7 @@ const PRICING_LINES = [
 const FAQ = [
   {
     q: "How is the Goethe-Zertifikat scored?",
-    a: "Each of the four modules (Lesen, Hören, Schreiben, Sprechen) is scored to a points maximum, and 60% is the pass mark. At B1 and above the modules are passed independently. AlmiGoethe estimates each module from your practice and shows it as a points range with the 60% pass mark — a practice estimate, not an official result.",
+    a: `It depends on the level. ${PASS_RULES.GOETHE_A1.exam}: ${PASS_RULES.GOETHE_A1.rule} ${PASS_RULES.GOETHE_A2.exam}: ${PASS_RULES.GOETHE_A2.rule} ${PASS_RULES.GOETHE_B1_C2.exam}: ${PASS_RULES.GOETHE_B1_C2.rule} AlmiGoethe estimates each module from your practice and shows it as a points range — a practice estimate, not an official result.`,
   },
   {
     q: "Which levels does AlmiGoethe cover?",
@@ -116,7 +121,7 @@ function ScoreMockup() {
         </ul>
         <div className="mt-4 rounded-xl border border-almi-bg-peach bg-almi-bg px-4 py-3">
           <p className="text-xs text-almi-text-muted">
-            A points range per module with the 60% pass mark — never one inflated number, and no fake overall.
+            A points range per module (B1: each module passes at 60%) — never one inflated number, and no fake overall.
           </p>
         </div>
       </div>
@@ -142,7 +147,7 @@ export default function Home() {
             </h1>
             <p className="mt-5 text-lg text-almi-text">
               Original German practice for all four modules at every CEFR level (A1–C2), with a
-              per-module points estimate and the 60% pass mark — so you know exactly what to work on next.
+              per-module points estimate next to the real pass rule of your level — so you know exactly what to work on next.
               Preparing for a specific exam instead? We also cover TestDaF, telc, DSH, the DTZ, the
               Einbürgerungstest and Austria&apos;s ÖSD — each with its own sections and task types.
             </p>
@@ -153,9 +158,7 @@ export default function Home() {
               >
                 Practise free
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral-text hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroLogin />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
               Free for 48 hours, no card. Then $12/month, cancel anytime · Lesen &amp; Hören free · Original German material, never copied
@@ -170,11 +173,13 @@ export default function Home() {
         <div className="mx-auto max-w-3xl">
           <h2 className="text-center text-3xl font-semibold text-almi-ink">An honest estimate, not a fake score</h2>
           <p className="mt-5 text-base text-almi-text">
-            The Goethe-Zertifikat scores each module to a points maximum, with 60% as the pass mark.
+            The Goethe-Zertifikat scores each module to a points maximum. From B1 to C2 each module is passed on its own
+            at 60%; at A1 you need 60 of 100 points overall, and at A2 60 overall with at least 45 written and 15 oral.
             The real exam is calibrated by the Goethe-Institut — so anyone promising you a precise
             result from practice is guessing. AlmiGoethe does the honest thing instead: we estimate each
-            module from your practice and show it as a points range with the 60% pass mark.
+            module from your practice and show it as a points range next to the pass rule of your level.
           </p>
+          <PracticeVolume />
           <p className="mt-4 text-base text-almi-text">
             One principle runs through it: <strong className="text-almi-ink">tell you the truth.</strong> Honest,
             level-aware feedback, original German material, and a clear read on what to work on next — then
@@ -201,7 +206,7 @@ export default function Home() {
                     <span className="text-xs text-almi-text-muted">{def.scoringMode === "AI" ? "AI feedback · Pro" : "Auto-marked · Free"}</span>
                   </div>
                   <p className="mt-2 flex-1 text-sm text-almi-text">{def.blurb}</p>
-                  <span className="mt-3 text-xs text-almi-text-muted">Points estimate · 60% pass mark</span>
+                  <span className="mt-3 text-xs text-almi-text-muted">Points estimate · pass rule of your level</span>
                 </li>
               );
             })}
@@ -269,6 +274,8 @@ export default function Home() {
               Practise the eight German &amp; Austrian exams →
             </Link>
           </div>
+          <PassRulesTable />
+          <FormatNotes />
         </div>
       </section>
 

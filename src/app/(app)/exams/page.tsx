@@ -2,7 +2,7 @@
 // Goethe-Zertifikat practice (which stays at /practice). Each exam is scored on its
 // own philosophy, never blended: TestDaF reports independent per-section levels (no
 // total, no pass/fail); telc B1/B2/C1 Hochschule and ÖSD B1 use a 60% per-part pass
-// mark; the DTZ bands one 100-point total into A2 or B1; DSH grades DSH-1/2/3; the
+// mark; the DTZ gives A2 or B1 (RR-482: the stricter B1 rule from 1 Nov 2026); DSH grades DSH-1/2/3; the
 // Einbürgerungstest is a straight 17-of-33 pass. The list itself comes from the
 // registry — BLURB and TAG below must stay in step with it.
 
@@ -15,15 +15,15 @@ const BLURB: Record<GermanExam, string> = {
   TESTDAF:
     "University-entry German (B2–C1). Four sections, each scored 0–20 → a TestDaF-Niveaustufe (TDN). No overall score, no pass or fail.",
   TELC_C1_HOCHSCHULE:
-    "Academic C1 for university admission. Reading, language elements, listening, writing and speaking. Pass = 60% overall and 60% in each part.",
+    "Academic C1 for university admission. Reading, language elements, listening, writing and speaking. Pass = 60% in each part (written and oral).",
   TELC_B1:
     "The B1 certificate (also called Zertifikat Deutsch) — often required for citizenship. Pass = 60% of the written part and 60% of the oral part, independently.",
   TELC_B2:
     "Upper-intermediate B2 for work and study. Confirmed section weights; the exact pass threshold is shown honestly as pending official confirmation.",
   DTZ:
-    "Deutsch-Test für Zuwanderer (A2–B1) — the integration exam, often required for citizenship. One paper scored out of 100 and banded into a level: 60+ is B1, 33–59 is A2.",
+    "Deutsch-Test für Zuwanderer (A2–B1) — the integration exam, often required for citizenship. Result A2 or B1. From 1 Nov 2026, B1 needs Sprechen at B1, one written part (Hören/Lesen or Schreiben) at B1 and the other written part at least at A2.",
   EINBUERGERUNGSTEST:
-    "The civic naturalisation test — 33 multiple-choice questions about Germany's constitution, history, institutions and society. Not a language test: you pass with 17 correct out of 33.",
+    "The civic naturalisation test — 33 multiple-choice questions about Germany's constitution, history, institutions and society. Not a language test: 17 correct out of 33 for naturalisation; 15 of 33 gives the 'Leben in Deutschland' course certificate.",
   DSH:
     "University-entry German set by each university within a national framework. Four written sections weighted 2:2:1:2, graded DSH-1 (≈B2), DSH-2 (≈C1) or DSH-3 (≈C2), plus a separate oral.",
   OESD_B1:
@@ -32,11 +32,11 @@ const BLURB: Record<GermanExam, string> = {
 
 const TAG: Record<GermanExam, string> = {
   TESTDAF: "Per-section TDN · no total",
-  TELC_C1_HOCHSCHULE: "60% overall + each part",
+  TELC_C1_HOCHSCHULE: "60% in each part",
   TELC_B1: "60% per part · citizenship",
   TELC_B2: "Threshold pending confirmation",
-  DTZ: "Dual outcome A2/B1 · /100",
-  EINBUERGERUNGSTEST: "Civic · pass 17 of 33",
+  DTZ: "A2 or B1 · new B1 rule from 1 Nov 2026",
+  EINBUERGERUNGSTEST: "Civic · 17 of 33 (15 = course line)",
   DSH: "Weighted grade · DSH-1/2/3",
   OESD_B1: "Austrian B1 · two modules",
 };
