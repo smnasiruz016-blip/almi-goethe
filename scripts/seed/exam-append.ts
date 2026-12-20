@@ -80,6 +80,7 @@ import { ITEMS as OESD_LV } from "./exams/oesd-lesen";
 import { ITEMS as OESD_HV } from "./exams/oesd-hoeren";
 import { ITEMS as OESD_SA } from "./exams/oesd-schreiben";
 import { ITEMS as OESD_SP } from "./exams/oesd-sprechen";
+import { KATALOG_SECTIONS } from "../../src/lib/rr482b/katalog-sections";
 
 const prisma = new PrismaClient();
 const DRY = process.argv.includes("--dry");
@@ -130,6 +131,9 @@ function contentOf(it: any) {
   );
 }
 
+/** RR-482 round 2: a row of the BAMF catalogue, owned by scripts/rr482/apply-katalog.ts (see main()). */
+export const ownedElsewhere = (e: { exam: string; section: string }) => e.exam === "EINBUERGERUNGSTEST" && KATALOG_SECTIONS.includes(e.section);
+
 // Refuse a reconciliation this large without an explicit human decision.
 export const MAX_DEACTIVATE_FRACTION = 0.15;
 export const MAX_DEACTIVATE_ROWS = 120;
@@ -158,7 +162,10 @@ async function main() {
     throw new Error(`Duplicate (exam,level,section,title) in seed source: ${[...new Set(dupes)].join(", ")}`);
   }
 
-  const existing = await prisma.examItem.findMany();
+  // RR-482 round 2: the official BAMF catalogue rows (Einbürgerungstest sections KATALOG / KATALOG_LAND) are written create-only by
+  // scripts/rr482/apply-katalog.ts, never by this seeder. They are left out on BOTH sides, so a deploy can neither insert, update
+  // nor deactivate them (without this, 460 rows "not in the seed source" would trip the deactivation guard on every deploy).
+  const existing = (await prisma.examItem.findMany()).filter((e) => !ownedElsewhere(e));
   const byKey = new Map(existing.map((e) => [key(e.exam, e.level, e.section, e.title), e]));
   const sourceKeySet = new Set(sourceKeys);
 
@@ -269,7 +276,7 @@ async function main() {
 /** The post-deploy check that makes the seed a claim about the SERVED bank and not
  *  just about the source file. Runs against the live database after writing. */
 async function verify() {
-  const active = await prisma.examItem.count({ where: { active: true } });
+  const active = await prisma.examItem.count({ where: { active: true, NOT: { exam: "EINBUERGERUNGSTEST", section: { in: [...KATALOG_SECTIONS] } } } });
   if (active !== ALL.length) {
     throw new Error(
       `SEED VERIFY FAILED: ${active} active rows in the database, ${ALL.length} in the seed source.\n` +

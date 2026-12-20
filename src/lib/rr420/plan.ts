@@ -8,6 +8,7 @@
  */
 import { allModelltests, buildModelltest, MT_SECONDS, MT_TOPIC, MODULE_DB, mtId, mtTaskType, mtTitle, type Level, type ModuleKey } from "./content";
 import { clipForLive, clipForText, liveKey, newKey } from "./audio";
+import { officialOrder } from "./modelltest";
 
 export type TargetRow = {
   id: string;
@@ -28,7 +29,9 @@ export type TargetRow = {
 
 export function targetRows(clipOk: (clipId: string) => boolean): TargetRow[] {
   return allModelltests().map(({ level, module, test }) => {
-    const payload = buildModelltest(level, module, test);
+    // RR-482 round 2 (owner GREEN, 20 Dec 2026): the live rows were corrected to the official order / play count; the rows this
+    // source builds are the same official form, so a re-run of the write finds them "already" there and can never bring the old form back.
+    const payload = officialOrder(buildModelltest(level, module, test));
     const failed: string[] = [];
     if (module === "hoeren")
       payload.teile.forEach((t) => t.texts.forEach((x, xi) => {

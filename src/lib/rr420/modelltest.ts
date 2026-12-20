@@ -11,8 +11,9 @@ import { fixTeile } from "@/lib/rr482/official";
 
 /**
  * RR-482 · the live rows of 15 Modelltests carry a format error (B2 Lesen Teil 2/3 swapped; B2 Hören Teil 2 and A2 Hören Teil 2 with
- * the wrong play count). Until the owner's GREEN corrects the rows, every reader puts the Teile in the official order and play count
- * (item ids stay, so stored answers still match). A correct payload passes through unchanged.
+ * the wrong play count). Every reader puts the Teile in the official order and play count (item ids stay, so stored answers still match).
+ * RR-482 round 2 (owner GREEN, 20 Dec 2026): the 15 stored rows were corrected in the database (scripts/rr482/fix-modelltest-format.ts) and
+ * the RR-420 row builder now builds the official form, so a correct payload passes through unchanged and this stays as a guard.
  */
 export function officialOrder(p: MtPayload): MtPayload {
   return { ...p, teile: fixTeile(p.level, p.module, p.teile) };
