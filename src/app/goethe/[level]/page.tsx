@@ -5,7 +5,8 @@ import { levelHubUrl } from "@/lib/goethe/seo/urls";
 import { buildMetadata } from "@/lib/goethe/seo/meta";
 import { LevelHub } from "@/components/goethe-seo/pages-level";
 
-export const revalidate = false;
+// RR-482: the page shows practice counts from the database, so it is rebuilt at most once an hour
+export const revalidate = 3600;
 export const dynamicParams = false;
 
 // Prebuild the six level hubs; everything below them is on-demand ISR.

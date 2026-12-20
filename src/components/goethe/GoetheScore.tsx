@@ -6,6 +6,7 @@
 
 import type { ModuleScore } from "@/lib/goethe/types";
 import { VERDICT_LABEL } from "@/lib/goethe/goethe-scale";
+import { goetheIsModular, goethePassRule } from "@/lib/rr482/pass-rules";
 
 const VERDICT_CLASS: Record<NonNullable<ModuleScore>["verdict"], string> = {
   passed: "bg-almi-teal/15 text-almi-ink",
@@ -16,9 +17,12 @@ const VERDICT_CLASS: Record<NonNullable<ModuleScore>["verdict"], string> = {
 export function GoetheScore({
   label,
   score,
+  level,
 }: {
   label: string;
   score: ModuleScore;
+  /** RR-482: at A1 and A2 the 60% line of one module is a guide only; the exam is passed on the overall total */
+  level?: string;
 }) {
   if (!score) {
     return (
@@ -37,8 +41,11 @@ export function GoetheScore({
         </span>
       </div>
       <p className="mt-1 text-sm text-almi-text">
-        {VERDICT_LABEL[score.verdict]} · pass mark {score.passThreshold} / {score.maxPoints} (60%)
+        {VERDICT_LABEL[score.verdict]} · {level && !goetheIsModular(level) ? "60% guide line" : "pass mark"} {score.passThreshold} / {score.maxPoints} (60%)
       </p>
+      {level && !goetheIsModular(level) && (
+        <p className="mt-1 text-xs text-almi-text" data-testid="overall-rule">{level}: {goethePassRule(level).rule}</p>
+      )}
       <p className="mt-1 text-xs text-almi-text-muted">
         Estimated {score.percent}% in this practice run — a range, not an official result.
       </p>

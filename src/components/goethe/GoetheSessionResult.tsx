@@ -32,14 +32,15 @@ export function GoetheSessionResult({
         <h1 className="mt-1 text-2xl font-semibold text-almi-ink">Your practice estimates</h1>
         <p className="mt-1 text-sm text-almi-text-muted">{LEVEL_LABEL[session.level]}</p>
         <p className="mt-2 text-sm text-almi-text">
-          Each module is estimated on its own points scale with a 60% pass mark. The Goethe-Zertifikat
-          reports each module separately — there is no overall score, so we don&apos;t invent one.
+          Each module is estimated on its own points scale. From B1 to C2 each module is passed on its own at 60%; at A1
+          the pass rule is 60 of 100 points overall, and at A2 60 overall with at least 45 written and 15 oral. We don&apos;t
+          invent an overall score from a practice run.
         </p>
       </header>
 
       <div className="space-y-3">
         {touched.map((m) => (
-          <GoetheScore key={m} label={MODULE_LABEL[m]} score={estimates[m]} />
+          <GoetheScore key={m} label={MODULE_LABEL[m]} score={estimates[m]} level={session.level} />
         ))}
       </div>
 
@@ -49,8 +50,8 @@ export function GoetheSessionResult({
             {onTrack} of {touched.length} modules on track to pass in this run
           </p>
           <p className="mt-1 text-sm text-almi-text">
-            At B1 and above each module is passed independently at 60%, so use the per-module estimates
-            to see where to focus next. Confirm the level and result you need with the Goethe-Institut,
+            From B1 to C2 each module is passed independently at 60%; at A1 and A2 the result is the overall total, so a
+            module at 60% is a guide there. Use the per-module estimates to see where to focus next. Confirm the level and result you need with the Goethe-Institut,
             your university, or the relevant German authority.
           </p>
         </div>

@@ -76,7 +76,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "A written exam (Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck) plus a separate Mündlicher Ausdruck (oral). It is modular: the written and oral parts can be sat and passed separately.",
     scoring:
-      "Marked as a percentage. You pass when you reach 60% overall and 60% in each part (written and oral). It certifies C1 and is accepted for admission to German-taught degree programmes.",
+      "Marked as a percentage. You must reach 60% in each part (written and oral). It certifies C1 and is accepted for admission to German-taught degree programmes.",
     usedFor:
       "telc Deutsch C1 Hochschule is designed specifically for university admission at C1. Confirm your programme accepts it and the exact level it requires.",
     officialUrl: "https://www.telc.net/en/",
@@ -95,7 +95,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
-      "Marked as a percentage, per part. We estimate against a transparent 60% pass line so you can gauge where you stand.",
+      "Marked as a percentage, per part: telc asks for 60% in each part. We estimate against that 60% line so you can gauge where you stand.",
     scoringNote:
       "We have not independently verified telc's exact official B2 pass thresholds, so our estimate is guidance, not an official telc result — confirm the real pass requirement with telc.",
     usedFor:
@@ -116,7 +116,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
-      "Marked as a percentage; you pass the written and the oral part at 60% each. telc Deutsch B1 corresponds to the 'Zertifikat Deutsch' level.",
+      "Marked out of 300 points: you pass with at least 180 of 300, at least 135 of 225 in the written part and at least 45 of 75 in the oral part (60% in each part). telc Deutsch B1 corresponds to the 'Zertifikat Deutsch' level.",
     usedFor:
       "B1 is the German level generally required for German citizenship (naturalisation) and is common on skilled-work routes. Confirm the current requirement with the relevant authority.",
     officialUrl: "https://www.telc.net/en/",
@@ -135,7 +135,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "One exam with a written part (Hören, Lesen, Schreiben) and an oral part (Sprechen). There is no separate Sprachbausteine section; grammar is embedded in the reading.",
     scoring:
-      "One result out of 100 points, summed across the sections (Hören 25, Lesen 25, Schreiben 20, Sprechen 30) and banded into a level: 60 or more certifies B1, 33–59 certifies A2, and below 33 is not passed. There are no per-section minimums — the level is read from the total.",
+      "The result is a level, A2 or B1; below A2 there is no certificate. From 1 Nov 2026, B1 needs Sprechen at B1, one written part (Hören/Lesen or Schreiben) at B1 AND the other written part at least at A2. AlmiGoethe practice estimates each section; the official point split per part is set by the exam provider.",
     usedFor:
       "The DTZ closes the state integration course and is the German proof commonly accepted for naturalisation (which generally requires B1). Confirm the current requirement with the relevant authority.",
     officialUrl: "https://www.bamf.de/",
@@ -154,7 +154,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "33 four-option multiple-choice questions in 60 minutes: 30 from the general federal catalogue plus 3 about your Bundesland. All questions are about Germany — its Grundgesetz, history, institutions and everyday rights and duties.",
     scoring:
-      "You pass with 17 or more correct answers out of 33. There is no level and no grade — it is a straightforward pass or fail on the number correct.",
+      "You need 17 or more correct answers out of 33 for naturalisation. After the Orientierungskurs, 15 of 33 gives the 'Leben in Deutschland' course certificate. There is no level and no grade — only the number correct.",
     usedFor:
       "The Einbürgerungstest is a standard requirement for German naturalisation (usually alongside a B1 language proof such as the DTZ or telc B1). Confirm the current requirement with the relevant authority.",
     officialUrl: "https://www.bamf.de/",
@@ -173,7 +173,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "A written exam with four sections — Hörverstehen, Leseverstehen, wissenschaftssprachliche Strukturen and Textproduktion — plus a separate oral. The framework is set nationally by the HRK, but each university writes its own tasks and sets its own item counts, so formats vary by institution.",
     scoring:
-      "The four written sections are weighted 2:2:1:2 into one percentage and graded: 57–66% is DSH-1 (≈B2), 67–81% is DSH-2 (≈C1), 82%+ is DSH-3 (≈C2); below 57% is not passed. Some universities also require a minimum in each part — confirm with your university.",
+      "The four written sections are weighted 2:2:1:2 into one percentage. Written AND oral each at least 57% gives DSH-1 (57%); DSH-2 needs 67% (full admission) and DSH-3 82%; below 57% is not passed. Each university sets its own exam within this framework — confirm with your university.",
     scoringNote:
       "DSH is decentralised: task formats and item counts are set by each university within the HRK framework, so this practice reflects the national task-types and weighting, not one university's exact paper.",
     usedFor:
@@ -194,7 +194,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     format:
       "Two modules that are certified separately: a written module (Lesen, Hören, Schreiben) and an oral module (Sprechen). You can sit each on its own; passing both within a year at the same centre gives the full certificate. Content is Austrian everyday life.",
     scoring:
-      "Each module is marked as a percentage and passed at about 60%, independently of the other. This is scored the same way as the telc percentage engines; the exact ÖSD point scheme is set by the exam centre.",
+      "Each module is passed on its own at 60 of 100 points, and a module can be repeated any number of times. (ÖSD Zertifikat C2 differs: from 1 Aug 2026 four modules of 40 points, each passed at 24 of 40.)",
     scoringNote:
       "We estimate against ÖSD's roughly 60% pass line so you can gauge where you stand; the exact official point scheme is set by ÖSD — confirm the real requirement with the exam centre.",
     usedFor:

@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     template: "%s · AlmiGoethe",
   },
   description:
-    "Practise the Goethe-Zertifikat German exams at all six CEFR levels (A1–C2) — Lesen, Hören, Schreiben and Sprechen — with honest per-module points estimates (60% pass mark) and AI feedback. Original German material, never copied from the Goethe-Institut. Part of the AlmiWorld family.",
+    "Practise the Goethe-Zertifikat German exams at all six CEFR levels (A1–C2) — Lesen, Hören, Schreiben and Sprechen — with honest per-module points estimates next to the real pass rule of each level, and AI feedback. Original German material, never copied from the Goethe-Institut. Part of the AlmiWorld family.",
   applicationName: "AlmiGoethe",
   authors: [{ name: "AlmiWorld" }],
   keywords: ["Goethe-Zertifikat", "Goethe exam", "German exam practice", "Goethe A1", "Goethe A2", "Goethe B1", "Goethe B2", "Goethe C1", "Goethe C2", "Lesen", "Hören", "Schreiben", "Sprechen", "CEFR", "learn German", "AlmiGoethe", "AlmiWorld"],
   openGraph: {
     title: "AlmiGoethe — honest Goethe-Zertifikat practice (A1–C2)",
-    description: "Original German practice with a per-module points estimate and the 60% pass mark, honest AI feedback, all six CEFR levels.",
+    description: "Original German practice with a per-module points estimate next to the real pass rule of each level, honest AI feedback, all six CEFR levels.",
     url: SITE_URL,
     siteName: "AlmiGoethe",
     type: "website",

@@ -5,12 +5,35 @@
 // route and played as often as that Teil allows in the exam (its heading says "einmal" or "zweimal"). Answers post as
 // { answers: { "t1-1": "a", … } } to the same submit route as every other objective task.
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useModuleClock, savedAnswers, saveAnswers, clearAnswers, fmtClock } from "@/components/rr482/module-clock";
 import { useRouter } from "next/navigation";
 import type { ClientItem, ClientModelltest, ClientTeil } from "@/lib/rr420/modelltest";
 
 const BOX = "rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 sm:p-5";
 const RF_LABEL: Record<string, string> = { R: "richtig", F: "falsch" };
+
+// RR-482: a Teil's spoken instruction (the pack mocks). It can be replayed; it does not use up a play of the recording.
+function IntroAudio({ attemptId, teil }: { attemptId: string; teil: number }) {
+  const [state, setState] = useState<"idle" | "playing" | "error">("idle");
+  async function play() {
+    try {
+      const res = await fetch(`/api/goethe/audio/${attemptId}?teil=${teil}&intro=1`);
+      if (!res.ok) throw new Error("audio");
+      const a = new Audio(URL.createObjectURL(await res.blob()));
+      a.onended = () => setState("idle");
+      await a.play();
+      setState("playing");
+    } catch {
+      setState("error");
+    }
+  }
+  return (
+    <button type="button" onClick={play} disabled={state === "playing"} data-testid={`intro-${teil}`} className="mt-2 inline-flex min-h-[36px] items-center rounded-full border border-almi-teal/50 px-3 text-xs font-semibold text-almi-ink disabled:opacity-50">
+      {state === "playing" ? "Instruction playing…" : state === "error" ? "Instruction audio could not load" : "▶ Hear the instruction"}
+    </button>
+  );
+}
 
 function Audio1({ attemptId, teil, text, plays }: { attemptId: string; teil: number; text: number; plays: number }) {
   const [left, setLeft] = useState(plays);
@@ -96,6 +119,8 @@ function Teil({ t, attemptId, hoeren, answers, set }: { t: ClientTeil; attemptId
       <h2 id={`teil-${t.n}`} className="text-base font-semibold text-almi-ink" lang="de">{t.head}</h2>
       {t.thema && <p className="mt-2 text-sm text-almi-text" lang="de">{t.thema}</p>}
       {t.anweisung && <p className="mt-2 text-sm italic text-almi-text" lang="de">{t.anweisung}</p>}
+      {hoeren && t.intro && <IntroAudio attemptId={attemptId} teil={t.n} />}
+      {hoeren && t.readSeconds ? <p className="mt-1 text-xs text-almi-text-muted">In the exam you get {t.readSeconds} seconds to read the items before the recording starts.</p> : null}
       {t.frage && <p className="mt-2 text-sm font-semibold text-almi-ink" lang="de">{t.frage}</p>}
       {t.personen && <p className="mt-2 text-xs text-almi-text-muted" lang="de">{t.personen.split("|").map((s) => s.trim()).join(" · ")}</p>}
       <div className="mt-4 space-y-4">
@@ -132,45 +157,89 @@ function Teil({ t, attemptId, hoeren, answers, set }: { t: ClientTeil; attemptId
   );
 }
 
-export function ModelltestComposer({ attemptId, payload }: { attemptId: string; payload: ClientModelltest }) {
+/**
+ * RR-482 countdown standard: the deadline is the attempt's start (server time) + the module's official time, so it survives a
+ * reload; the answers are kept on this device on every change, so a reload keeps them too; at zero the module ends and is
+ * submitted; and when the time ran out while the learner was away, an ask-first screen comes up instead of a silent submit.
+ */
+export function ModelltestComposer({ attemptId, payload, deadline, serverNow, restartAction }: { attemptId: string; payload: ClientModelltest; deadline?: number | null; serverNow?: number; restartAction?: () => void }) {
   const router = useRouter();
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [loaded, setLoaded] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [timeUp, setTimeUp] = useState(false);
   const startedAt = useState(() => Date.now())[0];
   const total = payload.teile.reduce((n, t) => n + t.items.length, 0);
   const done = Object.values(answers).filter(Boolean).length;
-  const set = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }));
+  const set = (id: string, v: string) => setAnswers((a) => { const next = { ...a, [id]: v }; saveAnswers(attemptId, next); return next; });
+  useEffect(() => { setAnswers(savedAnswers(attemptId)); setLoaded(true); }, [attemptId]);
+  const clock = useModuleClock(deadline ?? null, serverNow);
+  const awayExpired = loaded && clock.expiredOnArrival;
 
-  async function submit() {
+  const submit = useCallback(async (why?: "time") => {
     setBusy(true);
     setError(null);
+    if (why === "time") setTimeUp(true);
     try {
       const res = await fetch("/api/goethe/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ attemptId, response: { answers }, timeSpentSeconds: Math.round((Date.now() - startedAt) / 1000) }),
+        body: JSON.stringify({ attemptId, response: { answers: savedAnswers(attemptId) }, timeSpentSeconds: Math.round((Date.now() - startedAt) / 1000) }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) { setError(data.error ?? "Something went wrong. Try again."); setBusy(false); return; }
+      clearAnswers(attemptId);
       router.refresh();
     } catch {
       setError("Network error. Try again.");
       setBusy(false);
     }
+  }, [attemptId, router, startedAt]);
+
+  // the module ends at zero (only while the learner is here; time that ran out while away asks first, below)
+  const autoSubmitted = useRef(false);
+  useEffect(() => {
+    if (loaded && clock.reachedZero && !clock.expiredOnArrival && !autoSubmitted.current) { autoSubmitted.current = true; void submit("time"); }
+  }, [loaded, clock.reachedZero, clock.expiredOnArrival, submit]);
+
+  if (awayExpired && !busy) {
+    return (
+      <div className="space-y-4 rounded-2xl border border-almi-coral/40 bg-almi-coral/5 p-5" data-testid="time-ran-out">
+        <h2 className="text-lg font-semibold text-almi-ink">The time for this module ran out while you were away</h2>
+        <p className="text-sm text-almi-text">
+          In the exam, the module ends when the time is up. You answered {done} of {total} items on this device before you left. What would you like to do?
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <button type="button" onClick={() => void submit()} data-testid="submit-saved" className="inline-flex min-h-[44px] items-center rounded-full bg-almi-coral px-5 text-sm font-semibold text-almi-ink">Submit these {done} answers</button>
+          {restartAction && (
+            <form action={restartAction}>
+              <button type="submit" data-testid="start-new" className="inline-flex min-h-[44px] items-center rounded-full border border-almi-ink/20 bg-almi-paper px-5 text-sm font-semibold text-almi-ink">Start this test again</button>
+            </form>
+          )}
+        </div>
+      </div>
+    );
   }
 
   return (
     <div className="space-y-5" data-testid="modelltest">
+      {clock.left !== null && (
+        <div className="sticky top-0 z-10 flex items-center justify-between rounded-xl border border-almi-bg-peach bg-almi-paper/95 px-4 py-2 backdrop-blur" data-testid="module-clock">
+          <span className="text-xs text-almi-text-muted">Time left in this module (the official time{payload.module === "hoeren" ? ", including the answer transfer" : ""})</span>
+          <span className={`font-mono text-lg font-semibold ${clock.left < 300 ? "text-almi-coral-text" : "text-almi-ink"}`}>{fmtClock(clock.left)}</span>
+        </div>
+      )}
+      {timeUp && <p className="rounded-xl bg-almi-coral/10 px-4 py-2 text-sm text-almi-ink">Time is up: the module has ended and your answers are being submitted.</p>}
       <p className="text-sm text-almi-text">
-        {payload.teile.length} Teile · {total} items · one point per item. Your answers are checked after you submit; then you see the
-        right answer and why.
+        {payload.teile.length} Teile · {total} items · one point per item. You can change any answer until you submit; it is kept on this device if you reload. Your answers are checked after you
+        submit; then you see the right answer and why.
       </p>
       {payload.teile.map((t) => (
         <Teil key={t.n} t={t} attemptId={attemptId} hoeren={payload.module === "hoeren"} answers={answers} set={set} />
       ))}
       <div className="sticky bottom-0 flex flex-wrap items-center gap-3 rounded-2xl border border-almi-bg-peach bg-almi-paper/95 p-4 backdrop-blur">
-        <button type="button" onClick={submit} disabled={busy} data-testid="submit-modelltest" className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60">
+        <button type="button" onClick={() => void submit()} disabled={busy} data-testid="submit-modelltest" className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60">
           {busy ? "Checking…" : "Submit answers"}
         </button>
         <span className="text-sm text-almi-text-muted">{done} of {total} answered</span>

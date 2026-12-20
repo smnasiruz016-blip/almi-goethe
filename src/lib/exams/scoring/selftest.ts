@@ -124,8 +124,9 @@ const dtzPerfect = aggregateDtz("DTZ", "DTZ", [
 ]);
 check("DTZ all-perfect totals 100", dtzPerfect.totalPoints === 100);
 check("DTZ all-perfect → B1", dtzPerfect.band === "B1");
-check("DTZ has no per-section minimums", dtzPerfect.noSectionMinimums === true);
-check("DTZ threshold verified (sourced)", dtzPerfect.thresholdVerified === true);
+check("DTZ parts have minimums since 1 Nov 2026", dtzPerfect.noSectionMinimums === false);
+const dtzNoSpeak = aggregateDtz("DTZ", "DTZ", [scoreDtzSection("HOERVERSTEHEN", 1), scoreDtzSection("LESEVERSTEHEN", 1), scoreDtzSection("SCHRIFTLICHER_AUSDRUCK", 1), scoreDtzSection("SPRECHEN", 0.4)]);
+check("DTZ: 82/100 but Sprechen only A2 → not B1 (rule from 1 Nov 2026)", dtzNoSpeak.band === "A2");
 
 console.log("\nEinbürgerungstest — verified count-based pass/fail (33 questions, pass ≥17):");
 check("Einb 17/33 → bestanden", countToEinbVerdict(17) === "bestanden");

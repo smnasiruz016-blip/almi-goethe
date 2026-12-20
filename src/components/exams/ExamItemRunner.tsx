@@ -539,10 +539,10 @@ function ExamResult({
           </p>
           <p className="mt-1 text-sm text-almi-text">Estimated points from this section toward the 100 total.</p>
           <p className="mt-4 rounded-xl bg-almi-paper px-4 py-3 text-sm text-almi-text">
-            The DTZ gives <span className="font-semibold text-almi-ink">one result out of 100</span>, summed
-            across all four sections and read as a <span className="font-semibold text-almi-ink">level</span>:
-            60 or more is B1, 33–59 is A2. There are no per-section minimums, so your level comes from the
-            full exam, not this one section. This is a practice estimate.
+            The DTZ result is a <span className="font-semibold text-almi-ink">level, A2 or B1</span>. From 1 Nov 2026,
+            B1 needs <span className="font-semibold text-almi-ink">Sprechen at B1, one written part (Hören/Lesen or Schreiben) at B1
+            and the other written part at least at A2</span>. Your level comes from the full exam, not this one section. This is a
+            practice estimate.
           </p>
         </div>
       )}
@@ -557,7 +557,8 @@ function ExamResult({
           </p>
           <p className="mt-4 rounded-xl bg-almi-paper px-4 py-3 text-sm text-almi-text">
             The real Einbürgerungstest is <span className="font-semibold text-almi-ink">33 questions</span>,
-            and you pass with <span className="font-semibold text-almi-ink">{e.passMark} correct</span>. This
+            and you need <span className="font-semibold text-almi-ink">{e.passMark} correct</span> for naturalisation (15 of 33 gives the
+            &apos;Leben in Deutschland&apos; course certificate). This
             is practice for one domain — it isn&apos;t a pass or fail on its own; the verdict comes from the
             full 33-question test.
           </p>
@@ -590,8 +591,8 @@ function ExamResult({
           </p>
           <p className="mt-4 rounded-xl bg-almi-paper px-4 py-3 text-sm text-almi-text">
             ÖSD ZDÖ B1 has <span className="font-semibold text-almi-ink">two modules certified separately</span>:
-            the written module (Lesen · Hören · Schreiben) and the oral module (Sprechen), each passed at about
-            60%. This is a practice estimate for one section — the exact ÖSD point scheme is set by the centre.
+            the written module (Lesen · Hören · Schreiben) and the oral module (Sprechen), each passed at 60 of
+            100 points. This is a practice estimate for one section, not an ÖSD result.
           </p>
         </div>
       )}

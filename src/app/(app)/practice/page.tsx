@@ -39,7 +39,7 @@ export default async function PracticePage() {
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Lesen and Hören are auto-marked and free to practise. Schreiben and Sprechen are graded with
           honest AI feedback against the official Goethe criteria. Each module is estimated as a points
-          range with a 60% pass mark — a practice estimate, never an official score.
+          range (B1–C2: each module passes at 60%; A1: 60 of 100 overall; A2: 60 overall, at least 45 written and 15 oral) — a practice estimate, never an official score.
         </p>
         {user.targetLevel ? (
           <p className="mt-3 inline-flex rounded-full bg-almi-coral/10 px-3 py-1 text-sm font-semibold text-almi-coral-text">

@@ -3,7 +3,8 @@
 // The Goethe-Zertifikat scores each MODULE (Lesen, Hören, Schreiben, Sprechen) to
 // a points maximum, and a result of 60% is the pass mark. The pass MODEL differs
 // by level:
-//   • A1 / A2   — more holistic (historically a single overall result).
+//   • A1 / A2   — NOT modular (RR-482, from the 2026-12 specs): A1 is passed with 60/100 overall; A2 with 60 overall AND
+//                 ≥45 written AND ≥15 oral. A per-module 60% line is shown there only as a guide (src/lib/rr482/pass-rules.ts).
 //   • B1–C2     — MODULAR: each module is passed independently at 60%, and can be
 //                 booked / retaken on its own.
 // AlmiGoethe scores per module either way and reports an honest practice estimate;

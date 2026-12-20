@@ -1,6 +1,6 @@
 // DTZ scoring — Deutsch-Test für Zuwanderer. The engines' THIRD philosophy.
 //
-// VERIFIED (official DTZ Prüfungshandbuch, goethe.de):
+// RR-482: the B1 rule changed on 1 Nov 2026 (see dtzBandFromParts). Before that, per the DTZ Prüfungshandbuch:
 //   • ONE fixed total out of 100 = Hören 25 + Lesen 25 + Schreiben 20 + Sprechen 30.
 //   • Written and oral simply SUM into that 100 — no extra weighting beyond those
 //     point allocations, and NO per-section minimums.
@@ -79,8 +79,24 @@ export function scoreDtzSection(section: DtzSection, fraction: number): DtzSecti
   };
 }
 
-/** Aggregate a full DTZ mock: SUM the section points into one /100 total, then band
- *  it. This is the only function that produces a DTZ verdict, and it is a LEVEL. */
+/** RR-482 · the level of one PART, from its share of points (practice proxy: the same 60 % / 33 % lines the total uses; the
+ *  official point split per part is set by the provider and is not published in the specs). */
+export function partLevel(points: number, max: number): DtzBand {
+  const f = max > 0 ? points / max : 0;
+  return f >= DTZ_B1_THRESHOLD / 100 ? "B1" : f >= DTZ_A2_THRESHOLD / 100 ? "A2" : "nicht-bestanden";
+}
+
+/** RR-482 · the rule in force from 1 Nov 2026: B1 needs Sprechen B1 + one written part (Hören/Lesen or Schreiben) B1 + the other
+ *  written part at least A2. Otherwise A2 when the total reaches the A2 line; below that, no certificate. */
+export function dtzBandFromParts(p: { hoerenLesen: DtzBand; schreiben: DtzBand; sprechen: DtzBand }, totalPoints: number): DtzBand {
+  const atLeastA2 = (b: DtzBand) => b !== "nicht-bestanden";
+  const b1 = p.sprechen === "B1" && ((p.hoerenLesen === "B1" && atLeastA2(p.schreiben)) || (p.schreiben === "B1" && atLeastA2(p.hoerenLesen)));
+  if (b1) return "B1";
+  return pointsToDtzBand(Math.min(totalPoints, DTZ_B1_THRESHOLD - 1));
+}
+
+/** Aggregate a full DTZ mock: the parts' levels decide B1 (rule from 1 Nov 2026); the total decides A2 or below.
+ *  This is the only function that produces a DTZ verdict, and it is a LEVEL. */
 export function aggregateDtz(
   exam: GermanExam,
   displayName: string,
@@ -91,7 +107,15 @@ export function aggregateDtz(
     0,
     DTZ_EXAM_MAX,
   );
-  const band = pointsToDtzBand(totalPoints);
+  const pts = (s: DtzSection) => sections.filter((x) => x.section === s).reduce((n, x) => n + x.centerPoints, 0);
+  const band = dtzBandFromParts(
+    {
+      hoerenLesen: partLevel(pts("HOERVERSTEHEN") + pts("LESEVERSTEHEN"), DTZ_SECTION_MAX.HOERVERSTEHEN + DTZ_SECTION_MAX.LESEVERSTEHEN),
+      schreiben: partLevel(pts("SCHRIFTLICHER_AUSDRUCK"), DTZ_SECTION_MAX.SCHRIFTLICHER_AUSDRUCK),
+      sprechen: partLevel(pts("SPRECHEN"), DTZ_SECTION_MAX.SPRECHEN),
+    },
+    totalPoints,
+  );
   return {
     exam,
     displayName,
@@ -102,8 +126,8 @@ export function aggregateDtz(
     bandLabel: DTZ_BAND_LABEL[band],
     b1Threshold: DTZ_B1_THRESHOLD,
     a2Threshold: DTZ_A2_THRESHOLD,
-    noSectionMinimums: true,
-    thresholdVerified: true, // sourced from the DTZ Prüfungshandbuch
+    noSectionMinimums: false,
+    thresholdVerified: false, // RR-482: the part rule is in force from 1 Nov 2026; the per-part point lines are a practice proxy
   };
 }
 

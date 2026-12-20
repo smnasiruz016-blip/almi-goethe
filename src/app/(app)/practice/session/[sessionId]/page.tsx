@@ -4,7 +4,7 @@
 
 import { notFound, redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth";
-import { getSessionView, advanceSession, startSession } from "@/lib/goethe/session";
+import { getSessionView, advanceSession, startSession, startModelltest } from "@/lib/goethe/session";
 import { hasPracticeAccess } from "@/lib/billing/free-access";
 import { MODULE_DEFS } from "@/lib/goethe/registry";
 import { GoetheComposer } from "@/components/goethe/composer-map";
@@ -124,6 +124,14 @@ export default async function SessionPage({
     );
   }
 
+  const itemId = current.item.id;
+  async function restartModelltest() {
+    "use server";
+    const u = await requireUser();
+    const id = await startModelltest({ userId: u.id, itemId });
+    redirect(id ? `/practice/session/${id}` : "/practice/modelltests");
+  }
+
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       {mockPlanSteps.length > 0 && (
@@ -136,7 +144,14 @@ export default async function SessionPage({
         <h1 className="mt-1 text-2xl font-semibold text-almi-ink">{current.item.title}</h1>
       </header>
       {isModelltest(current.item.payload) ? (
-        <ModelltestComposer attemptId={current.id} payload={sanitizePayload(current.module, current.item.payload) as ClientModelltest} />
+        <ModelltestComposer
+          attemptId={current.id}
+          payload={sanitizePayload(current.module, current.item.payload) as ClientModelltest}
+          // RR-482: the module's official time runs from the attempt's start (server time), so it survives a reload
+          deadline={current.item.timeLimitSeconds > 0 ? current.startedAt.getTime() + current.item.timeLimitSeconds * 1000 : null}
+          serverNow={Date.now()}
+          restartAction={restartModelltest}
+        />
       ) : (
       <GoetheComposer
         attemptId={current.id}
