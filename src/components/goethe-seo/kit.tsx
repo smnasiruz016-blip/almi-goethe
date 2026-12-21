@@ -15,7 +15,7 @@ export const FAMILY = {
 };
 
 export function SeoShell({ children }: { children: React.ReactNode }) {
-  return <main className="mx-auto max-w-3xl px-4 py-10 sm:py-14">{children}</main>;
+  return <main className="mx-auto w-full max-w-3xl px-4 py-10 sm:py-14">{children}</main>;
 }
 
 export function Breadcrumb({ trail }: { trail: { label: string; href?: string }[] }) {

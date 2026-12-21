@@ -19,7 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<{ exam: str
   if (!e) return {};
   return buildExamMetadata({
     title: `${e.name} — format, scoring and what it's for`,
-    description: `${e.tagline} Free original ${e.name} practice with honest per-section feedback.`,
+    // RR-495: the Einbürgerungstest questions are the official BAMF catalogue, not original
+    description:
+      e.exam === "EINBUERGERUNGSTEST"
+        ? `${e.tagline} Practise the official BAMF catalogue questions and a timed 33-question test.`
+        : `${e.tagline} Free original ${e.name} practice with honest per-section feedback.`,
     path: examHubUrl(e.exam),
   });
 }

@@ -21,7 +21,7 @@ export default async function EinbuergerungstestPage({ searchParams }: { searchP
         <p>
           The test has <span className="font-semibold text-almi-ink">{TEST_QUESTIONS} questions ({TEST_GENERAL} general + {TEST_LAND} about your Land)</span> and lasts{" "}
           <span className="font-semibold text-almi-ink">{TEST_MINUTES} minutes</span>. Each question has four answers; one is right. You need{" "}
-          <span className="font-semibold text-almi-ink">{PASS_NATURALISATION} of {TEST_QUESTIONS}</span> for naturalisation; {PASS_COURSE} of {TEST_QUESTIONS} pass the
+          <span className="font-semibold text-almi-ink">{`${PASS_NATURALISATION} of ${TEST_QUESTIONS}`}</span>{` for naturalisation; ${PASS_COURSE} of ${TEST_QUESTIONS} pass the `}
           &ldquo;Leben in Deutschland&rdquo; test at the end of the Orientierungskurs.
         </p>
         <p className="mt-2">
@@ -52,10 +52,11 @@ export default async function EinbuergerungstestPage({ searchParams }: { searchP
             <p className="text-sm text-almi-text">The official catalogue is being loaded. Please come back soon.</p>
           ) : (
             <>
-              <p className="text-sm text-almi-text">{counts.general} general questions + {counts.land} questions for {BUNDESLAENDER[land].name}.</p>
+              {/* RR-495: one string per sentence, so no space between a number and the next word can be lost */}
+              <p className="text-sm text-almi-text">{`${counts.general} general questions + ${counts.land} questions for ${BUNDESLAENDER[land].name}.`}</p>
               {counts.land < 10 && (
                 <p className="text-xs text-almi-text-muted">
-                  {10 - counts.land} of the Land&rsquo;s questions (the map question) is not shown yet: its map is not switched on yet.
+                  {`${10 - counts.land} of the 10 questions for ${BUNDESLAENDER[land].name} ${10 - counts.land === 1 ? "is" : "are"} not shown yet.`}
                 </p>
               )}
               <div className="flex flex-wrap gap-3">

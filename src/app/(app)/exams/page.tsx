@@ -80,7 +80,8 @@ export default async function ExamsPage() {
 
       <p className="text-xs text-almi-text-muted">
         Every task is original to AlmiGoethe — never copied or derived from TestDaF, telc, g.a.s.t. or
-        TestDaF-Institut material. Results are practice estimates, not official results. Confirm the
+        TestDaF-Institut material — except the Einbürgerungstest catalogue, which is the BAMF&apos;s official list of
+        questions. Results are practice estimates, not official results. Confirm the
         level and result you need with the exam provider, your university or the relevant German
         authority.
       </p>

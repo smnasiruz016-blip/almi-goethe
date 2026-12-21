@@ -2,18 +2,24 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
+import { practiceCounts } from "@/lib/rr482/counts";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
+// RR-495: the metadata is the same for every visitor (static), so it names neither the free 48 hours nor a count that could go stale
 export const metadata: Metadata = {
-  title: "Pricing — try free for 48 hours, no card",
+  title: "Pricing — AlmiGoethe Pro, $12/month, cancel anytime",
   description:
-    "AlmiGoethe Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, 60 whole Lesen and Hören Modelltests, and CEFR-level estimates across A1–C2.",
+    "AlmiGoethe Pro — $12/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, whole timed Lesen and Hören Modelltests at every level, and CEFR-level estimates across A1–C2.",
 };
 
-const FEATURES = [
+// RR-495: the number of whole tests is counted from the database (active rows), never typed in
+const testsLine = (n: number | null) =>
+  n ? `${n} whole Lesen and Hören practice tests (Modelltests) plus a 4-module mock` : "Whole Lesen and Hören practice tests (Modelltests) at every level plus a 4-module mock";
+
+const FEATURES = (tests: number | null) => [
   "Honest AI feedback on Schreiben and Sprechen",
-  "60 whole Lesen and Hören practice tests (Modelltests) plus a 4-module mock",
+  testsLine(tests),
   "CEFR-level estimates (A1–C2), shown as bands (never a fabricated overall)",
   "Adaptive practice that adjusts to your level",
   "Original material — never copied from Goethe",
@@ -28,6 +34,7 @@ export default async function PricingPage({
   const user = await getCurrentUser();
   const params = await searchParams;
   const billingLive = isBillingEnabled();
+  const counts = await practiceCounts();
 
   return (
     <div className="flex flex-1 flex-col bg-almi-bg">
@@ -58,7 +65,7 @@ export default async function PricingPage({
             price="$12"
             period="/month"
             blurb="One subscription. Cancel anytime."
-            features={FEATURES}
+            features={FEATURES(counts?.testsTotal ?? null)}
             plan="monthly"
             isLoggedIn={Boolean(user)}
             billingLive={billingLive}
@@ -67,7 +74,10 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          {/* RR-495: the free 48 hours are named only to a visitor who is not signed in */}
+          {user
+            ? "$12 is charged at checkout and then monthly; cancel anytime from your account."
+            : "No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account."}
         </p>
       </main>
     </div>
