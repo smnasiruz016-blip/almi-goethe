@@ -289,6 +289,11 @@ async function verify() {
 // Guarded: importing this module (the reconciliation-guard proof does, to reach
 // refusesReconcile) must not also run a seed against the live database.
 if (isDirectRun(import.meta.url)) {
+  // A preview build may share the production database, so only a production build writes content.
+  if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production") {
+    console.log(`seed skipped: a ${process.env.VERCEL_ENV} build never writes`);
+    process.exit(0);
+  }
   main()
     .then(() => (DRY ? undefined : verify()))
     .catch((e) => handleSeedFailure("seed:exams (ExamItem)", e))
