@@ -69,6 +69,11 @@ async function main() {
   console.log(`\nInserted ${res.count} new item(s). Skipped ${ALL.length - toInsert.length} already present.`);
 }
 
+// A preview build may share the production database, so only a production build writes content.
+if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production") {
+  console.log(`seed skipped: a ${process.env.VERCEL_ENV} build never writes`);
+  process.exit(0);
+}
 main()
   .catch((e) => handleSeedFailure("seed:append (GoetheItem)", e))
   .finally(() => prisma.$disconnect());
