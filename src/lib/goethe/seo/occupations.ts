@@ -9,7 +9,7 @@
 //  2. The German LEVEL. This is only LEGALLY FIXED for *regulated professions*
 //     (reglementierte Berufe) — e.g. nursing and health professions require ~B2 for
 //     recognition (B1 in some federal states), and doctors/dentists/pharmacists need
-//     C1 plus a medical-language exam (Fachsprachprüfung) for the Approbation. For
+//     general German at B2 plus professional language at C1 (Fachsprachprüfung) for the Approbation (RP Baden-Württemberg, 2026-12-25). For
 //     UNREGULATED occupations (most trades, IT, engineering, logistics, hospitality)
 //     there is NO statutory German level — the employer and the visa/Chancenkarte set
 //     the expectation, typically B1–B2. We encode this with `levelBasis` and never
@@ -74,10 +74,10 @@ export const OCCUPATIONS: Occupation[] = [
   { slug: "optician", name: "Optician", nameDe: "Augenoptiker:in", field: "Health & care", germanLevel: "B1–B2", levelDetail: "A skilled trade; B1–B2 is the typical customer-facing expectation, with no statutory CEFR minimum.", levelBasis: "typical", regulated: false },
 
   // ── Medicine (regulated; C1 + Fachsprachprüfung statutory) ──
-  { slug: "doctor", name: "Doctor / Physician", nameDe: "Arzt / Ärztin", field: "Medicine", germanLevel: "C1 (+ Fachsprachprüfung)", levelDetail: "The ärztliche Approbation legally requires C1 general German plus a medical-language exam (Fachsprachprüfung).", levelBasis: "statutory", regulated: true },
-  { slug: "dentist", name: "Dentist", nameDe: "Zahnarzt / Zahnärztin", field: "Medicine", germanLevel: "C1 (+ Fachsprachprüfung)", levelDetail: "Dental Approbation legally requires C1 plus a professional-language examination.", levelBasis: "statutory", regulated: true },
-  { slug: "pharmacist", name: "Pharmacist", nameDe: "Apotheker:in", field: "Medicine", germanLevel: "C1 (+ Fachsprachprüfung)", levelDetail: "The pharmaceutical Approbation legally requires C1 and a professional-language exam.", levelBasis: "statutory", regulated: true },
-  { slug: "psychotherapist", name: "Psychotherapist", nameDe: "Psychotherapeut:in", field: "Medicine", germanLevel: "C1", levelDetail: "A regulated profession dependent on nuanced spoken German; the licence (Approbation) effectively requires C1.", levelBasis: "statutory", regulated: true },
+  { slug: "doctor", name: "Doctor / Physician", nameDe: "Arzt / Ärztin", field: "Medicine", germanLevel: "B2 (+ C1 Fachsprachprüfung)", levelDetail: "For the Approbation, Baden-Württemberg for example asks for general German at B2 and medical language at C1; confirm with your federal state.", levelBasis: "statutory", regulated: true },
+  { slug: "dentist", name: "Dentist", nameDe: "Zahnarzt / Zahnärztin", field: "Medicine", germanLevel: "B2 (+ C1 Fachsprachprüfung)", levelDetail: "For the Approbation, Baden-Württemberg for example asks for general German at B2 and dental language at C1; confirm with your federal state.", levelBasis: "statutory", regulated: true },
+  { slug: "pharmacist", name: "Pharmacist", nameDe: "Apotheker:in", field: "Medicine", germanLevel: "B2 (+ C1 Fachsprachprüfung)", levelDetail: "For the Approbation, Baden-Württemberg for example asks for general German at B2 and pharmaceutical language at C1; confirm with your federal state.", levelBasis: "statutory", regulated: true },
+  { slug: "psychotherapist", name: "Psychotherapist", nameDe: "Psychotherapeut:in", field: "Medicine", germanLevel: "C2 (professional language)", levelDetail: "For the Approbation in psychotherapy, Baden-Württemberg for example asks for professional language at C2; confirm with your federal state.", levelBasis: "statutory", regulated: true },
 
   // ── Engineering (unregulated; level employer-set) ──
   { slug: "mechanical-engineer", name: "Mechanical Engineer", nameDe: "Maschinenbauingenieur:in", field: "Engineering", germanLevel: "B1–B2", levelDetail: "No statutory language level; employers typically expect around B2, and some international teams work in English.", levelBasis: "typical", regulated: false },

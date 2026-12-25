@@ -3,6 +3,7 @@
 // 410 Gone, so nothing here links to them.)
 
 import { LEVELS, LEVEL_INFO, PURPOSES } from "@/lib/goethe/seo/levels";
+import { MedicalLevelSource } from "@/components/goethe-seo/MedicalLevelSource";
 import { levelHubUrl } from "@/lib/goethe/seo/urls";
 import {
   SeoShell,
@@ -54,6 +55,7 @@ export function GoetheIndex() {
             </li>
           ))}
         </ul>
+        <MedicalLevelSource />
       </section>
 
       <PrepCta />

@@ -198,7 +198,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     scoringNote:
       "We estimate against ÖSD's roughly 60% pass line so you can gauge where you stand; the exact official point scheme is set by ÖSD — confirm the real requirement with the exam centre.",
     usedFor:
-      "ÖSD ZDÖ B1 is accepted for the Austrian Integration Agreement (Module 2, B1) and is the German level generally required for Austrian citizenship. Austria has proposed raising this to B2, but that is not yet in force — confirm the current requirement with the Austrian authority.",
+      "ÖSD ZDÖ B1 is accepted for the Austrian Integration Agreement (Module 2, B1) and is the German level generally required for Austrian citizenship. On 10 December 2026 the Austrian National Council voted for a change to the faster route that uses German at B2: from 1 January 2028 the B2 proof there would have to be the integration exam of the ÖIF (parlament.gv.at, PK1221, checked on 25 December 2026). Confirm the current requirement with the Austrian authority.",
     officialUrl: "https://www.osd.at/",
     officialLabel: "osd.at",
     purposeSlugs: ["citizenship"],
