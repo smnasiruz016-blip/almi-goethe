@@ -11,7 +11,7 @@ export const LEVEL_INFO: Record<GoetheLevel, { label: string; blurb: string }> =
   A2: { label: "A2 — Elementary", blurb: "Simple, routine communication. A common stepping stone and part of the Chancenkarte points." },
   B1: { label: "B1 — Intermediate", blurb: "Independent everyday and work communication. The usual level for citizenship and many skilled-work routes." },
   B2: { label: "B2 — Upper Intermediate", blurb: "Confident professional communication. Frequently required for recognised health and skilled occupations." },
-  C1: { label: "C1 — Advanced", blurb: "Fluent, nuanced German. The typical requirement for German-taught university study and the medical Approbation." },
+  C1: { label: "C1 — Advanced", blurb: "Fluent, nuanced German. The typical requirement for German-taught university study, and the level of the medical-language exam for doctors." },
   C2: { label: "C2 — Mastery", blurb: "Near-native command. Expected for teaching and some highly language-intensive professions." },
 };
 
@@ -39,18 +39,18 @@ export const PURPOSES: Purpose[] = [
     name: "Skilled-worker visa / Chancenkarte",
     typicalLevel: "B1–B2",
     detail:
-      "Skilled-worker routes commonly expect around B1–B2 depending on the occupation; the Chancenkarte (Opportunity Card) points system rewards German from A1 upward. Regulated jobs (e.g. nursing) set their own level.",
+      "Skilled-worker routes commonly expect around B1–B2 depending on the occupation; for the Chancenkarte (Opportunity Card) points route, German at A1 or English at B2 is a basic condition and gives no points; German gives 1 point at A2, 2 at B1 and 3 at B2 or higher (checked on 25 December 2026). Regulated jobs (e.g. nursing) set their own level.",
     authority: "make-it-in-germany / the German mission",
-    authorityUrl: "https://www.make-it-in-germany.com/en/",
+    authorityUrl: "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
   },
   {
     slug: "medical-approbation",
     name: "Medical licence (Approbation)",
-    typicalLevel: "C1",
+    typicalLevel: "B2, plus medical German at C1",
     detail:
-      "The Approbation for doctors, dentists and pharmacists requires C1 general German plus a medical-language examination (Fachsprachprüfung) set by the regional medical chamber.",
-    authority: "the regional medical chamber (Ärztekammer)",
-    authorityUrl: "https://www.anerkennung-in-deutschland.de/en/",
+      "Each federal state decides on the Approbation. Baden-Württemberg, for example, asks doctors, dentists and pharmacists for general German at B2 and professional language at C1; for psychotherapists it asks for professional language at C2 (checked on 25 December 2026). Confirm with the authority of your state.",
+    authority: "the licensing authority of your federal state (Approbationsbehörde)",
+    authorityUrl: "https://rp.baden-wuerttemberg.de/themen/bildung/ausbildung/seiten/faq-akad-heilberufe/sprachkenntnisse/",
   },
   {
     slug: "family-visa",
