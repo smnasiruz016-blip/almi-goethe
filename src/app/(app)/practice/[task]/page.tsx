@@ -76,7 +76,7 @@ export default async function TaskStartPage({
       )}
 
       {/* RR-397: on Schreiben and Sprechen, the free-48-hours banner (hours left, or "Your free 48 hours are over" with
-          "Unlock for $12/month"; nothing for paid users). Lesen and Hören stay free, so they show no banner. */}
+          "Unlock for $15/month"; nothing for paid users). Lesen and Hören stay free, so they show no banner. */}
       {!isObjective && <FreeTimeBanner user={user} ai={aiKind} />}
 
       {needsLevel ? (

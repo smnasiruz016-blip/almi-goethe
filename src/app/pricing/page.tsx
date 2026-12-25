@@ -8,9 +8,9 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 // RR-495: the metadata is the same for every visitor (static), so it names neither the free 48 hours nor a count that could go stale
 export const metadata: Metadata = {
-  title: "Pricing — AlmiGoethe Pro, $12/month, cancel anytime",
+  title: "Pricing — AlmiGoethe Pro, $15/month, cancel anytime",
   description:
-    "AlmiGoethe Pro — $12/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, whole timed Lesen and Hören Modelltests at every level, and CEFR-level estimates across A1–C2.",
+    "AlmiGoethe Pro — $15/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, whole timed Lesen and Hören Modelltests at every level, and CEFR-level estimates across A1–C2.",
 };
 
 // RR-495: the number of whole tests is counted from the database (active rows), never typed in
@@ -41,7 +41,7 @@ export default async function PricingPage({
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-12">
         <div className="text-center">
           {/* RR-482 round 3: a signed-in learner never sees the 48-hour offer */}
-          <h1 className="text-4xl font-semibold text-almi-ink">{user ? "$12/month. Cancel anytime." : "Try free for 48 hours, no card. Then $12/month."}</h1>
+          <h1 className="text-4xl font-semibold text-almi-ink">{user ? "$15/month. Cancel anytime." : "Try free for 48 hours, no card. Then $15/month."}</h1>
           <p className="mt-3 text-base text-almi-text-muted">
             One subscription. Honest AI feedback and whole practice tests. Cancel anytime.
           </p>
@@ -62,7 +62,7 @@ export default async function PricingPage({
         <div className="mx-auto mt-10 grid max-w-md gap-6">
           <PlanCard
             name="Pro"
-            price="$12"
+            price="$15"
             period="/month"
             blurb="One subscription. Cancel anytime."
             features={FEATURES(counts?.testsTotal ?? null)}
@@ -76,8 +76,8 @@ export default async function PricingPage({
         <p className="mt-10 text-center text-xs text-almi-text-muted">
           {/* RR-495: the free 48 hours are named only to a visitor who is not signed in */}
           {user
-            ? "$12 is charged at checkout and then monthly; cancel anytime from your account."
-            : "No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account."}
+            ? "$15 is charged at checkout and then monthly; cancel anytime from your account."
+            : "No card for the free 48 hours. When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account."}
         </p>
       </main>
     </div>

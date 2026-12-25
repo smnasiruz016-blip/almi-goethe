@@ -57,7 +57,7 @@ const PRICING_LINES = [
   "Whole timed Lesen and Hören Modelltests at every level, with the item counts of the exam",
   "A 4-module mock at any level: one task from each module, in exam order",
   "Original German practice material — never copied from the Goethe-Institut",
-  "Try free for 48 hours, no card. Then $12/month, cancel anytime",
+  "Try free for 48 hours, no card. Then $15/month, cancel anytime",
 ] as const;
 
 const FAQ = [
@@ -83,7 +83,7 @@ const FAQ = [
   },
   {
     q: "How much does AlmiGoethe cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Lesen and Hören practice is free; the free 48 hours also include one AI-scored Schreiben and one AI-scored Sprechen, and unlimited AI feedback is part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. Lesen and Hören practice is free; the free 48 hours also include one AI-scored Schreiben and one AI-scored Sprechen, and unlimited AI feedback is part of the subscription.",
   },
 ] as const;
 
@@ -164,7 +164,7 @@ export default function Home() {
               <HeroLogin />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              <TrialText>{"Free for 48 hours, no card. Then $12/month, cancel anytime · Lesen & Hören free · Original German material, never copied"}</TrialText>
+              <TrialText>{"Free for 48 hours, no card. Then $15/month, cancel anytime · Lesen & Hören free · Original German material, never copied"}</TrialText>
             </p>
           </div>
           <ScoreMockup />
@@ -305,7 +305,7 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink"><TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime.</TrialText></p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink"><TrialText>Try free for 48 hours, no card. Then $15/month. Cancel anytime.</TrialText></p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
@@ -347,7 +347,7 @@ export default function Home() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
-            <TrialText>Real Goethe modules at your level, honest per-module points estimates, original German material — try free for 48 hours, no card. Then $12/month.</TrialText>
+            <TrialText>Real Goethe modules at your level, honest per-module points estimates, original German material — try free for 48 hours, no card. Then $15/month.</TrialText>
           </p>
           <div className="mt-8">
             <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/practice", label: "Go to your practice →" }}>
