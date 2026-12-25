@@ -17,15 +17,15 @@ const t = (name: string, fn: () => void) => {
 const src = readFileSync(FILE, "utf8").replace(/\r\n/g, "\n");
 
 t("signed in or not yet known: the offer line loses the trial clause and keeps the price", () => {
-  assert.equal(trialTextFor(true, OFFER_LINE), "$12/month. Cancel anytime.");
-  assert.equal(trialTextFor(null, OFFER_LINE), "$12/month. Cancel anytime.");
+  assert.equal(trialTextFor(true, OFFER_LINE), "$15/month. Cancel anytime.");
+  assert.equal(trialTextFor(null, OFFER_LINE), "$15/month. Cancel anytime.");
 });
 t("signed out: the owner's offer line is unchanged", () => assert.equal(trialTextFor(false, OFFER_LINE), OFFER_LINE));
 t("every offer sentence of the home page reads cleanly without the trial clause", () => {
-  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $12/month, cancel anytime"), "$12/month, cancel anytime");
-  assert.equal(withoutTrial("Free for 48 hours, no card. Then $12/month, cancel anytime · Lesen & Hören free · Original German material, never copied"), "$12/month, cancel anytime · Lesen & Hören free · Original German material, never copied");
-  assert.equal(withoutTrial("Real Goethe modules at your level, honest per-module points estimates, original German material — try free for 48 hours, no card. Then $12/month."), "Real Goethe modules at your level, honest per-module points estimates, original German material. $12/month.");
-  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $12/month. Cancel anytime. Lesen and Hören practice is free; the free 48 hours also include one AI-scored Schreiben and one AI-scored Sprechen, and unlimited AI feedback is part of the subscription."), "$12/month. Cancel anytime. Lesen and Hören practice is free, and unlimited AI feedback is part of the subscription.");
+  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $15/month, cancel anytime"), "$15/month, cancel anytime");
+  assert.equal(withoutTrial("Free for 48 hours, no card. Then $15/month, cancel anytime · Lesen & Hören free · Original German material, never copied"), "$15/month, cancel anytime · Lesen & Hören free · Original German material, never copied");
+  assert.equal(withoutTrial("Real Goethe modules at your level, honest per-module points estimates, original German material — try free for 48 hours, no card. Then $15/month."), "Real Goethe modules at your level, honest per-module points estimates, original German material. $15/month.");
+  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $15/month. Cancel anytime. Lesen and Hören practice is free; the free 48 hours also include one AI-scored Schreiben and one AI-scored Sprechen, and unlimited AI feedback is part of the subscription."), "$15/month. Cancel anytime. Lesen and Hören practice is free, and unlimited AI feedback is part of the subscription.");
 });
 // every offer string literal on the home page, whatever its wording: signed in, no trial words are left
 t("no offer string on the home page keeps a trial word for a signed-in learner", () => {
