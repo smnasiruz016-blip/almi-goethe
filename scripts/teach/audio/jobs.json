@@ -1,0 +1,9974 @@
+{
+ "packVersion": "2026-12-27.1",
+ "jobs": [
+  {
+   "id": "g0001",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0002",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0003",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0004",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0005",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0006",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0007",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0008",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0009",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0010",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0011",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0012",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0013",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0014",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0015",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0016",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0017",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0018",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0019",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0020",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0021",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0022",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0023",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0024",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0025",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0026",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0027",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ä",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0028",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ö",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0029",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ü",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0030",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ß",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0031",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "hallo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0032",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "tschüss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0033",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0034",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0035",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "danke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0036",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "bitte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0037",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "M, A, L, I, K."
+    }
+   ]
+  },
+  {
+   "id": "g0038",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Nein, danke."
+    }
+   ]
+  },
+  {
+   "id": "g0039",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0040",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Tschüss!"
+    }
+   ]
+  },
+  {
+   "id": "g0041",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hallo!"
+    }
+   ]
+  },
+  {
+   "id": "g0042",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hallo! A, Y, E, S, H, A.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0043",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "A, Y, E, S, H, A?"
+    }
+   ]
+  },
+  {
+   "id": "g0044",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja. M, A, L, I, K.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0045",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Danke!"
+    }
+   ]
+  },
+  {
+   "id": "g0046",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Bitte! Tschüss!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0047",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Tschüss!"
+    }
+   ]
+  },
+  {
+   "id": "g0048",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "W, V."
+    }
+   ]
+  },
+  {
+   "id": "g0049",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "J, I."
+    }
+   ]
+  },
+  {
+   "id": "g0050",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ä, Ö, Ü."
+    }
+   ]
+  },
+  {
+   "id": "g0051",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "ß",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0052",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Z, C."
+    }
+   ]
+  },
+  {
+   "id": "g0053",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "E, I, Y."
+    }
+   ]
+  },
+  {
+   "id": "g0054",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "H, K, Q."
+    }
+   ]
+  },
+  {
+   "id": "g0055",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "B, D, P, T."
+    }
+   ]
+  },
+  {
+   "id": "g0056",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "M, A, L, I, K."
+    }
+   ]
+  },
+  {
+   "id": "g0057",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "O, X, G."
+    }
+   ]
+  },
+  {
+   "id": "g0058",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "N, R, S."
+    }
+   ]
+  },
+  {
+   "id": "g0059",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "U, F."
+    }
+   ]
+  },
+  {
+   "id": "g0060",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hallo!"
+    }
+   ]
+  },
+  {
+   "id": "g0061",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "A, Y, E, S, H, A."
+    }
+   ]
+  },
+  {
+   "id": "g0062",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja, danke!"
+    }
+   ]
+  },
+  {
+   "id": "g0063",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Tschüss!"
+    }
+   ]
+  },
+  {
+   "id": "g0064",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hallo! A, B, C, D, E, F, G."
+    }
+   ]
+  },
+  {
+   "id": "g0065",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Tag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0066",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "gut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0067",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0068",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Abend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0069",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Nacht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0070",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Wiedersehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0071",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "auf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0072",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "heißen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0073",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0074",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0075",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "du",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0076",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0077",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0078",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "was",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0079",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Name",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0080",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Vorname",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0081",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Familienname",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0082",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "buchstabieren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0083",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Herr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0084",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Frau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0085",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Entschuldigung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0086",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "und",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0087",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sehr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0088",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "auch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0089",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich bin Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "g0090",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie heißen Sie? — Ich heiße Omar Haddad."
+    }
+   ]
+  },
+  {
+   "id": "g0091",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und du? Wie heißt du?"
+    }
+   ]
+  },
+  {
+   "id": "g0092",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend, Frau Weber!"
+    }
+   ]
+  },
+  {
+   "id": "g0093",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hallo! Ich bin Omar. Wie heißt du?"
+    }
+   ]
+  },
+  {
+   "id": "g0094",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Entschuldigung, wie heißen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0095",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Ich bin Frau Weber."
+    }
+   ]
+  },
+  {
+   "id": "g0096",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Abend, Frau Weber! Ich heiße Ayesha Malik.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0097",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sehr gut! Und wie heißen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0098",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich heiße Omar Haddad.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0099",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Danke, Herr Haddad."
+    }
+   ]
+  },
+  {
+   "id": "g0100",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Hallo, Ayesha! Ich bin Omar.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0101",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hallo, Omar!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0102",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sehr gut! Ayesha und Omar."
+    }
+   ]
+  },
+  {
+   "id": "g0103",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Auf Wiedersehen! Gute Nacht!"
+    }
+   ]
+  },
+  {
+   "id": "g0104",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Auf Wiedersehen, Frau Weber!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0105",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Tschüss, Ayesha!",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0106",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Tschüss, Omar!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0107",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Morgen! Wie ist Ihr Name, bitte?"
+    }
+   ]
+  },
+  {
+   "id": "g0108",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Morgen! Ich heiße Ayesha Malik.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0109",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Wie bitte? Was ist Ihr Familienname?"
+    }
+   ]
+  },
+  {
+   "id": "g0110",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Malik. Ich buchstabiere: M, A, L, I, K.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0111",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke! Und der Vorname? Bitte buchstabieren."
+    }
+   ]
+  },
+  {
+   "id": "g0112",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "A, Y, E, S, H, A.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0113",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke, Frau Malik. Und Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0114",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich bin Bilal Malik.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0115",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sie heißen auch Malik!"
+    }
+   ]
+  },
+  {
+   "id": "g0116",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, auch Malik.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0117",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke sehr! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "g0118",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Auf Wiedersehen!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0119",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Morgen!"
+    }
+   ]
+  },
+  {
+   "id": "g0120",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich buchstabiere: H, A, D, D, A, D."
+    }
+   ]
+  },
+  {
+   "id": "g0121",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Auf Wiedersehen, Herr Haddad!"
+    }
+   ]
+  },
+  {
+   "id": "g0122",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Ich heiße Ayesha Malik."
+    }
+   ]
+  },
+  {
+   "id": "g0123",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich buchstabiere: M, A, L, I, K."
+    }
+   ]
+  },
+  {
+   "id": "g0124",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Entschuldigung, wie heißen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0125",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Auf Wiedersehen, Frau Weber!"
+    }
+   ]
+  },
+  {
+   "id": "g0126",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Ich bin Frau Weber. Wie heißen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0127",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0128",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wohnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0129",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sprechen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0130",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "machen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0131",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "aus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0132",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "in",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0133",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "woher",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0134",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0135",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0136",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0137",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Stadt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0138",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Sprache",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0139",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Deutsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0140",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "er",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0141",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0142",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0143",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ihr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0144",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "null",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0145",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "eins",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0146",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zwei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0147",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "drei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0148",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "vier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0149",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fünf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0150",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sechs",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0151",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sieben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0152",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "acht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0153",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "neun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0154",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0155",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich wohne in Frankfurt. Wir wohnen in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0156",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Er kommt aus Karachi."
+    }
+   ]
+  },
+  {
+   "id": "g0157",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ihr kommt aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "g0158",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Woher kommen Sie? — Aus Jordanien."
+    }
+   ]
+  },
+  {
+   "id": "g0159",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wo wohnt Bilal? — In Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0160",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wer kommt aus Hamburg? — Frau Weber."
+    }
+   ]
+  },
+  {
+   "id": "g0161",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich komme aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "g0162",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Omar wohnt in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0163",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Woher kommen Sie, Ayesha?"
+    }
+   ]
+  },
+  {
+   "id": "g0164",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich komme aus Pakistan, aus Lahore.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0165",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und wo wohnen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0166",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich wohne in Frankfurt.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0167",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und Sie, Omar? Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0168",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich komme aus Jordanien. Ich spreche Arabisch und Englisch.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0169",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich spreche Urdu und Englisch.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0170",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und wer kommt aus Deutschland?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0171",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Frau Weber! Sie kommt aus Hamburg.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0172",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja, ich komme aus Hamburg. Und wir sprechen Deutsch!"
+    }
+   ]
+  },
+  {
+   "id": "g0173",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Tag, Herr Schmidt!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0174",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag, Herr Malik!"
+    }
+   ]
+  },
+  {
+   "id": "g0175",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Herr Schmidt, das ist Ayesha Malik.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0176",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag, Frau Malik!"
+    }
+   ]
+  },
+  {
+   "id": "g0177",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Herr Schmidt!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0178",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0179",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wir kommen aus Pakistan. Bilal kommt aus Karachi, und ich komme aus Lahore.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0180",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und Sie sprechen gut Deutsch!"
+    }
+   ]
+  },
+  {
+   "id": "g0181",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Bilal spricht sehr gut Deutsch.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0182",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sehr gut! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "g0183",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Auf Wiedersehen, Herr Schmidt!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0184",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ayesha kommt aus Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "g0185",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich wohne in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0186",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Null, eins, sechs, neun."
+    }
+   ]
+  },
+  {
+   "id": "g0187",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sieben, zehn, zwei."
+    }
+   ]
+  },
+  {
+   "id": "g0188",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich komme aus Pakistan, aus Lahore."
+    }
+   ]
+  },
+  {
+   "id": "g0189",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich wohne in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0190",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich spreche Urdu und Englisch."
+    }
+   ]
+  },
+  {
+   "id": "g0191",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0192",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Hallo! Ich komme aus Jordanien. Und du? Woher kommst du?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0193",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Familie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0194",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Mutter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0195",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Vater",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0196",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Eltern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0197",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Bruder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0198",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Schwester",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0199",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Sohn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0200",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Tochter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0201",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Kind",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0202",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Mann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0203",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Ehefrau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0204",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Ehemann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0205",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "haben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0206",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0207",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0208",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ihr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0209",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Jahr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0210",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "alt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0211",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "elf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0212",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zwölf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0213",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dreizehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0214",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "vierzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0215",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fünfzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0216",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sechzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0217",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "siebzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0218",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "achtzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0219",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "neunzehn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0220",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zwanzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0221",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Herr Schmidt hat zwei Kinder."
+    }
+   ]
+  },
+  {
+   "id": "g0222",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie alt sind Sie? — Ich bin zwanzig Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "g0223",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist mein Vater, und das ist meine Mutter."
+    }
+   ]
+  },
+  {
+   "id": "g0224",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Omar, ist das deine Schwester?"
+    }
+   ]
+  },
+  {
+   "id": "g0225",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Herr Schmidt, wo wohnen Ihre Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "g0226",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Haben Sie Kinder? — Nein."
+    }
+   ]
+  },
+  {
+   "id": "g0227",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Kommst du aus Lahore? — Ja."
+    }
+   ]
+  },
+  {
+   "id": "g0228",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ayesha, ist das deine Familie?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0229",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja. Das ist mein Vater, und das ist meine Mutter.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0230",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und wer ist das?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0231",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Das ist mein Bruder Hamza. Er ist neunzehn Jahre alt.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0232",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und das? Ist das deine Schwester?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0233",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, meine Schwester Sara. Sie ist sechzehn.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0234",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Wohnt deine Familie in Lahore?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0235",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, meine Eltern, mein Bruder und meine Schwester wohnen in Lahore.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0236",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Meine Eltern und meine Schwester wohnen in Amman.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0237",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wie alt ist deine Schwester?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0238",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Sie ist elf.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0239",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Herr Malik, ist das Ihre Frau?"
+    }
+   ]
+  },
+  {
+   "id": "g0240",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, Ayesha ist meine Frau.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0241",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Haben Sie Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "g0242",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein. Und Sie, Herr Schmidt? Haben Sie Kinder?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0243",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja, zwei. Mein Sohn ist zwanzig, und meine Tochter ist siebzehn."
+    }
+   ]
+  },
+  {
+   "id": "g0244",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wohnen Ihre Kinder in Frankfurt?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0245",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Mein Sohn wohnt in Berlin, und meine Tochter wohnt in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0246",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und Ihre Eltern?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0247",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Meine Eltern wohnen in Hamburg."
+    }
+   ]
+  },
+  {
+   "id": "g0248",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Meine Eltern wohnen in Karachi.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0249",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke, Herr Malik. Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "g0250",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Auf Wiedersehen, Herr Schmidt!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0251",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist meine Mutter."
+    }
+   ]
+  },
+  {
+   "id": "g0252",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Mein Sohn ist zwanzig Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "g0253",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Elf, zwölf, fünfzehn."
+    }
+   ]
+  },
+  {
+   "id": "g0254",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Dreizehn, siebzehn, neunzehn."
+    }
+   ]
+  },
+  {
+   "id": "g0255",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist meine Familie."
+    }
+   ]
+  },
+  {
+   "id": "g0256",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mein Bruder ist neunzehn Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "g0257",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Meine Eltern wohnen in Lahore."
+    }
+   ]
+  },
+  {
+   "id": "g0258",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Haben Sie Kinder?"
+    }
+   ]
+  },
+  {
+   "id": "g0259",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ist das Ihre Familie? Wer ist das?"
+    }
+   ]
+  },
+  {
+   "id": "g0260",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kurs",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0261",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Lehrer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0262",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Lehrerin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0263",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Student",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0264",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "lernen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0265",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "schreiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0266",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "lesen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0267",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "hören",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0268",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "verstehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0269",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wiederholen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0270",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Frage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0271",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Antwort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0272",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Wort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0273",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Satz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0274",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Buch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0275",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Handy",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0276",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der, die, das",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0277",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0278",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0279",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "richtig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0280",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "falsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0281",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nicht",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0282",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie ist der Kurs? — Er ist sehr gut."
+    }
+   ]
+  },
+  {
+   "id": "g0283",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ist das Wort richtig? — Ja, es ist richtig."
+    }
+   ]
+  },
+  {
+   "id": "g0284",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Antwort ist falsch."
+    }
+   ]
+  },
+  {
+   "id": "g0285",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist ein Buch, und das ist eine Frage."
+    }
+   ]
+  },
+  {
+   "id": "g0286",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Frau Weber ist Lehrerin. Omar ist Student."
+    }
+   ]
+  },
+  {
+   "id": "g0287",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist kein Handy. Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "g0288",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich habe keine Kinder."
+    }
+   ]
+  },
+  {
+   "id": "g0289",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das Buch, die Bücher."
+    }
+   ]
+  },
+  {
+   "id": "g0290",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir lernen zehn Wörter."
+    }
+   ]
+  },
+  {
+   "id": "g0291",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung, Frau Weber! Wie heißt das auf Deutsch?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0292",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist ein Handy. Das Handy."
+    }
+   ]
+  },
+  {
+   "id": "g0293",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Das Handy. Danke! Und das?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0294",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist ein Buch. Omar, lesen Sie bitte Satz eins!"
+    }
+   ]
+  },
+  {
+   "id": "g0295",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Entschuldigung, ich verstehe das nicht.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0296",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich wiederhole: Lesen Sie bitte Satz eins!"
+    }
+   ]
+  },
+  {
+   "id": "g0297",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Satz eins ist eine Frage: Woher kommen Sie?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0298",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Richtig! Und die Antwort, Ayesha?"
+    }
+   ]
+  },
+  {
+   "id": "g0299",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich komme aus Pakistan.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0300",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sehr gut! Die Antwort ist richtig."
+    }
+   ]
+  },
+  {
+   "id": "g0301",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Hallo! Ich bin Bilal.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0302",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Hallo, Bilal! Ich bin Omar. Ich bin Student.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0303",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Lernst du auch Deutsch?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0304",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ja! Der Kurs ist sehr gut, und die Lehrerin ist sehr gut.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0305",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und was lernt ihr?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0306",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Wir hören, wir lesen und wir schreiben.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0307",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und ich lerne zehn Wörter.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0308",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Zehn Wörter? Sehr gut!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0309",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ayesha schreibt sehr gut.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0310",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Omar! Tschüss!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0311",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "g0312",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich verstehe das nicht."
+    }
+   ]
+  },
+  {
+   "id": "g0313",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie heißt das auf Deutsch?"
+    }
+   ]
+  },
+  {
+   "id": "g0314",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Entschuldigung, ich verstehe das nicht."
+    }
+   ]
+  },
+  {
+   "id": "g0315",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wiederholen Sie bitte!"
+    }
+   ]
+  },
+  {
+   "id": "g0316",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist kein Handy. Das ist ein Buch."
+    }
+   ]
+  },
+  {
+   "id": "g0317",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Wie heißt das auf Deutsch?"
+    }
+   ]
+  },
+  {
+   "id": "g0318",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Uhr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0319",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Stunde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0320",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Minute",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0321",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "halb",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0322",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Viertel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0323",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "heute",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0324",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "morgen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0325",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "jetzt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0326",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0327",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "um",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0328",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "an",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0329",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ab",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0330",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "von",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0331",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "bis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0332",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Termin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0333",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Zeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0334",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dreißig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0335",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "vierzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0336",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fünfzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0337",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sechzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0338",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "siebzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0339",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "achtzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0340",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "neunzig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0341",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "hundert",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0342",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "tausend",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0343",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Montag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0344",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Dienstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0345",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Mittwoch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0346",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Donnerstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0347",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Freitag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0348",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Samstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0349",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Sonntag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0350",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Einundzwanzig, fünfundvierzig, hundert."
+    }
+   ]
+  },
+  {
+   "id": "g0351",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Dreißig, sechzig, siebzig, tausend."
+    }
+   ]
+  },
+  {
+   "id": "g0352",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie viel Uhr ist es? — Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "g0353",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es ist vierzehn Uhr dreißig."
+    }
+   ]
+  },
+  {
+   "id": "g0354",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es ist Viertel nach sieben."
+    }
+   ]
+  },
+  {
+   "id": "g0355",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wann ist der Termin? — Am Dienstag um zehn Uhr."
+    }
+   ]
+  },
+  {
+   "id": "g0356",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kurs ist von achtzehn Uhr bis zwanzig Uhr dreißig."
+    }
+   ]
+  },
+  {
+   "id": "g0357",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Montag habe ich Kurs."
+    }
+   ]
+  },
+  {
+   "id": "g0358",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Frau Weber, ist am Freitag auch Kurs?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0359",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Nein. Der Kurs ist am Montag und am Mittwoch."
+    }
+   ]
+  },
+  {
+   "id": "g0360",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Um wie viel Uhr?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0361",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Von achtzehn Uhr bis zwanzig Uhr dreißig."
+    }
+   ]
+  },
+  {
+   "id": "g0362",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und am Samstag?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0363",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Samstag ist auch kein Kurs."
+    }
+   ]
+  },
+  {
+   "id": "g0364",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Wie viel Uhr ist es jetzt?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0365",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Es ist Viertel vor sechs.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0366",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Der Kurs ist um sechs. Wir haben fünfzehn Minuten Zeit.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0367",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, fünfzehn Minuten. Gut!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0368",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Schmidt, guten Tag!"
+    }
+   ]
+  },
+  {
+   "id": "g0369",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Herr Schmidt! Ayesha Malik.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0370",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag, Frau Malik!"
+    }
+   ]
+  },
+  {
+   "id": "g0371",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Haben Sie morgen Zeit?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0372",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Morgen ist Dienstag. Ja, ich habe Zeit. Um zehn Uhr?"
+    }
+   ]
+  },
+  {
+   "id": "g0373",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Um zehn Uhr habe ich keine Zeit. Ab zwei Uhr habe ich Zeit.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0374",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und um halb drei?"
+    }
+   ]
+  },
+  {
+   "id": "g0375",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, halb drei ist gut.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0376",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gut. Der Termin ist morgen um halb drei."
+    }
+   ]
+  },
+  {
+   "id": "g0377",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Herr Schmidt! Bis morgen!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0378",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Bis morgen, Frau Malik! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "g0379",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "g0380",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Der Termin ist am Dienstag um zehn Uhr."
+    }
+   ]
+  },
+  {
+   "id": "g0381",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Dreißig, fünfzig, siebzig."
+    }
+   ]
+  },
+  {
+   "id": "g0382",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Vierzig, sechzig, achtzig, neunzig."
+    }
+   ]
+  },
+  {
+   "id": "g0383",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "g0384",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kurs ist am Montag um sechs Uhr."
+    }
+   ]
+  },
+  {
+   "id": "g0385",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Haben Sie morgen Zeit?"
+    }
+   ]
+  },
+  {
+   "id": "g0386",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Fünfundvierzig, hundert, tausend."
+    }
+   ]
+  },
+  {
+   "id": "g0387",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Schmidt, guten Tag! Wann haben Sie Zeit?"
+    }
+   ]
+  },
+  {
+   "id": "g0388",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "essen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0389",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "trinken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0390",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "möchten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0391",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mögen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0392",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "gern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0393",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "lieber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0394",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Wasser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0395",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kaffee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0396",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Tee",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0397",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Fleisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0398",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Hähnchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0399",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Fisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0400",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Reis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0401",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Gemüse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0402",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Salat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0403",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Schinken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0404",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Speisekarte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0405",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "bestellen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0406",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Rechnung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0407",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zahlen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0408",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Restaurant",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0409",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Hunger",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0410",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ohne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0411",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nichts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0412",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "alles",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0413",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0414",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0415",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "g0416",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir möchten zahlen."
+    }
+   ]
+  },
+  {
+   "id": "g0417",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Kaffee und ein Wasser."
+    }
+   ]
+  },
+  {
+   "id": "g0418",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte den Salat, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0419",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich habe keinen Hunger."
+    }
+   ]
+  },
+  {
+   "id": "g0420",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich mag Fisch."
+    }
+   ]
+  },
+  {
+   "id": "g0421",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich trinke gern Kaffee."
+    }
+   ]
+  },
+  {
+   "id": "g0422",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bilal trinkt lieber Tee."
+    }
+   ]
+  },
+  {
+   "id": "g0423",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Hier ist die Speisekarte."
+    }
+   ]
+  },
+  {
+   "id": "g0424",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Danke! Ayesha, hast du Hunger?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0425",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, sehr! Entschuldigung, ist das Hähnchen halal?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0426",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja, das Hähnchen ist halal."
+    }
+   ]
+  },
+  {
+   "id": "g0427",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und der Salat? Ist das mit Schinken?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0428",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Nein, mit Hähnchen. Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "g0429",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich möchte einen Tee, bitte. Und Reis mit Hähnchen.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0430",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich trinke lieber Wasser. Ein Wasser und den Salat, bitte.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0431",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gern!"
+    }
+   ]
+  },
+  {
+   "id": "g0432",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Omar, magst du Salat?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0433",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ja, sehr. Ich esse gern Salat.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0434",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Das Hähnchen ist sehr gut! Magst du den Fisch?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0435",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, ich esse gern Fisch. Und das Gemüse ist auch gut.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0436",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Möchten Sie einen Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "g0437",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, danke. Ich möchte keinen Kaffee.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0438",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich möchte auch nichts, danke.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0439",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Die Rechnung, bitte!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0440",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gern. Zahlen Sie zusammen?"
+    }
+   ]
+  },
+  {
+   "id": "g0441",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, zusammen, bitte.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0442",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Bilal, das Restaurant ist sehr gut!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0443",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, und alles ist halal!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0444",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0445",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich möchte den Fisch mit Reis, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0446",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Rechnung, bitte!"
+    }
+   ]
+  },
+  {
+   "id": "g0447",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Das Restaurant ist gut, und das Fleisch ist halal."
+    }
+   ]
+  },
+  {
+   "id": "g0448",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0449",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ist das Fleisch halal?"
+    }
+   ]
+  },
+  {
+   "id": "g0450",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich esse gern Reis mit Gemüse."
+    }
+   ]
+  },
+  {
+   "id": "g0451",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Rechnung, bitte!"
+    }
+   ]
+  },
+  {
+   "id": "g0452",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Was möchten Sie trinken?"
+    }
+   ]
+  },
+  {
+   "id": "g0453",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kaufen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0454",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kosten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0455",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Preis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0456",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "teuer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0457",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "billig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0458",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Geld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0459",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Euro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0460",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Supermarkt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0461",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0462",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Milch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0463",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Ei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0464",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Apfel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0465",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Jacke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0466",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Schuh",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0467",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Größe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0468",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Farbe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0469",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "schwarz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0470",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "weiß",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0471",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "rot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0472",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "blau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0473",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dieser, diese, dieses",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0474",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "welcher, welche, welches",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0475",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "für",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0476",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "viel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0477",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mehr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0478",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "besser",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0479",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was kostet die Milch?"
+    }
+   ]
+  },
+  {
+   "id": "g0480",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie viel kosten die Eier?"
+    }
+   ]
+  },
+  {
+   "id": "g0481",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ein Kilo Äpfel kostet zwei Euro fünfzig."
+    }
+   ]
+  },
+  {
+   "id": "g0482",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Diese Jacke kostet sechzig Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0483",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich kaufe diesen Schuh."
+    }
+   ]
+  },
+  {
+   "id": "g0484",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Jacke ist teuer. Diese Jacke ist billiger."
+    }
+   ]
+  },
+  {
+   "id": "g0485",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Apfel hier ist besser."
+    }
+   ]
+  },
+  {
+   "id": "g0486",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich habe kein Geld."
+    }
+   ]
+  },
+  {
+   "id": "g0487",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Jacke ist nicht teuer."
+    }
+   ]
+  },
+  {
+   "id": "g0488",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich kaufe die Jacke nicht."
+    }
+   ]
+  },
+  {
+   "id": "g0489",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Bilal, heute kaufen wir Milch, Eier und Äpfel.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0490",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Gut. Was kostet die Milch?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0491",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Die Milch ist billig.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0492",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und wie viel kosten die Eier?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0493",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Zehn Eier kosten drei Euro.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0494",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und die Äpfel? Welche Äpfel möchtest du?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0495",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Diese hier. Sie sind rot und sehr gut.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0496",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ein Kilo Äpfel kostet zwei Euro fünfzig. Das ist nicht teuer.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0497",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Gut, wir kaufen zwei Kilo. Hast du Geld?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0498",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, ich habe Geld. Der Supermarkt ist billig!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0499",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Tag! Was möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0500",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ich möchte eine Jacke kaufen.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0501",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Welche Größe haben Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0502",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Achtunddreißig.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0503",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und welche Farbe möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0504",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Schwarz, bitte. Was kostet diese Jacke?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0505",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Diese Jacke kostet neunzig Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0506",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Neunzig Euro? Das ist viel Geld. Haben Sie auch eine Jacke für sechzig Euro?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0507",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja, diese hier. Sie ist billiger, und sie ist auch schwarz."
+    }
+   ]
+  },
+  {
+   "id": "g0508",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Sehr gut! Ich kaufe diese Jacke. Danke!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0509",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ein Kilo Äpfel kostet zwei Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0510",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Die Jacke kostet sechzig Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0511",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Schuhe sind schwarz, und die Jacke ist blau."
+    }
+   ]
+  },
+  {
+   "id": "g0512",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was kostet die Jacke?"
+    }
+   ]
+  },
+  {
+   "id": "g0513",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ein Kilo Äpfel, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0514",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Diese Jacke ist billiger."
+    }
+   ]
+  },
+  {
+   "id": "g0515",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist nicht teuer."
+    }
+   ]
+  },
+  {
+   "id": "g0516",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Tag! Was möchten Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0517",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Wohnung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0518",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Haus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0519",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Zimmer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0520",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Küche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0521",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Bad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0522",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Bett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0523",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Tisch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0524",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Schrank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0525",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kühlschrank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0526",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Möbel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0527",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Miete",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0528",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mieten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0529",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Vermieter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0530",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "groß",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0531",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "klein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0532",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "hell",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0533",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ruhig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0534",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "neu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0535",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "es",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0536",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "geben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0537",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "unter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0538",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zwischen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0539",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es gibt einen Kühlschrank und einen Tisch."
+    }
+   ]
+  },
+  {
+   "id": "g0540",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gibt es ein Bad?"
+    }
+   ]
+  },
+  {
+   "id": "g0541",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Im Zimmer gibt es ein Bett."
+    }
+   ]
+  },
+  {
+   "id": "g0542",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Tisch ist in der Küche."
+    }
+   ]
+  },
+  {
+   "id": "g0543",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das Handy ist auf dem Tisch."
+    }
+   ]
+  },
+  {
+   "id": "g0544",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kühlschrank ist zwischen dem Tisch und dem Schrank."
+    }
+   ]
+  },
+  {
+   "id": "g0545",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kühlschrank ist neu."
+    }
+   ]
+  },
+  {
+   "id": "g0546",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Familienname ist Malik."
+    }
+   ]
+  },
+  {
+   "id": "g0547",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag, Frau Malik! Guten Tag, Herr Malik! Das ist die Wohnung."
+    }
+   ]
+  },
+  {
+   "id": "g0548",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag, Herr Schmidt! Die Wohnung ist sehr hell!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0549",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja, und sie ist ruhig. Es gibt zwei Zimmer, eine Küche und ein Bad."
+    }
+   ]
+  },
+  {
+   "id": "g0550",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ist die Küche neu?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0551",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja, die Küche ist neu. Es gibt einen Kühlschrank und einen Tisch."
+    }
+   ]
+  },
+  {
+   "id": "g0552",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Gibt es auch Möbel im Zimmer?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0553",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Im Zimmer gibt es ein Bett und einen Schrank."
+    }
+   ]
+  },
+  {
+   "id": "g0554",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und was kostet die Miete?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0555",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Die Miete ist neunhundert Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0556",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ayesha, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0557",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sehr gut! Ich bin der Vermieter, und ich wohne auch hier im Haus."
+    }
+   ]
+  },
+  {
+   "id": "g0558",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Herr Schmidt!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0559",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ayesha, die Möbel sind hier! Wo ist der Tisch?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0560",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Der Tisch ist in der Küche, zwischen dem Kühlschrank und dem Schrank.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0561",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und das Bett? Ist es im Zimmer?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0562",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, das Bett ist im Zimmer. Es ist groß und neu!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0563",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut. Und wo ist mein Handy?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0564",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Dein Handy? Es ist unter dem Bett!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0565",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Unter dem Bett? Danke!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0566",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Das Haus ist ruhig, und die Wohnung ist hell.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0567",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja. Die Wohnung ist klein, und sie ist sehr gut.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0568",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad."
+    }
+   ]
+  },
+  {
+   "id": "g0569",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Das Handy ist unter dem Bett."
+    }
+   ]
+  },
+  {
+   "id": "g0570",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es gibt keinen Kühlschrank."
+    }
+   ]
+  },
+  {
+   "id": "g0571",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Wohnung hat zwei Zimmer."
+    }
+   ]
+  },
+  {
+   "id": "g0572",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gibt es einen Kühlschrank?"
+    }
+   ]
+  },
+  {
+   "id": "g0573",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Tisch ist in der Küche."
+    }
+   ]
+  },
+  {
+   "id": "g0574",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was kostet die Miete?"
+    }
+   ]
+  },
+  {
+   "id": "g0575",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Das ist die Wohnung. Gibt es Fragen?"
+    }
+   ]
+  },
+  {
+   "id": "g0576",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "aufstehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0577",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "frühstücken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0578",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Frühstück",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0579",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Brot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0580",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "anfangen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0581",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "einkaufen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0582",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kochen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0583",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fernsehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0584",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "schlafen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0585",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0586",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nehmen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0587",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0588",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "immer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0589",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "oft",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0590",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0591",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Nachmittag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0592",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Freizeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0593",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Hobby",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0594",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "spielen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0595",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Fußball",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0596",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich stehe um sieben Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "g0597",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kurs fängt um sechs Uhr an."
+    }
+   ]
+  },
+  {
+   "id": "g0598",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir sehen am Abend fern."
+    }
+   ]
+  },
+  {
+   "id": "g0599",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bilal isst gern Brot."
+    }
+   ]
+  },
+  {
+   "id": "g0600",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Omar sieht oft fern."
+    }
+   ]
+  },
+  {
+   "id": "g0601",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Schläfst du gut?"
+    }
+   ]
+  },
+  {
+   "id": "g0602",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Um sieben Uhr frühstücke ich."
+    }
+   ]
+  },
+  {
+   "id": "g0603",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Nachmittag kaufe ich ein. Dann koche ich."
+    }
+   ]
+  },
+  {
+   "id": "g0604",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bilal frühstückt nie."
+    }
+   ]
+  },
+  {
+   "id": "g0605",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ayesha, wann stehst du auf?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0606",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich stehe um sieben Uhr auf. Dann frühstücke ich: Brot und Tee.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0607",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich stehe immer um sechs Uhr auf. Ich frühstücke nie, ich trinke nur Tee.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0608",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am Nachmittag kaufe ich ein, und dann koche ich.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0609",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und am Abend? Am Montag und am Mittwoch hast du Kurs.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0610",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, der Kurs fängt um sechs Uhr an.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0611",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und am Dienstag? Siehst du fern?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0612",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, ich sehe nicht oft fern. Ich lese oft.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0613",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich sehe gern fern!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0614",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und wann bist du im Bett?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0615",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Um elf Uhr. Ich schlafe immer gut!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0616",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ayesha, was machst du in der Freizeit?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0617",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich koche gern. Kochen ist mein Hobby.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0618",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Mein Hobby ist Fußball. Ich spiele oft Fußball.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0619",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Bilal spielt auch gern Fußball!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0620",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja! Omar, spielen wir am Samstag Fußball?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0621",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Gern! Am Samstag um drei, am Nachmittag.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0622",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und dann essen wir zusammen. Ich koche Reis mit Hähnchen!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0623",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Sehr gut! Ich esse gern Reis mit Hähnchen.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0624",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und wann stehst du am Samstag auf, Omar?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0625",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Am Samstag? Ich schlafe bis zehn Uhr!",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0626",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich stehe um sechs Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "g0627",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Das Frühstück fängt um sieben Uhr an."
+    }
+   ]
+  },
+  {
+   "id": "g0628",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Nachmittag kaufe ich ein, und dann koche ich."
+    }
+   ]
+  },
+  {
+   "id": "g0629",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich stehe um sieben Uhr auf."
+    }
+   ]
+  },
+  {
+   "id": "g0630",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Nachmittag kaufe ich ein."
+    }
+   ]
+  },
+  {
+   "id": "g0631",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mein Hobby ist Fußball."
+    }
+   ]
+  },
+  {
+   "id": "g0632",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich sehe nie fern."
+    }
+   ]
+  },
+  {
+   "id": "g0633",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Wann stehen Sie auf?"
+    }
+   ]
+  },
+  {
+   "id": "g0634",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "gehen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0635",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fahren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0636",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Bus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0637",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Zug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0638",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Straßenbahn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0639",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Bahnhof",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0640",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Haltestelle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0641",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Gleis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0642",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Fahrkarte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0643",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Auto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0644",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Fuß",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0645",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0646",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0647",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "nach",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0648",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wohin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0649",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "links",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0650",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "rechts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0651",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "geradeaus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0652",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Straße",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0653",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "abfahren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0654",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ankommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0655",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "aussteigen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0656",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gehen Sie geradeaus und dann links!"
+    }
+   ]
+  },
+  {
+   "id": "g0657",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Steigen Sie am Bahnhof aus!"
+    }
+   ]
+  },
+  {
+   "id": "g0658",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich fahre mit dem Bus."
+    }
+   ]
+  },
+  {
+   "id": "g0659",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie komme ich zum Bahnhof?"
+    }
+   ]
+  },
+  {
+   "id": "g0660",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich gehe zu Fuß zur Haltestelle."
+    }
+   ]
+  },
+  {
+   "id": "g0661",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wo bist du? — In der Stadt."
+    }
+   ]
+  },
+  {
+   "id": "g0662",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wohin fährst du? — Nach Berlin."
+    }
+   ]
+  },
+  {
+   "id": "g0663",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich gehe jetzt nach Hause."
+    }
+   ]
+  },
+  {
+   "id": "g0664",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung! Wie komme ich zum Bahnhof?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0665",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Zu Fuß? Gehen Sie hier geradeaus und dann rechts."
+    }
+   ]
+  },
+  {
+   "id": "g0666",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Geradeaus und dann rechts. Gibt es auch eine Straßenbahn?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0667",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja. Die Haltestelle ist hier links."
+    }
+   ]
+  },
+  {
+   "id": "g0668",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wohin fährt die Straßenbahn?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0669",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Zum Bahnhof. Steigen Sie am Bahnhof aus!"
+    }
+   ]
+  },
+  {
+   "id": "g0670",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und wann fährt die Straßenbahn ab?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0671",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Um Viertel nach zehn."
+    }
+   ]
+  },
+  {
+   "id": "g0672",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke sehr!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0673",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bitte! Auf Wiedersehen!"
+    }
+   ]
+  },
+  {
+   "id": "g0674",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Guten Tag! Zwei Fahrkarten nach Berlin, bitte.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0675",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Für heute?"
+    }
+   ]
+  },
+  {
+   "id": "g0676",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, für Sonntag.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0677",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Der Zug fährt am Sonntag um acht Uhr ab. Er kommt um zwölf Uhr in Berlin an."
+    }
+   ]
+  },
+  {
+   "id": "g0678",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und welches Gleis?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0679",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Gleis sieben."
+    }
+   ]
+  },
+  {
+   "id": "g0680",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Was kosten die Fahrkarten?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0681",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Zwei Fahrkarten kosten zweihundert Euro."
+    }
+   ]
+  },
+  {
+   "id": "g0682",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Zweihundert Euro! Das ist teuer. Fahren wir lieber mit dem Auto?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0683",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wir haben kein Auto, Ayesha! Wir fahren mit dem Zug.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0684",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Der Zug nach Berlin fährt heute von Gleis sieben ab."
+    }
+   ]
+  },
+  {
+   "id": "g0685",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gehen Sie geradeaus und dann links."
+    }
+   ]
+  },
+  {
+   "id": "g0686",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Der Bus kommt um halb neun an."
+    }
+   ]
+  },
+  {
+   "id": "g0687",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Entschuldigung! Wie komme ich zum Bahnhof?"
+    }
+   ]
+  },
+  {
+   "id": "g0688",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Eine Fahrkarte nach Berlin, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0689",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich fahre mit dem Bus."
+    }
+   ]
+  },
+  {
+   "id": "g0690",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wann fährt der Zug ab?"
+    }
+   ]
+  },
+  {
+   "id": "g0691",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Wohin möchten Sie fahren?"
+    }
+   ]
+  },
+  {
+   "id": "g0692",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "arbeiten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0693",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Arbeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0694",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Beruf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0695",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Firma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0696",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Büro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0697",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Chef",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0698",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kollege",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0699",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Kollegin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0700",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "verdienen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0701",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Praktikum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0702",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Pause",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0703",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Verkäufer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0704",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Verkäuferin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0705",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "studieren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0706",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "bei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0707",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "können",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0708",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "müssen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0709",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "oder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0710",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "aber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0711",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "denn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0712",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich kann gut kochen."
+    }
+   ]
+  },
+  {
+   "id": "g0713",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Kannst du heute arbeiten?"
+    }
+   ]
+  },
+  {
+   "id": "g0714",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich muss heute arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0715",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Montag muss ich arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0716",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was sind Sie von Beruf? — Ich bin Verkäuferin."
+    }
+   ]
+  },
+  {
+   "id": "g0717",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bilal arbeitet bei einer Firma."
+    }
+   ]
+  },
+  {
+   "id": "g0718",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich arbeite viel, aber ich verdiene nicht viel."
+    }
+   ]
+  },
+  {
+   "id": "g0719",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich mache ein Praktikum, denn ich möchte in Deutschland arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0720",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Möchtest du Tee oder Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "g0721",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Bilal, machst du jetzt Pause?",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0722",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, ich kann jetzt keine Pause machen. Ich muss arbeiten.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0723",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Der Chef ist heute nicht im Büro.",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0724",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, aber ich habe viel Arbeit.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0725",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Ich auch. Möchtest du einen Kaffee oder einen Tee?",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0726",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Einen Tee, bitte. Danke, Lena!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0727",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Bilal, was macht deine Frau? Arbeitet sie auch?",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0728",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, Ayesha lernt Deutsch. Sie möchte ein Praktikum machen, denn sie möchte in Deutschland arbeiten.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0729",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Hier im Büro gibt es ein Praktikum!",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0730",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Sehr gut! Danke, Lena!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0731",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ayesha, was sind Sie von Beruf?"
+    }
+   ]
+  },
+  {
+   "id": "g0732",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich bin Verkäuferin. Aber jetzt habe ich keine Arbeit.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0733",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und was möchten Sie in Deutschland machen?"
+    }
+   ]
+  },
+  {
+   "id": "g0734",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich möchte ein Praktikum machen, im Büro oder im Supermarkt.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0735",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich studiere, und ich arbeite auch. Ich bin Verkäufer im Supermarkt.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0736",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Verdienst du gut?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0737",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Nein, nicht viel. Aber die Arbeit ist gut.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0738",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ayesha, Sie können gut lesen und schreiben."
+    }
+   ]
+  },
+  {
+   "id": "g0739",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Aber ich muss viel lernen.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0740",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ein Praktikum ist sehr gut, denn Sie lernen viel Deutsch."
+    }
+   ]
+  },
+  {
+   "id": "g0741",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Bilal arbeitet bei einer Firma in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0742",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich muss heute bis achtzehn Uhr arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0743",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Die Pause ist von zwölf bis halb eins."
+    }
+   ]
+  },
+  {
+   "id": "g0744",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was sind Sie von Beruf?"
+    }
+   ]
+  },
+  {
+   "id": "g0745",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich arbeite bei einer Firma in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0746",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich muss heute arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0747",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte ein Praktikum machen."
+    }
+   ]
+  },
+  {
+   "id": "g0748",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Was sind Sie von Beruf?"
+    }
+   ]
+  },
+  {
+   "id": "g0749",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Arzt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0750",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Ärztin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0751",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Praxis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0752",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "krank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0753",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Fieber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0754",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kopf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0755",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Bauch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0756",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Bein",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0757",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Hand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0758",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "weh tun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0759",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Medikament",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0760",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Apotheke",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0761",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "rauchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0762",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "man",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0763",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dürfen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0764",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sollen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0765",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sein, seine",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0766",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ihr, ihre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0767",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "unser, unsere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0768",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "euer, eure",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0769",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0770",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0771",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ihnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0772",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Trink viel Wasser!"
+    }
+   ]
+  },
+  {
+   "id": "g0773",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Kinder, trinkt viel Wasser!"
+    }
+   ]
+  },
+  {
+   "id": "g0774",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hier darf man nicht rauchen."
+    }
+   ]
+  },
+  {
+   "id": "g0775",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sie sollen viel Wasser trinken."
+    }
+   ]
+  },
+  {
+   "id": "g0776",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Das ist Bilal, und das ist seine Frau Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "g0777",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ayesha und ihr Mann wohnen in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0778",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie geht es Ihnen? — Mir geht es gut, danke."
+    }
+   ]
+  },
+  {
+   "id": "g0779",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "g0780",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Morgen, Bilal! Wie geht es dir?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0781",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nicht gut. Mir tut der Kopf weh, und ich habe Fieber.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0782",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Du bist krank! Du darfst heute nicht arbeiten.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0783",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Aber ich habe viel Arbeit.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0784",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Nein, Bilal. Geh heute zum Arzt!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0785",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Gut. Ich mache einen Termin in der Praxis.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0786",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Und trink viel Wasser!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0787",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, ja. Danke, Ayesha.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0788",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Tag, Herr Malik! Wie geht es Ihnen?"
+    }
+   ]
+  },
+  {
+   "id": "g0789",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nicht gut. Mir tut der Kopf weh, und ich habe Fieber.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0790",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Tut Ihnen auch der Bauch weh?"
+    }
+   ]
+  },
+  {
+   "id": "g0791",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, der Bauch tut nicht weh.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0792",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Rauchen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g0793",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Nein, ich rauche nicht.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0794",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sie sind krank. Sie dürfen drei Tage nicht arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0795",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Drei Tage? Was soll ich machen?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0796",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sie sollen viel schlafen und viel Wasser trinken. Und nehmen Sie dieses Medikament."
+    }
+   ]
+  },
+  {
+   "id": "g0797",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wo kaufe ich das Medikament?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0798",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "In der Apotheke. Die Apotheke ist hier links."
+    }
+   ]
+  },
+  {
+   "id": "g0799",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Danke! Auf Wiedersehen!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0800",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "g0801",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich habe Fieber, und mir tut der Bauch weh."
+    }
+   ]
+  },
+  {
+   "id": "g0802",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hier ist die Praxis. Ihr Termin ist morgen um halb neun."
+    }
+   ]
+  },
+  {
+   "id": "g0803",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "g0804",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich habe Fieber."
+    }
+   ]
+  },
+  {
+   "id": "g0805",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Termin, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0806",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wo ist die Apotheke?"
+    }
+   ]
+  },
+  {
+   "id": "g0807",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Tag! Wie geht es Ihnen?"
+    }
+   ]
+  },
+  {
+   "id": "g0808",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Ausländerbehörde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0809",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Formular",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0810",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ausfüllen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0811",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "unterschreiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0812",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Unterschrift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0813",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Ausweis",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0814",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Pass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0815",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "sich anmelden",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0816",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Anmeldung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0817",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Adresse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0818",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "geboren",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0819",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "verheiratet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0820",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ledig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0821",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0822",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Konto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0823",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Post",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0824",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "helfen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0825",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "danken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0826",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "gehören",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0827",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "wollen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0828",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "mich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0829",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "dich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0830",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "ihn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0831",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Verstehen Sie mich?"
+    }
+   ]
+  },
+  {
+   "id": "g0832",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Pass? Ich habe ihn hier."
+    }
+   ]
+  },
+  {
+   "id": "g0833",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Können Sie mir helfen?"
+    }
+   ]
+  },
+  {
+   "id": "g0834",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wem gehört der Pass? — Er gehört Bilal."
+    }
+   ]
+  },
+  {
+   "id": "g0835",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich will in Deutschland arbeiten."
+    }
+   ]
+  },
+  {
+   "id": "g0836",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich würde gern ein Konto haben."
+    }
+   ]
+  },
+  {
+   "id": "g0837",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Was kann ich für Sie tun?"
+    }
+   ]
+  },
+  {
+   "id": "g0838",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ich habe einen Termin. Mein Name ist Ayesha Malik.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0839",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Haben Sie Ihren Pass?"
+    }
+   ]
+  },
+  {
+   "id": "g0840",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, hier ist mein Pass.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0841",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Danke. Füllen Sie bitte dieses Formular aus."
+    }
+   ]
+  },
+  {
+   "id": "g0842",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Entschuldigung, ich verstehe das Wort hier nicht. Können Sie mir helfen?",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0843",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ja, gern. Hier schreiben Sie Ihre Adresse in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g0844",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Und hier schreibe ich: verheiratet.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0845",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Richtig. Und unterschreiben Sie hier, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0846",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hier ist meine Unterschrift.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0847",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Sehr gut. Danke, Frau Malik."
+    }
+   ]
+  },
+  {
+   "id": "g0848",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ich danke Ihnen! Auf Wiedersehen!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0849",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Tag! Wie kann ich Ihnen helfen?"
+    }
+   ]
+  },
+  {
+   "id": "g0850",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Guten Tag! Ich möchte ein Konto.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0851",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gern. Haben Sie einen Ausweis oder einen Pass?"
+    }
+   ]
+  },
+  {
+   "id": "g0852",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, ich habe einen Pass. Hier, bitte.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0853",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Danke. Und Ihre Adresse?"
+    }
+   ]
+  },
+  {
+   "id": "g0854",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Hier ist meine Anmeldung. Die Adresse ist auch hier.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0855",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gut. Wem gehört das Konto? Nur Ihnen?"
+    }
+   ]
+  },
+  {
+   "id": "g0856",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, das Konto gehört nur mir.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0857",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ich habe auch ein Konto hier. Jetzt will meine Frau auch ein Konto.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0858",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sehr gut. Unterschreiben Sie hier, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g0859",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Ich danke Ihnen sehr.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0860",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Können Sie mir helfen? Ich verstehe das Formular nicht."
+    }
+   ]
+  },
+  {
+   "id": "g0861",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ihr Termin bei der Ausländerbehörde ist am Montag um neun Uhr."
+    }
+   ]
+  },
+  {
+   "id": "g0862",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich muss zur Post und dann zur Bank."
+    }
+   ]
+  },
+  {
+   "id": "g0863",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Können Sie mir helfen?"
+    }
+   ]
+  },
+  {
+   "id": "g0864",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte ein Konto."
+    }
+   ]
+  },
+  {
+   "id": "g0865",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich muss mich anmelden."
+    }
+   ]
+  },
+  {
+   "id": "g0866",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Hier ist meine Unterschrift."
+    }
+   ]
+  },
+  {
+   "id": "g0867",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Tag! Was kann ich für Sie tun?"
+    }
+   ]
+  },
+  {
+   "id": "g0868",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Wetter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0869",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Sonne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0870",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "regnen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0871",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "kalt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0872",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Geburtstag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0873",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "feiern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0874",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Einladung",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0875",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Geschenk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0876",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Kuchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0877",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Hochzeit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0878",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "herzlich",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0879",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Glückwunsch",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0880",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Januar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0881",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Februar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0882",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der März",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0883",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der April",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0884",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Mai",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0885",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0886",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0887",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der August",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0888",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der September",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0889",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0890",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der November",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0891",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Dezember",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0892",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Frühling",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0893",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Sommer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0894",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Herbst",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0895",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Winter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0896",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der erste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0897",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der zweite",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0898",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der dritte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0899",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der vierte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0900",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Heute ist der erste Mai."
+    }
+   ]
+  },
+  {
+   "id": "g0901",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mein Geburtstag ist am dritten Juni."
+    }
+   ]
+  },
+  {
+   "id": "g0902",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Im Winter ist es kalt."
+    }
+   ]
+  },
+  {
+   "id": "g0903",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie ist das Wetter? — Es regnet."
+    }
+   ]
+  },
+  {
+   "id": "g0904",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Heute ist es kalt, aber die Sonne scheint."
+    }
+   ]
+  },
+  {
+   "id": "g0905",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Bilal, ich habe eine Einladung für dich und Ayesha.",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0906",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Eine Einladung? Danke! Was feierst du?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0907",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Ich habe am Samstag Geburtstag. Ich feiere am Abend zu Hause.",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0908",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Am Samstag? Das ist der siebte März, richtig?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0909",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Ja, am siebten März. Kommt ihr?",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0910",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ja, gern! Möchtest du ein Geschenk?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0911",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Nein, kein Geschenk! Aber ich mag Kuchen.",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0912",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Ayesha kocht sehr gut. Sie macht einen Kuchen.",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0913",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Sehr gut! Danke, Bilal. Bis Samstag!",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0914",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Bis Samstag, Lena! Und danke für die Einladung!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0915",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Es ist kalt heute, und es regnet."
+    }
+   ]
+  },
+  {
+   "id": "g0916",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ja, im Winter ist das Wetter in Frankfurt nicht gut.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0917",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "In Lahore ist es im Dezember nicht sehr kalt.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0918",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sind Sie im Dezember in Pakistan?"
+    }
+   ]
+  },
+  {
+   "id": "g0919",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Ja, in Karachi. Der Bruder von Bilal heiratet.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0920",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Eine Hochzeit! Wann ist die Hochzeit?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0921",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Am zwanzigsten Dezember. Wir feiern drei Tage.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0922",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Drei Tage! Herzlichen Glückwunsch an die Familie!"
+    }
+   ]
+  },
+  {
+   "id": "g0923",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke, Frau Weber!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0924",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Heute regnet es, und es ist kalt."
+    }
+   ]
+  },
+  {
+   "id": "g0925",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Wie ist das Wetter? — Die Sonne scheint."
+    }
+   ]
+  },
+  {
+   "id": "g0926",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mein Geburtstag ist am zweiten Februar."
+    }
+   ]
+  },
+  {
+   "id": "g0927",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Die Hochzeit ist am vierten Juli."
+    }
+   ]
+  },
+  {
+   "id": "g0928",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Herzlichen Glückwunsch zum Geburtstag!"
+    }
+   ]
+  },
+  {
+   "id": "g0929",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Heute ist der erste Mai."
+    }
+   ]
+  },
+  {
+   "id": "g0930",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es regnet, und es ist kalt."
+    }
+   ]
+  },
+  {
+   "id": "g0931",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Danke für die Einladung!"
+    }
+   ]
+  },
+  {
+   "id": "g0932",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Wie ist das Wetter heute?"
+    }
+   ]
+  },
+  {
+   "id": "g0933",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "gestern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0934",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "letzte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0935",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Wochenende",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0936",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Reise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0937",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Urlaub",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0938",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "besuchen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0939",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "fliegen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0940",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Flughafen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0941",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Flugzeug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0942",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Großeltern",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0943",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "die Oma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0944",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "der Opa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0945",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Foto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0946",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "das Hotel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0947",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "bleiben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0948",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "schön",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0949",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "zurück",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "g0950",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gestern war ich krank."
+    }
+   ]
+  },
+  {
+   "id": "g0951",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Letzte Woche hatte ich keine Zeit."
+    }
+   ]
+  },
+  {
+   "id": "g0952",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich habe am Wochenende Fußball gespielt."
+    }
+   ]
+  },
+  {
+   "id": "g0953",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir haben unsere Großeltern besucht."
+    }
+   ]
+  },
+  {
+   "id": "g0954",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir sind am Wochenende nach Berlin gefahren."
+    }
+   ]
+  },
+  {
+   "id": "g0955",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Omar ist nach Amman geflogen."
+    }
+   ]
+  },
+  {
+   "id": "g0956",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Was haben Sie am Wochenende gemacht?"
+    }
+   ]
+  },
+  {
+   "id": "g0957",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich habe am Samstag Fußball gespielt. Am Sonntag habe ich viel gelernt.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0958",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Sehr gut, Omar! Und Sie, Ayesha?"
+    }
+   ]
+  },
+  {
+   "id": "g0959",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Bilal und ich sind nach Berlin gefahren.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0960",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Nach Berlin! Wie war die Reise?"
+    }
+   ]
+  },
+  {
+   "id": "g0961",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Die Reise war schön. Wir waren zwei Tage in Berlin.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0962",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Wo habt ihr geschlafen?",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0963",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Im Hotel. Das Hotel war klein, aber sehr schön.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0964",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Und was haben Sie in Berlin gesehen?"
+    }
+   ]
+  },
+  {
+   "id": "g0965",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Wir haben viel gesehen, und ich habe Fotos gemacht.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0966",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Schön! Und heute?"
+    }
+   ]
+  },
+  {
+   "id": "g0967",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Heute sind wir zurück nach Frankfurt gefahren.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0968",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Hallo, Omar! Wie war dein Urlaub?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0969",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Sehr schön, danke! Ich war zwei Wochen in Amman.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0970",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Bist du nach Amman geflogen?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0971",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ja, von Frankfurt. Der Flughafen in Frankfurt ist sehr groß!",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0972",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Und was hast du in Amman gemacht?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0973",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich habe meine Eltern und meine Großeltern besucht.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0974",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Wie alt sind deine Großeltern?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0975",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Meine Oma ist siebzig, und mein Opa ist achtzig.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0976",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Hast du Fotos?",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0977",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ja, hier! Das ist mein Opa, und das ist meine Oma.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0978",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Schöne Fotos!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0979",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Danke! Am Montag bin ich zurück nach Frankfurt geflogen.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0980",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gestern war ich krank."
+    }
+   ]
+  },
+  {
+   "id": "g0981",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Letztes Wochenende bin ich nach Hamburg gefahren."
+    }
+   ]
+  },
+  {
+   "id": "g0982",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wir sind mit dem Flugzeug nach Lahore geflogen."
+    }
+   ]
+  },
+  {
+   "id": "g0983",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Was haben Sie am Wochenende gemacht?"
+    }
+   ]
+  },
+  {
+   "id": "g0984",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Wochenende habe ich viel gelernt."
+    }
+   ]
+  },
+  {
+   "id": "g0985",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich bin nach Berlin gefahren."
+    }
+   ]
+  },
+  {
+   "id": "g0986",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Gestern war ich zu Hause."
+    }
+   ]
+  },
+  {
+   "id": "g0987",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Was haben Sie am Wochenende gemacht?"
+    }
+   ]
+  },
+  {
+   "id": "g0988",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Heute ist unser letzter Kurs."
+    }
+   ]
+  },
+  {
+   "id": "g0989",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Frau Weber, das ist ein Geschenk für Sie!",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0990",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ein Geschenk für mich? Danke! Das ist sehr schön!"
+    }
+   ]
+  },
+  {
+   "id": "g0991",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0992",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal."
+    }
+   ]
+  },
+  {
+   "id": "g0993",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Und ich bin Lena, eine Kollegin von Bilal.",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0994",
+   "lines": [
+    {
+     "voice": "de-DE-KillianNeural",
+     "text": "Frau Weber, Ayesha spricht jetzt gut Deutsch!",
+     "pitch": "+16Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0995",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ja! Sie hat viel gelernt. Sie kann ein Formular ausfüllen und mit dem Arzt sprechen."
+    }
+   ]
+  },
+  {
+   "id": "g0996",
+   "lines": [
+    {
+     "voice": "de-DE-AmalaNeural",
+     "text": "Danke! Aber ich will mehr lernen.",
+     "pitch": "+22Hz",
+     "rate": "+4%"
+    }
+   ]
+  },
+  {
+   "id": "g0997",
+   "lines": [
+    {
+     "voice": "de-DE-FlorianMultilingualNeural",
+     "text": "Ich auch! Im Sommer mache ich ein Praktikum.",
+     "pitch": "-12Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0998",
+   "lines": [
+    {
+     "voice": "de-DE-SeraphinaMultilingualNeural",
+     "text": "Herzlichen Glückwunsch, Ayesha!",
+     "pitch": "-20Hz",
+     "rate": "-4%"
+    }
+   ]
+  },
+  {
+   "id": "g0999",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Und jetzt essen wir den Kuchen!"
+    }
+   ]
+  },
+  {
+   "id": "g1000",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Es ist halb drei."
+    }
+   ]
+  },
+  {
+   "id": "g1001",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Ich fahre mit dem Bus zum Bahnhof."
+    }
+   ]
+  },
+  {
+   "id": "g1002",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Heute ist der dritte Oktober."
+    }
+   ]
+  },
+  {
+   "id": "g1003",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt."
+    }
+   ]
+  },
+  {
+   "id": "g1004",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Ich möchte einen Tee, bitte."
+    }
+   ]
+  },
+  {
+   "id": "g1005",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Wie komme ich zum Bahnhof?"
+    }
+   ]
+  },
+  {
+   "id": "g1006",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Mir tut der Kopf weh."
+    }
+   ]
+  },
+  {
+   "id": "g1007",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Am Wochenende habe ich viel gelernt."
+    }
+   ]
+  },
+  {
+   "id": "g1008",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Guten Abend! Wie heißen Sie, und woher kommen Sie?"
+    }
+   ]
+  },
+  {
+   "id": "g1009",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Der Kurs fängt um halb acht an."
+    }
+   ]
+  },
+  {
+   "id": "g1010",
+   "lines": [
+    {
+     "voice": "de-DE-ConradNeural",
+     "text": "Wenn es morgen regnet, fahren wir nicht nach Berlin."
+    }
+   ]
+  },
+  {
+   "id": "g1011",
+   "lines": [
+    {
+     "voice": "de-DE-KatjaNeural",
+     "text": "Als wir am Bahnhof ankamen, war der Zug gerade abgefahren."
+    }
+   ]
+  }
+ ]
+}
