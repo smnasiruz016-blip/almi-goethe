@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
@@ -23,6 +24,7 @@ const FEATURES = (tests: number | null) => [
   "CEFR-level estimates (A1–C2), shown as bands (never a fabricated overall)",
   "Adaptive practice that adjusts to your level",
   "Original material — never copied from Goethe",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -78,6 +80,7 @@ export default async function PricingPage({
           {user
             ? "$15 is charged at checkout and then monthly; cancel anytime from your account."
             : "No card for the free 48 hours. When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account."}
+          {COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>

@@ -19,6 +19,7 @@ type Item = { key: string; href: string; icon: string; label: string; match: str
 function buildItems(isAdmin: boolean): Item[] {
   const items: Item[] = [
     { key: "home", href: "/", icon: "🏠", label: "Home", match: "/" },
+    { key: "teach", href: "/learn", icon: "📖", label: "Learn German", match: "/learn" },
     { key: "practice", href: "/practice", icon: "✏️", label: "Choose a Test", match: "/practice" },
     // "German & Austrian exams" measures 160px in Inter 14/500 — exactly the label
     // width the 240px rail leaves (w-60 minus px-3, item px-3, w-5 icon, gap-3), so it
