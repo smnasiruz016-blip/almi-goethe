@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-27.1",
- "importedAt": "2026-12-28",
+ "importedAt": "2026-12-31",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -25732,22 +25732,22 @@
        "audio": "g0907"
       },
       {
-       "text": "Am Samstag? Das ist der siebte März, richtig?",
+       "text": "Am Samstag? Das ist der zwanzigste März, richtig?",
        "gloss": {
-        "en": "On Saturday? That's the seventh of March, right?",
-        "ur-Latn": "Hafte ko? Woh saat March hai, na?",
-        "ar": "يوم السبت؟ هذا هو السابع من مارس، أليس كذلك؟"
+        "en": "On Saturday? That's the twentieth of March, right?",
+        "ur-Latn": "Hafte ko? Woh bees March hai, na?",
+        "ar": "يوم السبت؟ هذا هو العشرون من مارس، أليس كذلك؟"
        },
        "speaker": "Bilal",
        "voice": "M2",
        "audio": "g0908"
       },
       {
-       "text": "Ja, am siebten März. Kommt ihr?",
+       "text": "Ja, am zwanzigsten März. Kommt ihr?",
        "gloss": {
-        "en": "Yes, on the seventh of March. Are you coming?",
-        "ur-Latn": "Ji haan, saat March ko. Kya aap dono aayenge? (ihr)",
-        "ar": "نعم، في السابع من مارس. هل تأتيان؟"
+        "en": "Yes, on the twentieth of March. Are you coming?",
+        "ur-Latn": "Ji haan, bees March ko. Kya aap dono aayenge? (ihr)",
+        "ar": "نعم، في العشرين من مارس. هل تأتيان؟"
        },
        "speaker": "Lena",
        "voice": "F3",
@@ -26597,41 +26597,41 @@
       "ar": "المطلوب: قراءة الدعوة. متى الحفلة؟"
      },
      "why": {
-      "en": "Samstag, 7. März, 19 Uhr = Saturday, 7 March, at 19:00.",
-      "ur-Latn": "Samstag, 7. März, 19 Uhr = Hafta, 7 March, 19:00 baje.",
-      "ar": "الجواب: «Samstag, 7. März, 19 Uhr» = السبت 7 مارس، في 19:00."
+      "en": "Samstag, 20. März, 19 Uhr = Saturday, 20 March, at 19:00.",
+      "ur-Latn": "Samstag, 20. März, 19 Uhr = Hafta, 20 March, 19:00 baje.",
+      "ar": "الجواب: «Samstag, 20. März, 19 Uhr» = السبت 20 مارس، في 19:00."
      },
      "show": {
-      "text": "Einladung: Lena feiert Geburtstag! Samstag, 7. März, 19 Uhr."
+      "text": "Einladung: Lena feiert Geburtstag! Samstag, 20. März, 19 Uhr."
      },
      "type": "CHOICE",
      "options": [
       {
        "say": {
-        "en": "Saturday, 7 May, at 19:00",
-        "ur-Latn": "Hafta, 7 May, 19:00 baje",
-        "ar": "السبت 7 مايو، في 19:00"
+        "en": "Saturday, 20 May, at 19:00",
+        "ur-Latn": "Hafta, 20 May, 19:00 baje",
+        "ar": "السبت 20 مايو، في 19:00"
        }
       },
       {
        "say": {
-        "en": "Sunday, 7 March, at 19:00",
-        "ur-Latn": "Itwaar, 7 March, 19:00 baje",
-        "ar": "الأحد 7 مارس، في 19:00"
+        "en": "Sunday, 20 March, at 19:00",
+        "ur-Latn": "Itwaar, 20 March, 19:00 baje",
+        "ar": "الأحد 20 مارس، في 19:00"
        }
       },
       {
        "say": {
-        "en": "Saturday, 7 March, at 19:00",
-        "ur-Latn": "Hafta, 7 March, 19:00 baje",
-        "ar": "السبت 7 مارس، في 19:00"
+        "en": "Saturday, 20 March, at 19:00",
+        "ur-Latn": "Hafta, 20 March, 19:00 baje",
+        "ar": "السبت 20 مارس، في 19:00"
        }
       },
       {
        "say": {
-        "en": "Saturday, 7 March, at 9:00",
-        "ur-Latn": "Hafta, 7 March, 9:00 baje",
-        "ar": "السبت 7 مارس، في 9:00"
+        "en": "Saturday, 20 March, at 9:00",
+        "ur-Latn": "Hafta, 20 March, 9:00 baje",
+        "ar": "السبت 20 مارس، في 9:00"
        }
       }
      ],
@@ -30628,9 +30628,8 @@
   "a1-14-feste:ich feiere",
   "a1-14-feste:regnet",
   "a1-14-feste:scheint",
-  "a1-14-feste:siebte",
-  "a1-14-feste:siebten",
   "a1-14-feste:vierten",
+  "a1-14-feste:zwanzigste",
   "a1-14-feste:zwanzigsten",
   "a1-14-feste:zweiten",
   "a1-15-gestern:Woche",
@@ -36114,14 +36113,14 @@
   },
   "g0908": {
    "file": "g0908.mp3",
-   "text": "Am Samstag? Das ist der siebte März, richtig?",
-   "seconds": 3.86,
+   "text": "Am Samstag? Das ist der zwanzigste März, richtig?",
+   "seconds": 4.12,
    "earCheck": "PASS"
   },
   "g0909": {
    "file": "g0909.mp3",
-   "text": "Ja, am siebten März. Kommt ihr?",
-   "seconds": 3.57,
+   "text": "Ja, am zwanzigsten März. Kommt ihr?",
+   "seconds": 3.93,
    "earCheck": "PASS"
   },
   "g0910": {

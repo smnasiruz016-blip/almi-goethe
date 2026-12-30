@@ -8944,7 +8944,7 @@
    "lines": [
     {
      "voice": "de-DE-KillianNeural",
-     "text": "Am Samstag? Das ist der siebte März, richtig?",
+     "text": "Am Samstag? Das ist der zwanzigste März, richtig?",
      "pitch": "+16Hz",
      "rate": "+4%"
     }
@@ -8955,7 +8955,7 @@
    "lines": [
     {
      "voice": "de-DE-SeraphinaMultilingualNeural",
-     "text": "Ja, am siebten März. Kommt ihr?",
+     "text": "Ja, am zwanzigsten März. Kommt ihr?",
      "pitch": "-20Hz",
      "rate": "-4%"
     }
