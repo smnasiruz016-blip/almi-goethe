@@ -12764,13 +12764,13 @@
   },
   "g0908": {
    "pass": true,
-   "sha": "8ead90d3c1d04271",
-   "seconds": 3.86,
+   "sha": "240e96893851f859",
+   "seconds": 4.12,
    "lengthOk": true,
    "lines": [
     {
-     "text": "Am Samstag? Das ist der siebte März, richtig?",
-     "heard": "Am Samstag? Das ist der 7. März richtig?",
+     "text": "Am Samstag? Das ist der zwanzigste März, richtig?",
+     "heard": "Am Samstag, das ist der 20. März richtig?",
      "pass": true,
      "model": "small@6"
     }
@@ -12778,13 +12778,13 @@
   },
   "g0909": {
    "pass": true,
-   "sha": "5a9ac3f4ed979cb0",
-   "seconds": 3.57,
+   "sha": "e63a6eb2aaa1c60c",
+   "seconds": 3.93,
    "lengthOk": true,
    "lines": [
     {
-     "text": "Ja, am siebten März. Kommt ihr?",
-     "heard": "Ja, am 7. März. Kommt ihr?",
+     "text": "Ja, am zwanzigsten März. Kommt ihr?",
+     "heard": "Ja, am 20. März. Kommt ihr?",
      "pass": true,
      "model": "small@6"
     }

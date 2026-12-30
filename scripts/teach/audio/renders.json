@@ -15290,7 +15290,7 @@
   "asked": [
    {
     "voice": "de-DE-KillianNeural",
-    "text": "Am Samstag? Das ist der siebte März, richtig?",
+    "text": "Am Samstag? Das ist der zwanzigste März, richtig?",
     "pitch": "+16Hz",
     "rate": "+4%"
    }
@@ -15299,7 +15299,7 @@
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 3.86,
+  "seconds": 4.12,
   "pieces": [
    ".audio-pieces/g0908/00.wav"
   ]
@@ -15308,7 +15308,7 @@
   "asked": [
    {
     "voice": "de-DE-SeraphinaMultilingualNeural",
-    "text": "Ja, am siebten März. Kommt ihr?",
+    "text": "Ja, am zwanzigsten März. Kommt ihr?",
     "pitch": "-20Hz",
     "rate": "-4%"
    }
@@ -15317,7 +15317,7 @@
   "voices": [
    "de-DE-SeraphinaMultilingualNeural"
   ],
-  "seconds": 3.57,
+  "seconds": 3.93,
   "pieces": [
    ".audio-pieces/g0909/00.wav"
   ]
