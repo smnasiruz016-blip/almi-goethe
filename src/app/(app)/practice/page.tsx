@@ -8,6 +8,7 @@ import { requireUser } from "@/lib/auth";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { MODULE_DEFS, type ModuleDef } from "@/lib/goethe/registry";
 import { MODULE_ORDER, LEVEL_LABEL } from "@/lib/goethe/types";
+import { CourseLink } from "@/components/CourseLink";
 
 function ModuleCard({ def }: { def: ModuleDef }) {
   const tag = def.scoringMode === "AI" ? "AI feedback · Pro" : "Auto-marked · Free";
@@ -41,6 +42,9 @@ export default async function PracticePage() {
           honest AI feedback against the official Goethe criteria. Each module is estimated as a points
           range (B1–C2: each module passes at 60%; A1: 60 of 100 overall; A2: 60 overall, at least 45 written and 15 oral) — a practice estimate, never an official score.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         {user.targetLevel ? (
           <p className="mt-3 inline-flex rounded-full bg-almi-coral/10 px-3 py-1 text-sm font-semibold text-almi-coral-text">
             Practising at {LEVEL_LABEL[user.targetLevel]} ·{" "}

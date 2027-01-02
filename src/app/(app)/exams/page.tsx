@@ -10,6 +10,7 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { ALL_EXAMS, EXAM_DEFS } from "@/lib/exams/registry";
 import type { GermanExam } from "@prisma/client";
+import { CourseLink } from "@/components/CourseLink";
 
 const BLURB: Record<GermanExam, string> = {
   TESTDAF:
@@ -27,7 +28,7 @@ const BLURB: Record<GermanExam, string> = {
   DSH:
     "University-entry German set by each university within a national framework. Four written sections weighted 2:2:1:2, graded DSH-1 (≈B2), DSH-2 (≈C1) or DSH-3 (≈C2), plus a separate oral.",
   OESD_B1:
-    "The Austrian B1 certificate (ÖSD ZDÖ B1) — Module 2 of the Integration Agreement, for residence and citizenship in Austria. Two modules (written + oral) certified separately at about 60%.",
+    "The Austrian B1 certificate (ÖSD ZDÖ B1), with everyday life in Austria. It is not the integration exam of the ÖIF. Two modules (written + oral) certified separately at about 60%.",
 };
 
 const TAG: Record<GermanExam, string> = {
@@ -55,6 +56,9 @@ export default async function ExamsPage() {
           is — we never blend them into a single fabricated total. Reading, listening and language-element
           tasks are auto-marked; writing and speaking get honest AI feedback (Pro).
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
       </header>
 
       <div className="grid gap-4 sm:grid-cols-2">

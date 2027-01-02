@@ -865,7 +865,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ich bin Ayesha."
+     "text": "Ich bin Ayesha.",
+     "say": "Ich bin A-ischa."
     }
    ]
   },
@@ -930,7 +931,8 @@
      "voice": "de-DE-AmalaNeural",
      "text": "Guten Abend, Frau Weber! Ich heiße Ayesha Malik.",
      "pitch": "+22Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Guten Abend, Frau Weber! Ich heiße A-ischa Malik."
     }
    ]
   },
@@ -970,7 +972,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Hallo, Ayesha! Ich bin Omar.",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Hallo, A-ischa! Ich bin Omar."
     }
    ]
   },
@@ -990,7 +993,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Sehr gut! Ayesha und Omar."
+     "text": "Sehr gut! Ayesha und Omar.",
+     "say": "Sehr gut! A-ischa und Omar."
     }
    ]
   },
@@ -1021,7 +1025,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Tschüss, Ayesha!",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Tschüss, Aisha!"
     }
    ]
   },
@@ -1052,7 +1057,8 @@
      "voice": "de-DE-AmalaNeural",
      "text": "Guten Morgen! Ich heiße Ayesha Malik.",
      "pitch": "+22Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Guten Morgen! Ich heiße A-ischa Malik."
     }
    ]
   },
@@ -1188,7 +1194,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Guten Abend! Ich heiße Ayesha Malik."
+     "text": "Guten Abend! Ich heiße Ayesha Malik.",
+     "say": "Guten Abend! Ich heiße A-ischa Malik."
     }
    ]
   },
@@ -1585,7 +1592,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Guten Abend! Woher kommen Sie, Ayesha?"
+     "text": "Guten Abend! Woher kommen Sie, Ayesha?",
+     "say": "Guten Abend! Woher kommen Sie, A-ischa?"
     }
    ]
   },
@@ -1709,7 +1717,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Herr Schmidt, das ist Ayesha Malik.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Herr Schmidt, das ist A-ischa Malik."
     }
    ]
   },
@@ -1798,7 +1807,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ayesha kommt aus Pakistan."
+     "text": "Ayesha kommt aus Pakistan.",
+     "say": "A-ischa kommt aus Pakistan."
     }
    ]
   },
@@ -2226,7 +2236,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Ayesha, ist das deine Familie?",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "A-ischa, ist das deine Familie?"
     }
    ]
   },
@@ -2356,7 +2367,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ja, Ayesha ist meine Frau.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Ja, A-ischa ist meine Frau."
     }
    ]
   },
@@ -2918,7 +2930,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Richtig! Und die Antwort, Ayesha?"
+     "text": "Richtig! Und die Antwort, Ayesha?",
+     "say": "Richtig! Und die Antwort, A-ischa?"
     }
    ]
   },
@@ -3037,7 +3050,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Ayesha schreibt sehr gut.",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "A-ischa schreibt sehr gut."
     }
    ]
   },
@@ -3627,7 +3641,8 @@
      "voice": "de-DE-AmalaNeural",
      "text": "Guten Tag, Herr Schmidt! Ayesha Malik.",
      "pitch": "+22Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Guten Tag, Herr Schmidt! A-ischa Malik."
     }
    ]
   },
@@ -4158,7 +4173,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Danke! Ayesha, hast du Hunger?",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Danke! A-ischa, hast du Hunger?"
     }
    ]
   },
@@ -5462,7 +5478,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ayesha, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "A-ischa, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten."
     }
    ]
   },
@@ -5493,7 +5510,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ayesha, die Möbel sind hier! Wo ist der Tisch?",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "A-ischa, die Möbel sind hier! Wo ist der Tisch?"
     }
    ]
   },
@@ -5945,7 +5963,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ayesha, wann stehst du auf?",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "A-ischa, wann stehst du auf?"
     }
    ]
   },
@@ -6066,7 +6085,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Ayesha, was machst du in der Freizeit?",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "A-ischa, was machst du in der Freizeit?"
     }
    ]
   },
@@ -6731,7 +6751,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Wir haben kein Auto, Ayesha! Wir fahren mit dem Zug.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Wir haben kein Auto, A-ischa! Wir fahren mit dem Zug."
     }
    ]
   },
@@ -7172,7 +7193,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Nein, Ayesha lernt Deutsch. Sie möchte ein Praktikum machen, denn sie möchte in Deutschland arbeiten.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Nein, A-ischa lernt Deutsch. Sie möchte ein Praktikum machen, denn sie möchte in Deutschland arbeiten."
     }
    ]
   },
@@ -7203,7 +7225,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ayesha, was sind Sie von Beruf?"
+     "text": "Ayesha, was sind Sie von Beruf?",
+     "say": "A-ischa, was sind Sie von Beruf?"
     }
    ]
   },
@@ -7276,7 +7299,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ayesha, Sie können gut lesen und schreiben."
+     "text": "Ayesha, Sie können gut lesen und schreiben.",
+     "say": "A-ischa, Sie können gut lesen und schreiben."
     }
    ]
   },
@@ -7643,7 +7667,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Das ist Bilal, und das ist seine Frau Ayesha."
+     "text": "Das ist Bilal, und das ist seine Frau Ayesha.",
+     "say": "Das ist Bilal, und das ist seine Frau A-ischa."
     }
    ]
   },
@@ -7652,7 +7677,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ayesha und ihr Mann wohnen in Frankfurt."
+     "text": "Ayesha und ihr Mann wohnen in Frankfurt.",
+     "say": "A-ischa und ihr Mann wohnen in Frankfurt."
     }
    ]
   },
@@ -7758,7 +7784,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ja, ja. Danke, Ayesha.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Ja, ja. Danke, A-ischa."
     }
    ]
   },
@@ -8254,7 +8281,8 @@
      "voice": "de-DE-AmalaNeural",
      "text": "Guten Tag! Ich habe einen Termin. Mein Name ist Ayesha Malik.",
      "pitch": "+22Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Guten Tag! Ich habe einen Termin. Mein Name ist A-ischa Malik."
     }
    ]
   },
@@ -8913,7 +8941,8 @@
      "voice": "de-DE-SeraphinaMultilingualNeural",
      "text": "Bilal, ich habe eine Einladung für dich und Ayesha.",
      "pitch": "-20Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Bilal, ich habe eine Einladung für dich und A-ischa."
     }
    ]
   },
@@ -8990,7 +9019,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Ayesha kocht sehr gut. Sie macht einen Kuchen.",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "A-ischa kocht sehr gut. Sie macht einen Kuchen."
     }
    ]
   },
@@ -9439,7 +9469,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Sehr gut, Omar! Und Sie, Ayesha?"
+     "text": "Sehr gut, Omar! Und Sie, Ayesha?",
+     "say": "Sehr gut, Omar! Und Sie, A-ischa?"
     }
    ]
   },
@@ -9776,7 +9807,8 @@
      "voice": "de-DE-FlorianMultilingualNeural",
      "text": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
      "pitch": "-12Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Und hier ist ein Kuchen. A-ischa hat ihn gemacht."
     }
    ]
   },
@@ -9785,7 +9817,8 @@
    "lines": [
     {
      "voice": "de-DE-ConradNeural",
-     "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal."
+     "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal.",
+     "say": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von A-ischa und Bilal."
     }
    ]
   },
@@ -9807,7 +9840,8 @@
      "voice": "de-DE-KillianNeural",
      "text": "Frau Weber, Ayesha spricht jetzt gut Deutsch!",
      "pitch": "+16Hz",
-     "rate": "+4%"
+     "rate": "+4%",
+     "say": "Frau Weber, A-ischa spricht jetzt gut Deutsch!"
     }
    ]
   },
@@ -9849,7 +9883,8 @@
      "voice": "de-DE-SeraphinaMultilingualNeural",
      "text": "Herzlichen Glückwunsch, Ayesha!",
      "pitch": "-20Hz",
-     "rate": "-4%"
+     "rate": "-4%",
+     "say": "Herzlichen Glückwunsch, Aisha!"
     }
    ]
   },
@@ -9894,7 +9929,8 @@
    "lines": [
     {
      "voice": "de-DE-KatjaNeural",
-     "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt."
+     "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt.",
+     "say": "Ich heiße A-ischa. Ich komme aus Pakistan und wohne in Frankfurt."
     }
    ]
   },

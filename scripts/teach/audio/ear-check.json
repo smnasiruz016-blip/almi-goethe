@@ -1258,13 +1258,13 @@
   },
   "g0089": {
    "pass": true,
-   "sha": "a22d15018388dec4",
-   "seconds": 1.17,
+   "sha": "ba64ad4e4bc6ea73",
+   "seconds": 1.28,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ich bin Ayesha.",
-     "heard": "Ich bin Ayesha.",
+     "heard": "Ich bin Aisha.",
      "pass": true,
      "model": "large-v3#"
     }
@@ -1356,7 +1356,7 @@
   },
   "g0096": {
    "pass": true,
-   "sha": "d51feb5cc7936b16",
+   "sha": "3472877f0fabb586",
    "seconds": 4.58,
    "lengthOk": true,
    "lines": [
@@ -1412,8 +1412,8 @@
   },
   "g0100": {
    "pass": true,
-   "sha": "1be12400d11a0697",
-   "seconds": 3.04,
+   "sha": "2e355df9dea28e6a",
+   "seconds": 3.1,
    "lengthOk": true,
    "lines": [
     {
@@ -1441,15 +1441,15 @@
   },
   "g0102": {
    "pass": true,
-   "sha": "08d7850986b36084",
-   "seconds": 3.13,
+   "sha": "f2d7c28181877f2f",
+   "seconds": 3.19,
    "lengthOk": true,
    "lines": [
     {
      "text": "Sehr gut! Ayesha und Omar.",
      "heard": "Sehr gut. Ayesha und Omar.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -1483,17 +1483,15 @@
   },
   "g0105": {
    "pass": true,
-   "sha": "c1fa5b681cf0320a",
-   "seconds": 1.2,
+   "sha": "001c36d98869f462",
+   "seconds": 1.27,
    "lengthOk": true,
    "lines": [
     {
      "text": "Tschüss, Ayesha!",
-     "heard": "Tschüss, ISR.",
+     "heard": "Tschüss, Aisha!",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 80: Tschüss, ISR -1.4, Tschüss, Ayesha -2.8, Tschüss -4.4; against Tschüss, ISR: clip -1.4, its own recording -7.8; against Tschüss: clip +1.7, its own recording -10.1; against Auf Wiedersehen: clip +2.0, its own recording -12.9; 1.07 s, rendered again 1.07 s",
-     "by": "chosen against its rivals"
+     "model": "small@6"
     }
    ]
   },
@@ -1528,7 +1526,7 @@
   },
   "g0108": {
    "pass": true,
-   "sha": "2468b8209287246d",
+   "sha": "70c143029536c524",
    "seconds": 3.54,
    "lengthOk": true,
    "lines": [
@@ -1724,7 +1722,7 @@
   },
   "g0122": {
    "pass": true,
-   "sha": "ff39b752caf15d31",
+   "sha": "aa94770921f84408",
    "seconds": 3.6,
    "lengthOk": true,
    "lines": [
@@ -2300,8 +2298,8 @@
   },
   "g0163": {
    "pass": true,
-   "sha": "6166b23edf3105ca",
-   "seconds": 3.82,
+   "sha": "e88975a3540175d2",
+   "seconds": 3.8,
    "lengthOk": true,
    "lines": [
     {
@@ -2468,8 +2466,8 @@
   },
   "g0175": {
    "pass": true,
-   "sha": "c9330766cdd766d2",
-   "seconds": 2.01,
+   "sha": "2399c5874d39178e",
+   "seconds": 2.0,
    "lengthOk": true,
    "lines": [
     {
@@ -2594,15 +2592,15 @@
   },
   "g0184": {
    "pass": true,
-   "sha": "d75bb52fb247d00c",
-   "seconds": 2.07,
+   "sha": "d73b5275eb6dad6f",
+   "seconds": 2.1,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha kommt aus Pakistan.",
      "heard": "Ayesha kommt aus Pakistan.",
      "pass": true,
-     "model": "small@6"
+     "model": "medium@6"
     }
    ]
   },
@@ -3212,8 +3210,8 @@
   },
   "g0228": {
    "pass": true,
-   "sha": "b6c59a207649e3fc",
-   "seconds": 2.31,
+   "sha": "cfda6b6aa8c3ad67",
+   "seconds": 2.33,
    "lengthOk": true,
    "lines": [
     {
@@ -3380,8 +3378,8 @@
   },
   "g0240": {
    "pass": true,
-   "sha": "e77b888387fcc431",
-   "seconds": 1.78,
+   "sha": "c7a8dae3eab80d53",
+   "seconds": 1.76,
    "lengthOk": true,
    "lines": [
     {
@@ -4192,8 +4190,8 @@
   },
   "g0298": {
    "pass": true,
-   "sha": "4e792f63aa242c6d",
-   "seconds": 3.64,
+   "sha": "2b650d77559b0185",
+   "seconds": 3.67,
    "lengthOk": true,
    "lines": [
     {
@@ -4346,8 +4344,8 @@
   },
   "g0309": {
    "pass": true,
-   "sha": "6e678d23f679abf5",
-   "seconds": 1.48,
+   "sha": "9b61f7d41814b761",
+   "seconds": 1.52,
    "lengthOk": true,
    "lines": [
     {
@@ -5189,7 +5187,7 @@
   },
   "g0369": {
    "pass": true,
-   "sha": "9c13de9deb11dd01",
+   "sha": "4a1f3ebb925161c2",
    "seconds": 3.49,
    "lengthOk": true,
    "lines": [
@@ -5961,15 +5959,15 @@
   },
   "g0424": {
    "pass": true,
-   "sha": "2c7c73866a6cec87",
-   "seconds": 2.98,
+   "sha": "69aa03e601d2d9b8",
+   "seconds": 3.04,
    "lengthOk": true,
    "lines": [
     {
      "text": "Danke! Ayesha, hast du Hunger?",
      "heard": "Danke. Ayesha, hast du Hunger?",
      "pass": true,
-     "model": "small@6"
+     "model": "medium@6"
     }
    ]
   },
@@ -7820,8 +7818,8 @@
   },
   "g0556": {
    "pass": true,
-   "sha": "e7c496e7935e95a5",
-   "seconds": 4.57,
+   "sha": "9ea373f7a40406a6",
+   "seconds": 4.61,
    "lengthOk": true,
    "lines": [
     {
@@ -7862,8 +7860,8 @@
   },
   "g0559": {
    "pass": true,
-   "sha": "0f3817f9009f10f8",
-   "seconds": 3.64,
+   "sha": "9228b8e21e703413",
+   "seconds": 3.7,
    "lengthOk": true,
    "lines": [
     {
@@ -8508,8 +8506,8 @@
   },
   "g0605": {
    "pass": true,
-   "sha": "2051d4a58032ecd1",
-   "seconds": 1.77,
+   "sha": "16f8fd3c2d88b8a5",
+   "seconds": 1.8,
    "lengthOk": true,
    "lines": [
     {
@@ -8662,8 +8660,8 @@
   },
   "g0616": {
    "pass": true,
-   "sha": "ae84d062d75d83a3",
-   "seconds": 2.47,
+   "sha": "a8c52b3dc5f2d3c3",
+   "seconds": 2.51,
    "lengthOk": true,
    "lines": [
     {
@@ -9602,8 +9600,8 @@
   },
   "g0683": {
    "pass": true,
-   "sha": "0419bc6dd7119f0d",
-   "seconds": 3.97,
+   "sha": "2c458bbfaa3ba46a",
+   "seconds": 4.02,
    "lengthOk": true,
    "lines": [
     {
@@ -10234,7 +10232,7 @@
   },
   "g0728": {
    "pass": true,
-   "sha": "9c78094f26ebdd48",
+   "sha": "6b73ecdd17d04980",
    "seconds": 6.15,
    "lengthOk": true,
    "lines": [
@@ -10276,15 +10274,15 @@
   },
   "g0731": {
    "pass": true,
-   "sha": "61c2194922659cda",
-   "seconds": 2.38,
+   "sha": "58def23851fe20a7",
+   "seconds": 2.43,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha, was sind Sie von Beruf?",
      "heard": "Ayesha, was sind Sie von Beruf?",
      "pass": true,
-     "model": "medium@6"
+     "model": "medium"
     }
    ]
   },
@@ -10374,8 +10372,8 @@
   },
   "g0738": {
    "pass": true,
-   "sha": "4fd1699b55523c7e",
-   "seconds": 3.28,
+   "sha": "820db9e760382ba3",
+   "seconds": 3.39,
    "lengthOk": true,
    "lines": [
     {
@@ -10913,8 +10911,8 @@
   },
   "g0776": {
    "pass": true,
-   "sha": "7a8c48115532961c",
-   "seconds": 3.41,
+   "sha": "6923bd20151c6d0e",
+   "seconds": 3.43,
    "lengthOk": true,
    "lines": [
     {
@@ -10927,7 +10925,7 @@
   },
   "g0777": {
    "pass": true,
-   "sha": "03c2dcd464ef9a26",
+   "sha": "db90271f1f485d85",
    "seconds": 2.67,
    "lengthOk": true,
    "lines": [
@@ -11067,13 +11065,13 @@
   },
   "g0787": {
    "pass": true,
-   "sha": "915f7332697b5b36",
-   "seconds": 2.58,
+   "sha": "01627929ceb6b6a2",
+   "seconds": 2.62,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ja, ja. Danke, Ayesha.",
-     "heard": "Ja, ja. Danke, Ayesha.",
+     "heard": "Ja ja. Danke Ayesha.",
      "pass": true,
      "model": "small@6"
     }
@@ -11784,8 +11782,8 @@
   },
   "g0838": {
    "pass": true,
-   "sha": "8a799fc6f3e659ec",
-   "seconds": 5.98,
+   "sha": "4d2e59dabe7d5313",
+   "seconds": 6.0,
    "lengthOk": true,
    "lines": [
     {
@@ -12722,8 +12720,8 @@
   },
   "g0905": {
    "pass": true,
-   "sha": "c963b3045d0917f9",
-   "seconds": 3.75,
+   "sha": "d1e1057280aed974",
+   "seconds": 3.87,
    "lengthOk": true,
    "lines": [
     {
@@ -12820,8 +12818,8 @@
   },
   "g0912": {
    "pass": true,
-   "sha": "8545c383e58ddee6",
-   "seconds": 3.3,
+   "sha": "2681c1c168bf70e5",
+   "seconds": 3.33,
    "lengthOk": true,
    "lines": [
     {
@@ -13464,8 +13462,8 @@
   },
   "g0958": {
    "pass": true,
-   "sha": "17f8bf5856cfe73e",
-   "seconds": 3.78,
+   "sha": "d49fea22dfd91071",
+   "seconds": 3.72,
    "lengthOk": true,
    "lines": [
     {
@@ -13926,22 +13924,22 @@
   },
   "g0991": {
    "pass": true,
-   "sha": "d18dec80baeb29ca",
-   "seconds": 3.62,
+   "sha": "a08c9d348a8fe064",
+   "seconds": 3.64,
    "lengthOk": true,
    "lines": [
     {
      "text": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
      "heard": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
   "g0992": {
    "pass": true,
-   "sha": "75f6266a133fd98a",
-   "seconds": 4.83,
+   "sha": "520a715473f0a68b",
+   "seconds": 4.81,
    "lengthOk": true,
    "lines": [
     {
@@ -13968,8 +13966,8 @@
   },
   "g0994": {
    "pass": true,
-   "sha": "5cf0f70e9ffb8f6a",
-   "seconds": 2.55,
+   "sha": "bce4464f7f721693",
+   "seconds": 2.59,
    "lengthOk": true,
    "lines": [
     {
@@ -14024,17 +14022,15 @@
   },
   "g0998": {
    "pass": true,
-   "sha": "d32f447b20c54457",
+   "sha": "ea23dac2b543e32e",
    "seconds": 2.43,
    "lengthOk": true,
    "lines": [
     {
      "text": "Herzlichen Glückwunsch, Ayesha!",
-     "heard": "Herzlichen Glückwunsch, ISH!",
+     "heard": "Herzlichen Glückwunsch, Aisha!",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 80: Herzlichen Glückwunsch, ISH -0.9, Herzlichen Glückwunsch, Ayesha -3.7, Hallo -5.8; against Herzlichen Glückwunsch, ISH: clip -2.8, its own recording -6.6; against Hallo: clip +2.2, its own recording -14.2; against Guten Morgen: clip +2.9, its own recording -13.7; 2.30 s, rendered again 2.30 s",
-     "by": "chosen against its rivals"
+     "model": "small@6"
     }
    ]
   },
@@ -14096,8 +14092,8 @@
   },
   "g1003": {
    "pass": true,
-   "sha": "9cc1c0881d204f4d",
-   "seconds": 5.42,
+   "sha": "99af872ff671bb5a",
+   "seconds": 5.48,
    "lengthOk": true,
    "lines": [
     {

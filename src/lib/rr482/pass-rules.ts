@@ -58,7 +58,7 @@ export const PASS_RULES: Record<PassRuleKey, PassRule> = {
     exam: "Deutsch-Test für Zuwanderer (DTZ)",
     rule: "From 1 Nov 2026, B1 needs Sprechen at B1, one written part (Hören/Lesen or Schreiben) at B1 AND the other written part at least at A2. Below A2 there is no certificate.",
     since: "1 Nov 2026",
-    source: "Verordnung zur Änderung der IntTestV, BGBl. I 2026 Nr. 306 (wording read in secondary sources only)",
+    source: "IntTestV § 10 as changed by BGBl. I 2026 Nr. 306 (gesetze-im-internet.de, read on 2 January 2027)",
   },
   EINBUERGERUNGSTEST: {
     exam: "Einbürgerungstest / Leben in Deutschland",
@@ -66,9 +66,9 @@ export const PASS_RULES: Record<PassRuleKey, PassRule> = {
     source: "EinbTestV § 1; BAMF",
   },
   OESD_B1: {
-    exam: "ÖSD Zertifikat B1 (ZB1, = Goethe-/ÖSD-Zertifikat B1)",
-    rule: "Modular: each module is passed on its own at 60 of 100 points, and a module can be repeated any number of times.",
-    source: "ÖSD ZB1 DFB 10/2023",
+    exam: "ÖSD Zertifikat Deutsch Österreich B1 (ZDÖ B1)",
+    rule: "Two modules, each passed on its own: the written module with 135 of 225 points and the oral module with 45 of 75 (60% each).",
+    source: "ÖSD ZDÖ B1 DFB 10/2023",
   },
   OESD_C2: {
     exam: "ÖSD Zertifikat C2 (ZC2)",

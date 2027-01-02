@@ -9,6 +9,7 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 // RR-495: the metadata is the same for every visitor (static), so it names neither the free 48 hours nor a count that could go stale
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   title: "Pricing — AlmiGoethe Pro, $15/month, cancel anytime",
   description:
     "AlmiGoethe Pro — $15/month. Cancel anytime. Honest AI feedback on Schreiben and Sprechen, whole timed Lesen and Hören Modelltests at every level, and CEFR-level estimates across A1–C2.",
@@ -115,11 +116,6 @@ function PlanCard({
         (featured ? "border-almi-coral/40 ring-2 ring-almi-coral/20" : "border-almi-bg-peach")
       }
     >
-      {featured && (
-        <p className="mb-3 inline-block rounded-md bg-almi-coral px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-almi-ink">
-          Best value
-        </p>
-      )}
       <h2 className="text-xl font-semibold text-almi-ink">{name}</h2>
       <p className="mt-2">
         <span className="text-4xl font-bold text-almi-ink">{price}</span>

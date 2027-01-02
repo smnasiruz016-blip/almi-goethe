@@ -522,8 +522,8 @@ function ExamResult({
             </p>
           ) : (
             <p className="mt-4 rounded-xl bg-almi-paper px-4 py-3 text-sm text-almi-text">
-              telc is <span className="font-semibold text-almi-ink">modular</span>: each part is passed
-              independently at 60%. This is a practice estimate for one part, not an official telc result.
+              telc asks for <span className="font-semibold text-almi-ink">60% in the written and in the oral part</span>,
+              and the whole exam is taken together the first time. This is a practice estimate for one part, not an official telc result.
             </p>
           )}
         </div>
