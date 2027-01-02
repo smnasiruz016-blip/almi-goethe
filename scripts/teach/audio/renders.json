@@ -1478,14 +1478,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ich bin Ayesha."
+    "text": "Ich bin Ayesha.",
+    "say": "Ich bin A-ischa."
    }
   ],
   "file": "g0089.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 1.17,
+  "seconds": 1.28,
   "pieces": [
    ".audio-pieces/g0089/00.wav"
   ]
@@ -1642,7 +1643,8 @@
     "voice": "de-DE-AmalaNeural",
     "text": "Guten Abend, Frau Weber! Ich heiße Ayesha Malik.",
     "pitch": "+22Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Guten Abend, Frau Weber! Ich heiße A-ischa Malik."
    }
   ],
   "file": "g0096.mp3",
@@ -1678,14 +1680,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Hallo, Ayesha! Ich bin Omar.",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Hallo, A-ischa! Ich bin Omar."
    }
   ],
   "file": "g0100.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 3.04,
+  "seconds": 3.1,
   "pieces": [
    ".audio-pieces/g0100/00.wav"
   ]
@@ -1694,14 +1697,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Sehr gut! Ayesha und Omar."
+    "text": "Sehr gut! Ayesha und Omar.",
+    "say": "Sehr gut! A-ischa und Omar."
    }
   ],
   "file": "g0102.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.13,
+  "seconds": 3.19,
   "pieces": [
    ".audio-pieces/g0102/00.wav"
   ]
@@ -1746,14 +1750,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Tschüss, Ayesha!",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Tschüss, Aisha!"
    }
   ],
   "file": "g0105.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 1.2,
+  "seconds": 1.27,
   "pieces": [
    ".audio-pieces/g0105/00.wav"
   ]
@@ -1782,7 +1787,8 @@
     "voice": "de-DE-AmalaNeural",
     "text": "Guten Morgen! Ich heiße Ayesha Malik.",
     "pitch": "+22Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Guten Morgen! Ich heiße A-ischa Malik."
    }
   ],
   "file": "g0108.mp3",
@@ -2064,7 +2070,8 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Guten Abend! Ich heiße Ayesha Malik."
+    "text": "Guten Abend! Ich heiße Ayesha Malik.",
+    "say": "Guten Abend! Ich heiße A-ischa Malik."
    }
   ],
   "file": "g0122.mp3",
@@ -2700,14 +2707,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Guten Abend! Woher kommen Sie, Ayesha?"
+    "text": "Guten Abend! Woher kommen Sie, Ayesha?",
+    "say": "Guten Abend! Woher kommen Sie, A-ischa?"
    }
   ],
   "file": "g0163.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.82,
+  "seconds": 3.8,
   "pieces": [
    ".audio-pieces/g0163/00.wav"
   ]
@@ -2908,14 +2916,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Herr Schmidt, das ist Ayesha Malik.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Herr Schmidt, das ist A-ischa Malik."
    }
   ],
   "file": "g0175.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 2.01,
+  "seconds": 2.0,
   "pieces": [
    ".audio-pieces/g0175/00.wav"
   ]
@@ -3040,14 +3049,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ayesha kommt aus Pakistan."
+    "text": "Ayesha kommt aus Pakistan.",
+    "say": "A-ischa kommt aus Pakistan."
    }
   ],
   "file": "g0184.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 2.07,
+  "seconds": 2.1,
   "pieces": [
    ".audio-pieces/g0184/00.wav"
   ]
@@ -3796,14 +3806,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Ayesha, ist das deine Familie?",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "A-ischa, ist das deine Familie?"
    }
   ],
   "file": "g0228.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 2.31,
+  "seconds": 2.33,
   "pieces": [
    ".audio-pieces/g0228/00.wav"
   ]
@@ -4026,14 +4037,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ja, Ayesha ist meine Frau.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Ja, A-ischa ist meine Frau."
    }
   ],
   "file": "g0240.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 1.78,
+  "seconds": 1.76,
   "pieces": [
    ".audio-pieces/g0240/00.wav"
   ]
@@ -4976,14 +4988,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Richtig! Und die Antwort, Ayesha?"
+    "text": "Richtig! Und die Antwort, Ayesha?",
+    "say": "Richtig! Und die Antwort, A-ischa?"
    }
   ],
   "file": "g0298.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.64,
+  "seconds": 3.67,
   "pieces": [
    ".audio-pieces/g0298/00.wav"
   ]
@@ -5190,14 +5203,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Ayesha schreibt sehr gut.",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "A-ischa schreibt sehr gut."
    }
   ],
   "file": "g0309.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 1.48,
+  "seconds": 1.52,
   "pieces": [
    ".audio-pieces/g0309/00.wav"
   ]
@@ -6200,7 +6214,8 @@
     "voice": "de-DE-AmalaNeural",
     "text": "Guten Tag, Herr Schmidt! Ayesha Malik.",
     "pitch": "+22Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Guten Tag, Herr Schmidt! A-ischa Malik."
    }
   ],
   "file": "g0369.mp3",
@@ -7116,14 +7131,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Danke! Ayesha, hast du Hunger?",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Danke! A-ischa, hast du Hunger?"
    }
   ],
   "file": "g0424.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 2.98,
+  "seconds": 3.04,
   "pieces": [
    ".audio-pieces/g0424/00.wav"
   ]
@@ -9328,14 +9344,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ayesha, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "A-ischa, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten."
    }
   ],
   "file": "g0556.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 4.57,
+  "seconds": 4.61,
   "pieces": [
    ".audio-pieces/g0556/00.wav"
   ]
@@ -9396,14 +9413,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ayesha, die Möbel sind hier! Wo ist der Tisch?",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "A-ischa, die Möbel sind hier! Wo ist der Tisch?"
    }
   ],
   "file": "g0559.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 3.64,
+  "seconds": 3.7,
   "pieces": [
    ".audio-pieces/g0559/00.wav"
   ]
@@ -10188,14 +10206,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ayesha, wann stehst du auf?",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "A-ischa, wann stehst du auf?"
    }
   ],
   "file": "g0605.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 1.77,
+  "seconds": 1.8,
   "pieces": [
    ".audio-pieces/g0605/00.wav"
   ]
@@ -10368,14 +10387,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Ayesha, was machst du in der Freizeit?",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "A-ischa, was machst du in der Freizeit?"
    }
   ],
   "file": "g0616.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 2.47,
+  "seconds": 2.51,
   "pieces": [
    ".audio-pieces/g0616/00.wav"
   ]
@@ -11564,14 +11584,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Wir haben kein Auto, Ayesha! Wir fahren mit dem Zug.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Wir haben kein Auto, A-ischa! Wir fahren mit dem Zug."
    }
   ],
   "file": "g0683.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 3.97,
+  "seconds": 4.02,
   "pieces": [
    ".audio-pieces/g0683/00.wav"
   ]
@@ -12256,14 +12277,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ayesha, was sind Sie von Beruf?"
+    "text": "Ayesha, was sind Sie von Beruf?",
+    "say": "A-ischa, was sind Sie von Beruf?"
    }
   ],
   "file": "g0731.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 2.38,
+  "seconds": 2.43,
   "pieces": [
    ".audio-pieces/g0731/00.wav"
   ]
@@ -12310,7 +12332,8 @@
     "voice": "de-DE-KillianNeural",
     "text": "Nein, Ayesha lernt Deutsch. Sie möchte ein Praktikum machen, denn sie möchte in Deutschland arbeiten.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Nein, A-ischa lernt Deutsch. Sie möchte ein Praktikum machen, denn sie möchte in Deutschland arbeiten."
    }
   ],
   "file": "g0728.mp3",
@@ -12414,14 +12437,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ayesha, Sie können gut lesen und schreiben."
+    "text": "Ayesha, Sie können gut lesen und schreiben.",
+    "say": "A-ischa, Sie können gut lesen und schreiben."
    }
   ],
   "file": "g0738.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.28,
+  "seconds": 3.39,
   "pieces": [
    ".audio-pieces/g0738/00.wav"
   ]
@@ -13065,14 +13089,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Das ist Bilal, und das ist seine Frau Ayesha."
+    "text": "Das ist Bilal, und das ist seine Frau Ayesha.",
+    "say": "Das ist Bilal, und das ist seine Frau A-ischa."
    }
   ],
   "file": "g0776.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.41,
+  "seconds": 3.43,
   "pieces": [
    ".audio-pieces/g0776/00.wav"
   ]
@@ -13081,7 +13106,8 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ayesha und ihr Mann wohnen in Frankfurt."
+    "text": "Ayesha und ihr Mann wohnen in Frankfurt.",
+    "say": "A-ischa und ihr Mann wohnen in Frankfurt."
    }
   ],
   "file": "g0777.mp3",
@@ -13275,14 +13301,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ja, ja. Danke, Ayesha.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Ja, ja. Danke, A-ischa."
    }
   ],
   "file": "g0787.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 2.58,
+  "seconds": 2.62,
   "pieces": [
    ".audio-pieces/g0787/00.wav"
   ]
@@ -14178,14 +14205,15 @@
     "voice": "de-DE-AmalaNeural",
     "text": "Guten Tag! Ich habe einen Termin. Mein Name ist Ayesha Malik.",
     "pitch": "+22Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Guten Tag! Ich habe einen Termin. Mein Name ist A-ischa Malik."
    }
   ],
   "file": "g0838.mp3",
   "voices": [
    "de-DE-AmalaNeural"
   ],
-  "seconds": 5.98,
+  "seconds": 6.0,
   "pieces": [
    ".audio-pieces/g0838/00.wav"
   ]
@@ -15222,14 +15250,15 @@
     "voice": "de-DE-SeraphinaMultilingualNeural",
     "text": "Bilal, ich habe eine Einladung für dich und Ayesha.",
     "pitch": "-20Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Bilal, ich habe eine Einladung für dich und A-ischa."
    }
   ],
   "file": "g0905.mp3",
   "voices": [
    "de-DE-SeraphinaMultilingualNeural"
   ],
-  "seconds": 3.75,
+  "seconds": 3.87,
   "pieces": [
    ".audio-pieces/g0905/00.wav"
   ]
@@ -15364,14 +15393,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Ayesha kocht sehr gut. Sie macht einen Kuchen.",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "A-ischa kocht sehr gut. Sie macht einen Kuchen."
    }
   ],
   "file": "g0912.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 3.3,
+  "seconds": 3.33,
   "pieces": [
    ".audio-pieces/g0912/00.wav"
   ]
@@ -16135,14 +16165,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Sehr gut, Omar! Und Sie, Ayesha?"
+    "text": "Sehr gut, Omar! Und Sie, Ayesha?",
+    "say": "Sehr gut, Omar! Und Sie, A-ischa?"
    }
   ],
   "file": "g0958.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 3.78,
+  "seconds": 3.72,
   "pieces": [
    ".audio-pieces/g0958/00.wav"
   ]
@@ -16671,14 +16702,15 @@
     "voice": "de-DE-FlorianMultilingualNeural",
     "text": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
     "pitch": "-12Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Und hier ist ein Kuchen. A-ischa hat ihn gemacht."
    }
   ],
   "file": "g0991.mp3",
   "voices": [
    "de-DE-FlorianMultilingualNeural"
   ],
-  "seconds": 3.62,
+  "seconds": 3.64,
   "pieces": [
    ".audio-pieces/g0991/00.wav"
   ]
@@ -16739,14 +16771,15 @@
     "voice": "de-DE-KillianNeural",
     "text": "Frau Weber, Ayesha spricht jetzt gut Deutsch!",
     "pitch": "+16Hz",
-    "rate": "+4%"
+    "rate": "+4%",
+    "say": "Frau Weber, A-ischa spricht jetzt gut Deutsch!"
    }
   ],
   "file": "g0994.mp3",
   "voices": [
    "de-DE-KillianNeural"
   ],
-  "seconds": 2.55,
+  "seconds": 2.59,
   "pieces": [
    ".audio-pieces/g0994/00.wav"
   ]
@@ -16755,14 +16788,15 @@
   "asked": [
    {
     "voice": "de-DE-ConradNeural",
-    "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal."
+    "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal.",
+    "say": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von A-ischa und Bilal."
    }
   ],
   "file": "g0992.mp3",
   "voices": [
    "de-DE-ConradNeural"
   ],
-  "seconds": 4.83,
+  "seconds": 4.81,
   "pieces": [
    ".audio-pieces/g0992/00.wav"
   ]
@@ -16809,7 +16843,8 @@
     "voice": "de-DE-SeraphinaMultilingualNeural",
     "text": "Herzlichen Glückwunsch, Ayesha!",
     "pitch": "-20Hz",
-    "rate": "-4%"
+    "rate": "-4%",
+    "say": "Herzlichen Glückwunsch, Aisha!"
    }
   ],
   "file": "g0998.mp3",
@@ -16969,14 +17004,15 @@
   "asked": [
    {
     "voice": "de-DE-KatjaNeural",
-    "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt."
+    "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt.",
+    "say": "Ich heiße A-ischa. Ich komme aus Pakistan und wohne in Frankfurt."
    }
   ],
   "file": "g1003.mp3",
   "voices": [
    "de-DE-KatjaNeural"
   ],
-  "seconds": 5.42,
+  "seconds": 5.48,
   "pieces": [
    ".audio-pieces/g1003/00.wav"
   ]

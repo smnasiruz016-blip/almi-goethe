@@ -10,6 +10,7 @@ import { prisma } from "@/lib/prisma";
 import { hasPaidAccess } from "@/lib/billing/plans";
 import { startSession } from "@/lib/goethe/session";
 import { LEVEL_LABEL } from "@/lib/goethe/types";
+import { CourseLink } from "@/components/CourseLink";
 
 async function startMockAction() {
   "use server";
@@ -50,6 +51,9 @@ export default async function MockStartPage() {
         Lesen or Hören paper, open a Modelltest.
         {user.targetLevel ? ` Currently set to ${LEVEL_LABEL[user.targetLevel]}.` : ""}
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
 
       <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-5 text-sm text-almi-text">
         <p>

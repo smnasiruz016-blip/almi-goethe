@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-27.1",
- "importedAt": "2026-12-31",
+ "importedAt": "2027-01-02",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -31200,7 +31200,7 @@
   "g0089": {
    "file": "g0089.mp3",
    "text": "Ich bin Ayesha.",
-   "seconds": 1.17,
+   "seconds": 1.28,
    "earCheck": "PASS"
   },
   "g0090": {
@@ -31266,7 +31266,7 @@
   "g0100": {
    "file": "g0100.mp3",
    "text": "Hallo, Ayesha! Ich bin Omar.",
-   "seconds": 3.04,
+   "seconds": 3.1,
    "earCheck": "PASS"
   },
   "g0101": {
@@ -31278,7 +31278,7 @@
   "g0102": {
    "file": "g0102.mp3",
    "text": "Sehr gut! Ayesha und Omar.",
-   "seconds": 3.13,
+   "seconds": 3.19,
    "earCheck": "PASS"
   },
   "g0103": {
@@ -31296,7 +31296,7 @@
   "g0105": {
    "file": "g0105.mp3",
    "text": "Tschüss, Ayesha!",
-   "seconds": 1.2,
+   "seconds": 1.27,
    "earCheck": "PASS"
   },
   "g0106": {
@@ -31644,7 +31644,7 @@
   "g0163": {
    "file": "g0163.mp3",
    "text": "Guten Abend! Woher kommen Sie, Ayesha?",
-   "seconds": 3.82,
+   "seconds": 3.8,
    "earCheck": "PASS"
   },
   "g0164": {
@@ -31716,7 +31716,7 @@
   "g0175": {
    "file": "g0175.mp3",
    "text": "Herr Schmidt, das ist Ayesha Malik.",
-   "seconds": 2.01,
+   "seconds": 2,
    "earCheck": "PASS"
   },
   "g0176": {
@@ -31770,7 +31770,7 @@
   "g0184": {
    "file": "g0184.mp3",
    "text": "Ayesha kommt aus Pakistan.",
-   "seconds": 2.07,
+   "seconds": 2.1,
    "earCheck": "PASS"
   },
   "g0185": {
@@ -32034,7 +32034,7 @@
   "g0228": {
    "file": "g0228.mp3",
    "text": "Ayesha, ist das deine Familie?",
-   "seconds": 2.31,
+   "seconds": 2.33,
    "earCheck": "PASS"
   },
   "g0229": {
@@ -32106,7 +32106,7 @@
   "g0240": {
    "file": "g0240.mp3",
    "text": "Ja, Ayesha ist meine Frau.",
-   "seconds": 1.78,
+   "seconds": 1.76,
    "earCheck": "PASS"
   },
   "g0241": {
@@ -32454,7 +32454,7 @@
   "g0298": {
    "file": "g0298.mp3",
    "text": "Richtig! Und die Antwort, Ayesha?",
-   "seconds": 3.64,
+   "seconds": 3.67,
    "earCheck": "PASS"
   },
   "g0299": {
@@ -32520,7 +32520,7 @@
   "g0309": {
    "file": "g0309.mp3",
    "text": "Ayesha schreibt sehr gut.",
-   "seconds": 1.48,
+   "seconds": 1.52,
    "earCheck": "PASS"
   },
   "g0310": {
@@ -33210,7 +33210,7 @@
   "g0424": {
    "file": "g0424.mp3",
    "text": "Danke! Ayesha, hast du Hunger?",
-   "seconds": 2.98,
+   "seconds": 3.04,
    "earCheck": "PASS"
   },
   "g0425": {
@@ -34002,7 +34002,7 @@
   "g0556": {
    "file": "g0556.mp3",
    "text": "Ayesha, die Wohnung ist hell und ruhig. Wir möchten die Wohnung mieten.",
-   "seconds": 4.57,
+   "seconds": 4.61,
    "earCheck": "PASS"
   },
   "g0557": {
@@ -34020,7 +34020,7 @@
   "g0559": {
    "file": "g0559.mp3",
    "text": "Ayesha, die Möbel sind hier! Wo ist der Tisch?",
-   "seconds": 3.64,
+   "seconds": 3.7,
    "earCheck": "PASS"
   },
   "g0560": {
@@ -34296,7 +34296,7 @@
   "g0605": {
    "file": "g0605.mp3",
    "text": "Ayesha, wann stehst du auf?",
-   "seconds": 1.77,
+   "seconds": 1.8,
    "earCheck": "PASS"
   },
   "g0606": {
@@ -34362,7 +34362,7 @@
   "g0616": {
    "file": "g0616.mp3",
    "text": "Ayesha, was machst du in der Freizeit?",
-   "seconds": 2.47,
+   "seconds": 2.51,
    "earCheck": "PASS"
   },
   "g0617": {
@@ -34764,7 +34764,7 @@
   "g0683": {
    "file": "g0683.mp3",
    "text": "Wir haben kein Auto, Ayesha! Wir fahren mit dem Zug.",
-   "seconds": 3.97,
+   "seconds": 4.02,
    "earCheck": "PASS"
   },
   "g0684": {
@@ -35052,7 +35052,7 @@
   "g0731": {
    "file": "g0731.mp3",
    "text": "Ayesha, was sind Sie von Beruf?",
-   "seconds": 2.38,
+   "seconds": 2.43,
    "earCheck": "PASS"
   },
   "g0732": {
@@ -35094,7 +35094,7 @@
   "g0738": {
    "file": "g0738.mp3",
    "text": "Ayesha, Sie können gut lesen und schreiben.",
-   "seconds": 3.28,
+   "seconds": 3.39,
    "earCheck": "PASS"
   },
   "g0739": {
@@ -35322,7 +35322,7 @@
   "g0776": {
    "file": "g0776.mp3",
    "text": "Das ist Bilal, und das ist seine Frau Ayesha.",
-   "seconds": 3.41,
+   "seconds": 3.43,
    "earCheck": "PASS"
   },
   "g0777": {
@@ -35388,7 +35388,7 @@
   "g0787": {
    "file": "g0787.mp3",
    "text": "Ja, ja. Danke, Ayesha.",
-   "seconds": 2.58,
+   "seconds": 2.62,
    "earCheck": "PASS"
   },
   "g0788": {
@@ -35694,7 +35694,7 @@
   "g0838": {
    "file": "g0838.mp3",
    "text": "Guten Tag! Ich habe einen Termin. Mein Name ist Ayesha Malik.",
-   "seconds": 5.98,
+   "seconds": 6,
    "earCheck": "PASS"
   },
   "g0839": {
@@ -36096,7 +36096,7 @@
   "g0905": {
    "file": "g0905.mp3",
    "text": "Bilal, ich habe eine Einladung für dich und Ayesha.",
-   "seconds": 3.75,
+   "seconds": 3.87,
    "earCheck": "PASS"
   },
   "g0906": {
@@ -36138,7 +36138,7 @@
   "g0912": {
    "file": "g0912.mp3",
    "text": "Ayesha kocht sehr gut. Sie macht einen Kuchen.",
-   "seconds": 3.3,
+   "seconds": 3.33,
    "earCheck": "PASS"
   },
   "g0913": {
@@ -36414,7 +36414,7 @@
   "g0958": {
    "file": "g0958.mp3",
    "text": "Sehr gut, Omar! Und Sie, Ayesha?",
-   "seconds": 3.78,
+   "seconds": 3.72,
    "earCheck": "PASS"
   },
   "g0959": {
@@ -36612,13 +36612,13 @@
   "g0991": {
    "file": "g0991.mp3",
    "text": "Und hier ist ein Kuchen. Ayesha hat ihn gemacht.",
-   "seconds": 3.62,
+   "seconds": 3.64,
    "earCheck": "PASS"
   },
   "g0992": {
    "file": "g0992.mp3",
    "text": "Guten Abend! Ich bin Herr Schmidt, der Vermieter von Ayesha und Bilal.",
-   "seconds": 4.83,
+   "seconds": 4.81,
    "earCheck": "PASS"
   },
   "g0993": {
@@ -36630,7 +36630,7 @@
   "g0994": {
    "file": "g0994.mp3",
    "text": "Frau Weber, Ayesha spricht jetzt gut Deutsch!",
-   "seconds": 2.55,
+   "seconds": 2.59,
    "earCheck": "PASS"
   },
   "g0995": {
@@ -36684,7 +36684,7 @@
   "g1003": {
    "file": "g1003.mp3",
    "text": "Ich heiße Ayesha. Ich komme aus Pakistan und wohne in Frankfurt.",
-   "seconds": 5.42,
+   "seconds": 5.48,
    "earCheck": "PASS"
   },
   "g1004": {

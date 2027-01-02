@@ -55,7 +55,7 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     tagline:
       "The standardised German test for university admission, reported as a level (TDN) per section — with no overall score and no pass or fail.",
     format:
-      "Four sections — Leseverstehen (reading), Hörverstehen (listening), Schriftlicher Ausdruck (writing) and Mündlicher Ausdruck (speaking). It is taken as a digital exam at licensed test centres; check the official centre finder for where you can sit it.",
+      "Four sections — Leseverstehen (reading), Hörverstehen (listening), Schriftlicher Ausdruck (writing) and Mündlicher Ausdruck (speaking). It is taken as a digital exam at licensed test centres, and a paper version is still offered on some dates; check the official centre finder for where you can sit it.",
     scoring:
       "Each of the four sections is graded independently and reported as a TestDaF-Niveaustufe (TDN) — TDN 5, TDN 4 or TDN 3 — or as 'unter TDN 3' if below the band. There is no single total and no pass or fail: every section stands on its own. Universities set the TDN they want, commonly TDN 4 in each section.",
     usedFor:
@@ -72,9 +72,9 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     cefr: "C1",
     eyebrow: "University-admission German",
     tagline:
-      "A C1 German certificate for university admission, marked as a percentage with a 60% pass mark — taken as separate written and oral parts.",
+      "A C1 German certificate for university admission, marked as a percentage with a 60% pass mark in both the written and the oral part.",
     format:
-      "A written exam (Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck) plus a separate Mündlicher Ausdruck (oral). It is modular: the written and oral parts can be sat and passed separately.",
+      "A written exam (Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck) plus a separate Mündlicher Ausdruck (oral). You take the whole exam the first time. If you fail only the written or only the oral part, telc lets you repeat that part alone within a limited time; ask your centre.",
     scoring:
       "Marked as a percentage. You must reach 60% in each part (written and oral). It certifies C1 and is accepted for admission to German-taught degree programmes.",
     usedFor:
@@ -89,20 +89,20 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     fullName: "telc Deutsch B2",
     provider: "telc gGmbH",
     cefr: "B2",
-    eyebrow: "Skilled-work & health German",
+    eyebrow: "Upper-intermediate German",
     tagline:
-      "An upper-intermediate B2 German certificate, commonly asked for skilled-work and regulated health routes.",
+      "An upper-intermediate B2 German certificate for work and study.",
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
-      "Marked as a percentage, per part: telc asks for 60% in each part. We estimate against that 60% line so you can gauge where you stand.",
+      "Marked as a percentage, per part. We estimate against a line of 60% in each part, the rule telc publishes for its B1 exam, so you can gauge where you stand.",
     scoringNote:
       "We have not independently verified telc's exact official B2 pass thresholds, so our estimate is guidance, not an official telc result — confirm the real pass requirement with telc.",
     usedFor:
-      "B2 is frequently required for skilled-worker routes and for the recognition of regulated health professions (for example nursing). The exact level is set by the occupation and the competent authority.",
+      "For a regulated profession, the authority of your federal state says which level and which certificate it accepts. Ask it before you book the exam.",
     officialUrl: "https://www.telc.net/en/",
     officialLabel: "telc.net",
-    purposeSlugs: ["skilled-work", "medical-approbation"],
+    purposeSlugs: ["medical-approbation"],
   },
   TELC_B1: {
     exam: "TELC_B1",
@@ -110,18 +110,18 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     fullName: "telc Deutsch B1 (Zertifikat Deutsch)",
     provider: "telc gGmbH",
     cefr: "B1",
-    eyebrow: "Citizenship & skilled-work German",
+    eyebrow: "German for citizenship",
     tagline:
-      "The intermediate B1 German certificate — the usual level for naturalisation and many skilled-work routes.",
+      "The intermediate B1 German certificate — the usual level for naturalisation.",
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
       "Marked out of 300 points: you pass with at least 180 of 300, at least 135 of 225 in the written part and at least 45 of 75 in the oral part (60% in each part). telc Deutsch B1 corresponds to the 'Zertifikat Deutsch' level.",
     usedFor:
-      "B1 is the German level generally required for German citizenship (naturalisation) and is common on skilled-work routes. Confirm the current requirement with the relevant authority.",
+      "B1 is the German level generally required for German citizenship (naturalisation). Confirm the current requirement with the relevant authority.",
     officialUrl: "https://www.telc.net/en/",
     officialLabel: "telc.net",
-    purposeSlugs: ["citizenship", "skilled-work"],
+    purposeSlugs: ["citizenship"],
   },
   DTZ: {
     exam: "DTZ",
@@ -184,21 +184,21 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
   },
   OESD_B1: {
     exam: "OESD_B1",
-    name: "ÖSD Zertifikat B1",
+    name: "ÖSD ZDÖ B1",
     fullName: "ÖSD Zertifikat Deutsch Österreich B1 (ZDÖ B1)",
     provider: "the Österreichisches Sprachdiplom Deutsch (ÖSD)",
     cefr: "B1",
-    eyebrow: "Austrian integration & citizenship German",
+    eyebrow: "Austrian everyday German",
     tagline:
-      "The Austrian B1 German certificate — Module 2 of the Integration Agreement, for residence, integration and citizenship in Austria.",
+      "The Austrian B1 German certificate, with texts and situations from everyday life in Austria. It is not the integration exam: that one is run only by the ÖIF.",
     format:
       "Two modules that are certified separately: a written module (Lesen, Hören, Schreiben) and an oral module (Sprechen). You can sit each on its own; passing both within a year at the same centre gives the full certificate. Content is Austrian everyday life.",
     scoring:
-      "Each module is passed on its own at 60 of 100 points, and a module can be repeated any number of times. (ÖSD Zertifikat C2 differs: from 1 Aug 2026 four modules of 40 points, each passed at 24 of 40.)",
+      "The written module is passed with 135 of 225 points and the oral module with 45 of 75 (60% each). (ÖSD Zertifikat C2 differs: from 1 Aug 2026 four modules of 40 points, each passed at 24 of 40.)",
     scoringNote:
       "We estimate against ÖSD's roughly 60% pass line so you can gauge where you stand; the exact official point scheme is set by ÖSD — confirm the real requirement with the exam centre.",
     usedFor:
-      "ÖSD ZDÖ B1 is accepted for the Austrian Integration Agreement (Module 2, B1) and is the German level generally required for Austrian citizenship. On 10 December 2026 the Austrian National Council voted for a change to the faster route that uses German at B2: from 1 January 2028 the B2 proof there would have to be the integration exam of the ÖIF (parlament.gv.at, PK1221, checked on 25 December 2026). Confirm the current requirement with the Austrian authority.",
+      "ÖSD ZDÖ B1 shows German at B1. It does not replace the integration exam: the ÖSD offered integration exams from July 2018 to May 2021, and since then only the ÖIF (Österreichischer Integrationsfonds) holds them (osd.at, checked on 2 January 2027). If you need proof for the Integration Agreement (Module 2) or for citizenship, ask the authority which certificate it accepts before you book. On 10 December 2026 the Austrian National Council voted for a change to the faster route that uses German at B2: from 1 January 2028 the B2 proof there would have to be the integration exam of the ÖIF (parlament.gv.at, PK1221, checked on 25 December 2026). Confirm the current requirement with the Austrian authority.",
     officialUrl: "https://www.osd.at/",
     officialLabel: "osd.at",
     purposeSlugs: ["citizenship"],
