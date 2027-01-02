@@ -9,8 +9,8 @@ export const LEVELS: GoetheLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 export const LEVEL_INFO: Record<GoetheLevel, { label: string; blurb: string }> = {
   A1: { label: "A1 — Beginner", blurb: "Everyday phrases and very simple exchanges. Often the level for a spouse/family visa." },
   A2: { label: "A2 — Elementary", blurb: "Simple, routine communication. A common stepping stone and part of the Chancenkarte points." },
-  B1: { label: "B1 — Intermediate", blurb: "Independent everyday and work communication. The usual level for citizenship and many skilled-work routes." },
-  B2: { label: "B2 — Upper Intermediate", blurb: "Confident professional communication. Frequently required for recognised health and skilled occupations." },
+  B1: { label: "B1 — Intermediate", blurb: "Independent everyday and work communication. The usual level for citizenship." },
+  B2: { label: "B2 — Upper Intermediate", blurb: "Confident professional communication. Baden-Württemberg, for example, asks for it in general German for the medical licence." },
   C1: { label: "C1 — Advanced", blurb: "Fluent, nuanced German. The typical requirement for German-taught university study, and the level of the medical-language exam for doctors." },
   C2: { label: "C2 — Mastery", blurb: "Near-native command. Expected for teaching and some highly language-intensive professions." },
 };
@@ -37,11 +37,11 @@ export const PURPOSES: Purpose[] = [
   {
     slug: "skilled-work",
     name: "Skilled-worker visa / Chancenkarte",
-    typicalLevel: "B1–B2",
+    typicalLevel: "A1 German or B2 English for the Chancenkarte",
     detail:
-      "Skilled-worker routes commonly expect around B1–B2 depending on the occupation; for the Chancenkarte (Opportunity Card) points route, German at A1 or English at B2 is a basic condition and gives no points; German gives 1 point at A2, 2 at B1 and 3 at B2 or higher (checked on 25 December 2026). Regulated jobs (e.g. nursing) set their own level.",
-    authority: "make-it-in-germany / the German mission",
-    authorityUrl: "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+      "We show no single level for a skilled-worker visa, because we found none on an official page: ask the German mission about your job and route. For the Chancenkarte (Opportunity Card) points route, German at A1 or English at B2 is a basic condition and gives no points; German gives 1 point at A2, 2 at B1 and 3 at B2 or higher (checked on 25 December 2026). Regulated jobs (e.g. nursing) set their own level.",
+    authority: "the German mission (the rule is in the Residence Act, AufenthG, section 20a)",
+    authorityUrl: "https://www.gesetze-im-internet.de/aufenthg_2004/__20a.html",
   },
   {
     slug: "medical-approbation",

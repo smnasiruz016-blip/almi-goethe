@@ -89,9 +89,9 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     fullName: "telc Deutsch B2",
     provider: "telc gGmbH",
     cefr: "B2",
-    eyebrow: "Skilled-work & health German",
+    eyebrow: "Upper-intermediate German",
     tagline:
-      "An upper-intermediate B2 German certificate, commonly asked for skilled-work and regulated health routes.",
+      "An upper-intermediate B2 German certificate for work and study.",
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
@@ -99,10 +99,10 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     scoringNote:
       "We have not independently verified telc's exact official B2 pass thresholds, so our estimate is guidance, not an official telc result — confirm the real pass requirement with telc.",
     usedFor:
-      "B2 is frequently required for skilled-worker routes and for the recognition of regulated health professions (for example nursing). The exact level is set by the occupation and the competent authority.",
+      "For a regulated profession, the authority of your federal state says which level and which certificate it accepts. Ask it before you book the exam.",
     officialUrl: "https://www.telc.net/en/",
     officialLabel: "telc.net",
-    purposeSlugs: ["skilled-work", "medical-approbation"],
+    purposeSlugs: ["medical-approbation"],
   },
   TELC_B1: {
     exam: "TELC_B1",
@@ -110,18 +110,18 @@ const DATA: Record<GermanExam, Omit<ExamSeo, "slug" | "sectionsLine">> = {
     fullName: "telc Deutsch B1 (Zertifikat Deutsch)",
     provider: "telc gGmbH",
     cefr: "B1",
-    eyebrow: "Citizenship & skilled-work German",
+    eyebrow: "German for citizenship",
     tagline:
-      "The intermediate B1 German certificate — the usual level for naturalisation and many skilled-work routes.",
+      "The intermediate B1 German certificate — the usual level for naturalisation.",
     format:
       "Five parts — Leseverstehen, Sprachbausteine, Hörverstehen, Schriftlicher Ausdruck and Sprechen — combining a written exam with an oral.",
     scoring:
       "Marked out of 300 points: you pass with at least 180 of 300, at least 135 of 225 in the written part and at least 45 of 75 in the oral part (60% in each part). telc Deutsch B1 corresponds to the 'Zertifikat Deutsch' level.",
     usedFor:
-      "B1 is the German level generally required for German citizenship (naturalisation) and is common on skilled-work routes. Confirm the current requirement with the relevant authority.",
+      "B1 is the German level generally required for German citizenship (naturalisation). Confirm the current requirement with the relevant authority.",
     officialUrl: "https://www.telc.net/en/",
     officialLabel: "telc.net",
-    purposeSlugs: ["citizenship", "skilled-work"],
+    purposeSlugs: ["citizenship"],
   },
   DTZ: {
     exam: "DTZ",
