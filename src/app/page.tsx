@@ -286,7 +286,7 @@ export default function Home() {
           <p className="mt-3 text-base text-almi-text">
             Eight separate exams, each with its own sections, task types and scoring, with listening
             audio in every Hörverstehen task (speaking is answered in writing for now): TestDaF and DSH for university, telc Deutsch B1, B2 and C1 Hochschule for
-            citizenship, skilled work and university, the Deutsch-Test für Zuwanderer and the
+            citizenship and university, the Deutsch-Test für Zuwanderer and the
             Einbürgerungstest for integration and citizenship in Germany, and the ÖSD Zertifikat Deutsch Österreich B1,
             set in Austria.
           </p>
